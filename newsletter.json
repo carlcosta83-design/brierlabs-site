@@ -1,6 +1,146 @@
 {
   "editions": [
     {
+      "date": "2026-11-30",
+      "horizon": {
+        "du": "2026-11-30",
+        "au": "2026-11-30"
+      },
+      "redige_par": "Claude (Anthropic)",
+      "titre_fr": "Le rebond de la tech se prolonge, les taux montent avant la Fed",
+      "titre_en": "The tech rebound extends as yields climb ahead of the Fed",
+      "intro_fr": "Quatre nouvelles pour la séance de ce lundi 30 novembre, dernier jour du mois. Après leur meilleure semaine depuis avril 2025, les contrats à terme américains montent encore, portés par les fabricants de puces. Mais les taux d’intérêt grimpent à l’approche d’une hausse des taux de la Fed jugée quasi certaine, et l’OPEP+ repousse ses décisions sur 2027.",
+      "intro_en": "Four stories for the session of Monday 30 November, the last day of the month. After their best week since April 2025, US futures rise again, led by chipmakers. But interest rates are climbing ahead of a Fed rate hike seen as almost certain, and OPEC+ puts off its 2027 decisions.",
+      "nouvelles": [
+        {
+          "titre_fr": "Les fabricants de puces poursuivent leur rebond, Micron gagne 4 %",
+          "titre_en": "Chipmakers extend their rebound, with Micron up 4%",
+          "resume_fr": "À 5 h 01 à New York, les contrats à terme sur le Nasdaq 100 gagnaient 0,71 %, ceux sur le S&P 500 0,37 % et ceux sur le Dow Jones 0,13 %, selon Reuters. Avant l’ouverture, Micron montait de 4 %, AMD et Broadcom de plus de 1,8 %, tandis que Nvidia reculait légèrement. Microchip Technology prenait 2,4 % : le groupe va faire de sa division de centres de données une entreprise séparée et relève sa prévision de chiffre d’affaires. Nvidia ouvre ce lundi sa conférence pour développeurs à Washington ; son patron Jensen Huang doit rencontrer des élus mardi à huis clos, puis être entendu jeudi par la commission bancaire du Sénat, notamment sur ses activités en Chine et le respect des restrictions américaines à l’exportation de puces.",
+          "resume_en": "At 5:01 a.m. New York time, Nasdaq 100 futures were up 0.71%, S&P 500 futures 0.37% and Dow futures 0.13%, according to Reuters. Before the open, Micron rose 4%, AMD and Broadcom more than 1.8%, while Nvidia edged lower. Microchip Technology gained 2.4% after saying it will spin its data center unit into a standalone business and raising its revenue forecast. Nvidia opens its developer conference in Washington on Monday; CEO Jensen Huang is due to meet lawmakers behind closed doors on Tuesday, then appear before the Senate Banking Committee on Thursday, with questions expected on its China business and compliance with US chip export rules.",
+          "sources": [
+            {
+              "nom": "Reuters via WTAQ",
+              "url": "https://wtaq.com/2026/11/30/wall-st-futures-rise-as-ai-trade-steadies-after-volatile-run/"
+            },
+            {
+              "nom": "ADVFN via Yahoo Finance",
+              "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-rise-ai-102127976.html"
+            }
+          ],
+          "impacts": [
+            {
+              "etf": "XLK",
+              "direction": "hausse",
+              "raison_fr": "Les fabricants de puces, très présents dans le fonds, mènent la hausse avant l’ouverture. Un recul de Nvidia, premier poids du secteur, ou la montée des taux pourraient freiner ce mouvement.",
+              "raison_en": "Chipmakers, heavily weighted in the fund, lead the gains before the open. A drop in Nvidia, the sector’s biggest weight, or rising yields could stall the move."
+            },
+            {
+              "etf": "XLV",
+              "direction": "baisse",
+              "raison_fr": "Quand les investisseurs achètent la technologie, la santé, jugée prudente, suit en général moins bien. Un essoufflement du rebond technologique lui redonnerait l’avantage.",
+              "raison_en": "When investors buy tech, health care, seen as defensive, usually lags. A fading tech rebound would give it the edge back."
+            }
+          ]
+        },
+        {
+          "titre_fr": "Les taux longs montent, la Fed devrait relever ses taux la semaine prochaine",
+          "titre_en": "Long-term yields rise, with the Fed expected to hike next week",
+          "resume_fr": "Vendredi, le taux à dix ans des emprunts d’État américains a fini à 4,918 %, en hausse d’environ 0,06 point, et le taux à trente ans à 5,305 %, selon Saxo Bank. Les taux longs prenaient encore environ 0,03 point lundi matin. Les marchés intègrent entièrement une hausse d’un quart de point des taux de la Fed à sa réunion des 8 et 9 décembre, selon Reuters, l’inflation restant bien au-dessus de l’objectif de 2 %. Le rapport sur l’emploi de novembre, attendu vendredi, devrait montrer 90 000 créations de postes, après 165 000 en octobre.",
+          "resume_en": "On Friday, the 10-year US Treasury yield closed at 4.918%, up about 6 basis points, and the 30-year yield at 5.305%, according to Saxo Bank. Long yields were up another 3 basis points or so on Monday morning. Markets fully price a quarter-point Fed rate hike at its 8-9 December meeting, according to Reuters, with inflation well above the 2% target. November’s jobs report, due Friday, is expected to show 90,000 jobs added, after 165,000 in October.",
+          "sources": [
+            {
+              "nom": "Saxo Bank",
+              "url": "https://www.home.saxo/en-mena/content/articles/macro/market-quick-take---global-risk-sentiment-kicks-off-the-week-on-strong-footing---30-november-2026-30112026"
+            },
+            {
+              "nom": "Reuters via WTAQ",
+              "url": "https://wtaq.com/2026/11/30/wall-st-futures-rise-as-ai-trade-steadies-after-volatile-run/"
+            }
+          ],
+          "impacts": [
+            {
+              "etf": "XLU",
+              "direction": "baisse",
+              "raison_fr": "Les services publics, très endettés et recherchés pour leurs dividendes, souffrent quand les taux montent, car les obligations deviennent plus attrayantes. Un repli des taux dans la journée renverserait la prévision.",
+              "raison_en": "Utilities, heavily indebted and bought for their dividends, suffer when yields rise because bonds become more attractive. A pullback in yields during the day would reverse this call."
+            },
+            {
+              "etf": "XLRE",
+              "direction": "baisse",
+              "raison_fr": "L’immobilier dépend du crédit : des taux plus hauts renchérissent les emprunts et pèsent sur la valeur des immeubles. Un chiffre d’activité faible qui ferait baisser les taux l’aiderait.",
+              "raison_en": "Real estate depends on credit: higher rates make borrowing costlier and weigh on property values. A weak activity reading that pulled yields down would help it."
+            }
+          ]
+        },
+        {
+          "titre_fr": "L’OPEP+ repousse à juin ses quotas de 2027, le pétrole remonte",
+          "titre_en": "OPEC+ delays its 2027 quotas to June as oil edges up",
+          "resume_fr": "Réunie dimanche, l’OPEP+ a reporté son premier examen des capacités de production de ses membres, contesté par l’Irak, selon Reuters. Le groupe fixera ses objectifs de production pour la suite lors de sa prochaine réunion, en juin 2027, ou plus tôt si le marché le permet ; selon des délégués, les quotas actuels sont maintenus au premier trimestre 2027. Lundi matin, le Brent montait de 1,5 % à 92,2 dollars le baril et le pétrole américain de 1,6 % à 84,40 dollars, selon Saxo Bank. Les deux restent en route pour leur première baisse mensuelle depuis juin.",
+          "resume_en": "Meeting on Sunday, OPEC+ delayed its first-ever review of members’ production capacity after Iraq challenged the findings, according to Reuters. The group will set output targets for the following period at its next meeting in June 2027, or earlier if the market allows; according to delegates, current quotas stay in place for the first quarter of 2027. On Monday morning, Brent rose 1.5% to $92.2 a barrel and US crude 1.6% to $84.40, according to Saxo Bank. Both remain on course for their first monthly decline since June.",
+          "sources": [
+            {
+              "nom": "Reuters via BOE Report",
+              "url": "https://boereport.com/2026/11/29/opec-agrees-to-delay-oil-capacity-assessment/"
+            },
+            {
+              "nom": "Saxo Bank",
+              "url": "https://www.home.saxo/en-mena/content/articles/macro/market-quick-take---global-risk-sentiment-kicks-off-the-week-on-strong-footing---30-november-2026-30112026"
+            }
+          ],
+          "impacts": [
+            {
+              "etf": "XLE",
+              "direction": "hausse",
+              "raison_fr": "Un baril qui remonte soutient directement les revenus des producteurs, et le statu quo de l’OPEP+ écarte une hausse de l’offre à court terme. Si les acheteurs préfèrent massivement la technologie, l’énergie pourrait suivre seulement le marché.",
+              "raison_en": "A rising barrel directly supports producers’ revenue, and the OPEC+ status quo rules out a near-term supply increase. If buyers pile into tech instead, energy might only track the market."
+            }
+          ]
+        },
+        {
+          "titre_fr": "Tesla et SpaceX discutent d’une fusion, les achats en ligne du Black Friday bondissent",
+          "titre_en": "Tesla and SpaceX discuss a merger as Black Friday online spending jumps",
+          "resume_fr": "Selon le Wall Street Journal, cité par Yahoo Finance, les discussions se poursuivent en vue d’une fusion de Tesla et SpaceX payée entièrement en actions, avec un accord possible d’ici la fin de 2026 ou peu après. Elon Musk, qui dirige les deux sociétés, met en avant leurs points communs dans l’IA, les puces et les centres de données ; aucun accord ni montant n’a été annoncé. Par ailleurs, les Américains ont dépensé 13,1 milliards de dollars en ligne vendredi pour le Black Friday, 11 % de plus qu’un an plus tôt, selon Adobe Analytics cité par Reuters.",
+          "resume_en": "According to the Wall Street Journal, cited by Yahoo Finance, talks are continuing on an all-stock merger of Tesla and SpaceX, with a deal possible by the end of 2026 or shortly after. Elon Musk, who runs both companies, points to their overlap in AI, chips and data centers; no deal or terms have been announced. Separately, Americans spent $13.1 billion online on Black Friday, up 11% from a year earlier, according to Adobe Analytics cited by Reuters.",
+          "sources": [
+            {
+              "nom": "ADVFN via Yahoo Finance",
+              "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-rise-ai-102127976.html"
+            },
+            {
+              "nom": "Reuters via WTAQ",
+              "url": "https://wtaq.com/2026/11/30/wall-st-futures-rise-as-ai-trade-steadies-after-volatile-run/"
+            }
+          ],
+          "impacts": [
+            {
+              "etf": "XLY",
+              "direction": "hausse",
+              "raison_fr": "Tesla et Amazon, deux poids lourds du fonds, profitent l’une des discussions de fusion, l’autre de solides achats en ligne. Un démenti sur la fusion ou des ventes en magasin décevantes renverseraient la prévision.",
+              "raison_en": "Tesla and Amazon, two heavyweights in the fund, benefit from the merger talks and solid online spending respectively. A denial of the merger or disappointing store sales would reverse this call."
+            },
+            {
+              "etf": "XLP",
+              "direction": "baisse",
+              "raison_fr": "Les produits de consommation courante attirent moins quand les investisseurs privilégient les secteurs dynamiques, et la hausse des taux pèse sur ces valeurs à dividendes. Une rechute de la technologie ramènerait les acheteurs.",
+              "raison_en": "Consumer staples draw less interest when investors favor faster-growing sectors, and rising yields weigh on these dividend stocks. A tech relapse would bring buyers back."
+            }
+          ]
+        }
+      ],
+      "a_surveiller_fr": [
+        "9 h 45 : indice d’activité des directeurs d’achat de Chicago pour novembre (54,2 attendu, après 55,3).",
+        "10 h 30 : indice manufacturier de la Fed de Dallas pour novembre.",
+        "Dans la journée : résultats de Rubrik ; conférence de Nvidia pour développeurs à Washington.",
+        "Mardi : indice ISM de l’industrie et rencontre de Jensen Huang avec des élus ; vendredi : rapport sur l’emploi de novembre."
+      ],
+      "a_surveiller_en": [
+        "9:45 a.m.: Chicago purchasing managers’ index for November (54.2 expected, after 55.3).",
+        "10:30 a.m.: Dallas Fed manufacturing index for November.",
+        "During the day: Rubrik earnings; Nvidia developer conference in Washington.",
+        "Tuesday: ISM manufacturing index and Jensen Huang’s meeting with lawmakers; Friday: November jobs report."
+      ]
+    },
+    {
       "date": "2026-11-27",
       "horizon": {
         "du": "2026-11-27",
