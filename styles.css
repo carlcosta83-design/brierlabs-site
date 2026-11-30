@@ -240,6 +240,17 @@ ul.plain li::before{
 ul.plain strong{color:var(--ink);font-weight:600}
 .dark ul.plain strong{color:#fff}
 
+/* À propos : portrait à côté de « Qui le construit » */
+.qui{display:grid;grid-template-columns:176px minmax(0,1fr);gap:44px;align-items:start}
+.portrait{display:block;width:176px;height:176px;border-radius:50%;object-fit:cover;
+  background:#fff;border:1px solid var(--rule);margin-top:6px}
+.lien-perso{margin-top:22px}
+.lien-perso a{font-weight:500;text-decoration:none;border-bottom:1px solid var(--rule);padding-bottom:2px}
+.lien-perso a:hover{border-bottom-color:var(--navy)}
+@media (max-width:760px){
+  .qui{grid-template-columns:1fr;gap:22px}
+  .portrait{width:132px;height:132px;margin-top:0}
+}
 .contact{margin-top:26px;font-size:1.15rem}
 .contact a{font-family:var(--mono);font-size:1rem;color:#fff;text-decoration:none;border-bottom:1px solid rgba(255,255,255,.4);padding-bottom:2px}
 .contact a:hover{border-bottom-color:#fff}
