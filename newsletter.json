@@ -1,6 +1,150 @@
 {
   "editions": [
     {
+      "date": "2026-12-01",
+      "horizon": {
+        "du": "2026-12-01",
+        "au": "2026-12-01"
+      },
+      "redige_par": "Claude (Anthropic)",
+      "titre_fr": "La tech poursuit son rebond, le pétrole et les taux montent",
+      "titre_en": "Tech extends its rebound as oil and yields climb",
+      "intro_fr": "Quatre nouvelles pour la séance de ce mardi 1er décembre, premier jour du mois. Les contrats à terme américains progressent un peu, portés par les fabricants de puces et les valeurs liées au bitcoin. Le pétrole gagne 1,7 % après de nouvelles attaques dans le détroit d’Ormuz, et les taux longs approchent 5 % avant une hausse des taux de la Fed jugée quasi certaine.",
+      "intro_en": "Four stories for the session of Tuesday 1 December, the first day of the month. US futures edge higher, led by chipmakers and bitcoin-linked stocks. Oil gains 1.7% after new attacks in the Strait of Hormuz, and long-term yields approach 5% ahead of a Fed rate hike seen as almost certain.",
+      "nouvelles": [
+        {
+          "titre_fr": "Les fabricants de puces prolongent leur rebond, malgré une enquête de Reuters sur des puces Nvidia",
+          "titre_en": "Chipmakers extend their rebound despite a Reuters probe into Nvidia hardware deals",
+          "resume_fr": "À 4 h 51 à New York, les contrats à terme sur le S&P 500 gagnaient 0,24 %, ceux sur le Nasdaq 100 0,2 % et ceux sur le Dow Jones 0,13 %, selon Reuters. Avant l’ouverture, Broadcom montait de 2,2 % et AMD de 1,3 %, Nvidia étant à peine en hausse ; Bloom Energy prenait 4,8 % après une information selon laquelle SpaceX compte utiliser ses piles à combustible dans son centre de données au Texas. Reuters révèle par ailleurs que Megaspeed, société de Singapour placée sur liste noire par Washington le 23 novembre, a enregistré 13,3 milliards de dollars de contrats portant sur du matériel Nvidia soumis aux contrôles américains à l’exportation vers la Chine, dont certains avec une filiale d’Alibaba. Nvidia dit coopérer aux enquêtes du Congrès ; son patron Jensen Huang rencontre des élus à huis clos ce mardi.",
+          "resume_en": "At 4:51 a.m. New York time, S&P 500 futures were up 0.24%, Nasdaq 100 futures 0.2% and Dow futures 0.13%, according to Reuters. Before the open, Broadcom rose 2.2% and AMD 1.3%, with Nvidia barely higher; Bloom Energy gained 4.8% after a report that SpaceX plans to use its fuel cells at its Texas data center. Reuters also reports that Megaspeed, a Singapore firm blacklisted by Washington on 23 November, recorded $13.3 billion in contracts for Nvidia hardware subject to US export controls on China, some with an Alibaba subsidiary. Nvidia says it is cooperating with congressional investigations; CEO Jensen Huang meets lawmakers behind closed doors on Tuesday.",
+          "sources": [
+            {
+              "nom": "Reuters via KFGO",
+              "url": "https://kfgo.com/2026/12/01/wall-st-futures-gain-as-ai-stocks-extend-recovery/"
+            },
+            {
+              "nom": "Reuters via Global Banking & Finance Review",
+              "url": "https://www.globalbankingandfinance.com/exclusive-megaspeed-records-reveal-13-billion-nvidia-deals/"
+            }
+          ],
+          "impacts": [
+            {
+              "etf": "XLK",
+              "direction": "hausse",
+              "raison_fr": "Les fabricants de puces, très présents dans le fonds, mènent la hausse avant l’ouverture. Les révélations sur Megaspeed ou des propos tendus après la rencontre de Jensen Huang avec les élus pourraient faire reculer Nvidia, premier poids du secteur, et renverser la prévision.",
+              "raison_en": "Chipmakers, heavily weighted in the fund, lead the gains before the open. The Megaspeed revelations or tense remarks after Jensen Huang’s meeting with lawmakers could pull down Nvidia, the sector’s biggest weight, and reverse this call."
+            },
+            {
+              "etf": "XLP",
+              "direction": "baisse",
+              "raison_fr": "Quand les investisseurs reviennent vers la technologie, les produits de consommation courante, jugés prudents, suivent en général moins bien, d’autant que la hausse des taux pèse sur ces valeurs à dividendes. Une rechute de la tech ramènerait les acheteurs.",
+              "raison_en": "When investors return to tech, consumer staples, seen as defensive, usually lag, all the more as rising yields weigh on these dividend stocks. A tech relapse would bring buyers back."
+            }
+          ]
+        },
+        {
+          "titre_fr": "Le taux à dix ans frôle 5 %, la Fed devrait relever ses taux la semaine prochaine",
+          "titre_en": "The 10-year yield nears 5% with a Fed hike expected next week",
+          "resume_fr": "Mardi matin, le taux à dix ans des emprunts d’État américains gagnait environ 0,04 point à 4,965 %, le taux à deux ans 4,756 % et le taux à trente ans 5,345 %, selon TokenPost. Selon Reuters, les marchés voient environ 95 % de chances d’une hausse d’un quart de point des taux de la Fed à sa réunion de la semaine prochaine, avec une petite probabilité d’une hausse d’un demi-point. Trading Economics relie la montée des taux au rebond des valeurs d’IA et à l’attente d’une politique plus stricte. Deux chiffres sont attendus à 10 h : l’indice ISM de l’industrie (55 attendu, après 55,5) et les offres d’emploi JOLTS (environ 7,4 millions attendues).",
+          "resume_en": "On Tuesday morning, the 10-year US Treasury yield rose about 4 basis points to 4.965%, the 2-year to 4.756% and the 30-year to 5.345%, according to TokenPost. According to Reuters, markets see about a 95% chance of a quarter-point Fed rate hike at next week’s meeting, with a small probability of a half-point move. Trading Economics links the rise in yields to the AI stock rebound and expectations of tighter policy. Two releases are due at 10 a.m.: the ISM manufacturing index (55 expected, after 55.5) and JOLTS job openings (about 7.4 million expected).",
+          "sources": [
+            {
+              "nom": "TokenPost",
+              "url": "https://www.tokenpost.com/news/investing/65820"
+            },
+            {
+              "nom": "Trading Economics",
+              "url": "https://tradingeconomics.com/united-states/government-bond-yield/news/605744"
+            },
+            {
+              "nom": "Oninvest",
+              "url": "https://en.oninvest.com/article/morning-in-new-york-the-rally-needs-a-solid-foundation"
+            }
+          ],
+          "impacts": [
+            {
+              "etf": "XLU",
+              "direction": "baisse",
+              "raison_fr": "Les services publics, très endettés et achetés pour leurs dividendes, souffrent quand les taux montent, car les obligations deviennent plus attrayantes. Un chiffre ISM ou JOLTS faible qui ferait baisser les taux renverserait la prévision.",
+              "raison_en": "Utilities, heavily indebted and bought for their dividends, suffer when yields rise because bonds become more attractive. A weak ISM or JOLTS reading that pulled yields down would reverse this call."
+            },
+            {
+              "etf": "XLRE",
+              "direction": "baisse",
+              "raison_fr": "L’immobilier dépend du crédit : des taux proches de 5 % renchérissent les emprunts et pèsent sur la valeur des immeubles. Un repli des taux après les chiffres de 10 h l’aiderait.",
+              "raison_en": "Real estate depends on credit: yields near 5% make borrowing costlier and weigh on property values. A drop in yields after the 10 a.m. data would help it."
+            }
+          ]
+        },
+        {
+          "titre_fr": "Le pétrole gagne 1,7 % après des attaques dans le détroit d’Ormuz",
+          "titre_en": "Oil gains 1.7% after attacks in the Strait of Hormuz",
+          "resume_fr": "À 0 h 25 à New York, le Brent montait de 1,7 % à 91,96 dollars le baril et le pétrole américain de 1,7 % à 83,80 dollars, selon Reuters. Selon les Gardiens de la révolution iraniens, deux pétroliers ont heurté des mines dans le détroit d’Ormuz dimanche, dont un qui transportait plus de 2 millions de barils. Les Houthis disent aussi avoir visé des installations énergétiques saoudiennes, et la coalition menée par Riyad dit avoir intercepté mardi deux missiles et six drones. En sens inverse, la production américaine reste proche de son record et l’Arabie saoudite devrait baisser ses prix de vente en Asie, signe d’une offre abondante.",
+          "resume_en": "At 12:25 a.m. New York time, Brent rose 1.7% to $91.96 a barrel and US crude 1.7% to $83.80, according to Reuters. According to Iran’s Revolutionary Guards, two tankers hit naval mines in the Strait of Hormuz on Sunday, one of them carrying more than 2 million barrels. The Houthis also say they targeted Saudi energy facilities, and the Saudi-led coalition said it intercepted two missiles and six drones on Tuesday. On the other side, US output stays near record levels and Saudi Arabia is expected to cut its selling prices in Asia, a sign of ample supply.",
+          "sources": [
+            {
+              "nom": "Reuters via Arab News",
+              "url": "https://www.arabnews.com/energy/oil-gains-over-1-as-mideast-disruptions-counter-supply-glut-concern-3014703"
+            },
+            {
+              "nom": "Reuters via Global Banking & Finance Review",
+              "url": "https://www.globalbankingandfinance.com/oil-gains-over-1-mideast-disruptions-counter-supply-glut/"
+            }
+          ],
+          "impacts": [
+            {
+              "etf": "XLE",
+              "direction": "hausse",
+              "raison_fr": "Un baril plus cher soutient directement les revenus des producteurs de pétrole. Si les craintes sur Ormuz retombent dans la journée, ou si les inquiétudes sur une offre trop abondante reprennent le dessus, le mouvement pourrait s’effacer.",
+              "raison_en": "A pricier barrel directly supports oil producers’ revenue. If fears over Hormuz fade during the day, or worries about oversupply take over again, the move could unwind."
+            },
+            {
+              "etf": "XLY",
+              "direction": "baisse",
+              "raison_fr": "Un pétrole plus cher pèse sur le budget des ménages et sur les coûts de transport des distributeurs, au moment où la hausse des taux renchérit le crédit. De bons gains de Tesla ou d’Amazon pourraient compenser.",
+              "raison_en": "Pricier oil squeezes household budgets and retailers’ shipping costs just as rising yields make credit more expensive. Strong gains in Tesla or Amazon could offset this."
+            }
+          ]
+        },
+        {
+          "titre_fr": "Le bitcoin remonte, Robinhood et Coinbase bondissent avant l’ouverture",
+          "titre_en": "Bitcoin rebounds as Robinhood and Coinbase jump before the open",
+          "resume_fr": "Avant l’ouverture, Robinhood gagnait 7,2 %, Coinbase 6,8 % et Strategy 8,9 %, selon Reuters, ces valeurs suivant la remontée du bitcoin et l’amélioration de l’humeur des investisseurs. Reuters rappelle que les grands indices ont fini novembre en net recul, le Nasdaq restant plus de 11 % sous son record d’octobre, en raison de craintes sur le financement de l’IA, de l’affaire visant le patron de Nvidia et des incertitudes après les élections de mi-mandat. Par ailleurs, Rubrik chutait de plus de 15 % malgré des résultats supérieurs aux attentes, selon Oninvest.",
+          "resume_en": "Before the open, Robinhood gained 7.2%, Coinbase 6.8% and Strategy 8.9%, according to Reuters, as these stocks tracked a rebound in bitcoin and improving investor mood. Reuters notes that the main indexes ended November sharply lower, with the Nasdaq still more than 11% below its October record, on worries about AI financing, the affair surrounding Nvidia’s CEO and uncertainty after the midterm elections. Separately, Rubrik fell more than 15% despite results that beat expectations, according to Oninvest.",
+          "sources": [
+            {
+              "nom": "Reuters via KFGO",
+              "url": "https://kfgo.com/2026/12/01/wall-st-futures-gain-as-ai-stocks-extend-recovery/"
+            },
+            {
+              "nom": "Oninvest",
+              "url": "https://en.oninvest.com/article/morning-in-new-york-the-rally-needs-a-solid-foundation"
+            }
+          ],
+          "impacts": [
+            {
+              "etf": "XLF",
+              "direction": "hausse",
+              "raison_fr": "Robinhood et Coinbase font partie du fonds financier, et les banques profitent en général de taux longs plus élevés, qui améliorent leurs marges sur les prêts. Une rechute du bitcoin ou des inquiétudes sur le crédit renverseraient la prévision.",
+              "raison_en": "Robinhood and Coinbase are in the financial fund, and banks usually benefit from higher long-term yields, which improve their lending margins. A bitcoin relapse or credit worries would reverse this call."
+            }
+          ]
+        }
+      ],
+      "a_surveiller_fr": [
+        "9 h 45 : indice final des directeurs d’achat S&P Global de l’industrie pour novembre (54,5 attendu).",
+        "10 h : indice ISM de l’industrie pour novembre (55 attendu, après 55,5) et offres d’emploi JOLTS d’octobre (environ 7,4 millions attendues).",
+        "Avant l’ouverture : résultats de Copart et NIO. Après la clôture : Marvell, Okta, NetApp, MongoDB, Credo et Trip.com.",
+        "Rencontre à huis clos de Jensen Huang avec des élus ; jeudi, audition au Sénat ; vendredi, rapport sur l’emploi de novembre."
+      ],
+      "a_surveiller_en": [
+        "9:45 a.m.: final S&P Global manufacturing PMI for November (54.5 expected).",
+        "10 a.m.: ISM manufacturing index for November (55 expected, after 55.5) and October JOLTS job openings (about 7.4 million expected).",
+        "Before the open: Copart and NIO earnings. After the close: Marvell, Okta, NetApp, MongoDB, Credo and Trip.com.",
+        "Jensen Huang’s closed-door meeting with lawmakers; Thursday, Senate hearing; Friday, November jobs report."
+      ]
+    },
+    {
       "date": "2026-11-30",
       "horizon": {
         "du": "2026-11-30",
