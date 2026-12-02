@@ -1,6 +1,158 @@
 {
   "editions": [
     {
+      "date": "2026-12-02",
+      "horizon": {
+        "du": "2026-12-02",
+        "au": "2026-12-02"
+      },
+      "redige_par": "Claude (Anthropic)",
+      "titre_fr": "La tech recule avant l’ouverture, le pétrole et les taux restent hauts",
+      "titre_en": "Tech slips before the open as oil and yields stay high",
+      "intro_fr": "Quatre nouvelles pour la séance de ce mercredi 2 décembre. Les contrats à terme sur le Nasdaq 100 perdent près de 1 % après les critiques d’élus contre le patron de Nvidia et des résultats mal accueillis chez Marvell et Credo, tandis que le Dow Jones tient bon. Le pétrole poursuit sa hausse après de nouvelles explosions de pétroliers dans le détroit d’Ormuz, le taux à dix ans reste au-dessus de 5 %, et Wall Street apprend la mort de Warren Buffett.",
+      "intro_en": "Four stories for the session of Wednesday 2 December. Nasdaq 100 futures lose nearly 1% after lawmakers criticized Nvidia’s CEO and results from Marvell and Credo were poorly received, while the Dow holds up. Oil extends its rise after more tanker explosions in the Strait of Hormuz, the 10-year yield stays above 5%, and Wall Street learns of Warren Buffett’s death.",
+      "nouvelles": [
+        {
+          "titre_fr": "Les valeurs technologiques reculent : critiques contre le patron de Nvidia, Marvell et Credo en baisse",
+          "titre_en": "Tech stocks slip: lawmakers criticize Nvidia’s CEO, Marvell and Credo fall",
+          "resume_fr": "À 4 h 48 à New York, les contrats à terme sur le Nasdaq 100 perdaient 0,98 % et ceux sur le S&P 500 0,29 %, alors que ceux sur le Dow Jones gagnaient 0,16 %, selon Business Upturn. Après l’audition à huis clos de Jensen Huang mardi, des élus l’ont accusé d’« aveuglement volontaire » face aux risques pour la sécurité nationale liés aux puces de Nvidia, selon Bloomberg ; il doit témoigner en public jeudi devant la commission bancaire du Sénat. Marvell reculait après la clôture malgré un chiffre d’affaires record de 3,16 milliards de dollars, des analystes citant les incertitudes réglementaires sur son rachat de Lumentum à 115 milliards de dollars, et Credo plongeait d’environ 12 %. Selon The Information, citée par Investing.com, OpenAI pourrait dépenser environ 45 milliards de dollars de trésorerie en 2026.",
+          "resume_en": "At 4:48 a.m. New York time, Nasdaq 100 futures were down 0.98% and S&P 500 futures 0.29%, while Dow futures gained 0.16%, according to Business Upturn. After Jensen Huang’s closed-door testimony on Tuesday, lawmakers accused him of “willful blindness” toward national security risks tied to Nvidia’s chips, according to Bloomberg; he is due to testify publicly on Thursday before the Senate Banking Committee. Marvell fell after the close despite record revenue of $3.16 billion, with analysts citing regulatory uncertainty over its $115 billion purchase of Lumentum, and Credo plunged about 12%. According to The Information, cited by Investing.com, OpenAI could burn about $45 billion in cash in 2026.",
+          "sources": [
+            {
+              "nom": "Business Upturn",
+              "url": "https://businessupturn.com/usa/money/us-markets/nasdaq-futures-slide-nearly-1-while-dow-futures-rise-as-wall-street-faces-renewed-technology-pressure/"
+            },
+            {
+              "nom": "Bloomberg via SWI swissinfo.ch",
+              "url": "https://www.swissinfo.ch/eng/stocks-pare-gains,-futures-fall-on-nvidia-comments:-markets-wrap/92471490"
+            },
+            {
+              "nom": "Investing.com",
+              "url": "https://za.investing.com/news/economy-news/warren-buffett-dies-at-96-huang-appears-on-capitol-hill--whats-moving-markets-4605408"
+            },
+            {
+              "nom": "TheStreet",
+              "url": "https://www.thestreet.com/latest-news/marvell-technology-mrvl-stock-q3-2027-earnings-call-updates"
+            },
+            {
+              "nom": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/markets/stocks/articles/nasdaq-p-500-futures-slip-032942431.html"
+            }
+          ],
+          "impacts": [
+            {
+              "etf": "XLK",
+              "direction": "baisse",
+              "raison_fr": "Nvidia, Marvell et Credo pèsent sur les fabricants de puces, au cœur du fonds, et les doutes sur les dépenses d’IA reviennent. Un rachat à bon compte après trois jours de hausse pourrait effacer la baisse dans la journée.",
+              "raison_en": "Nvidia, Marvell and Credo weigh on chipmakers, the core of the fund, and doubts about AI spending are back. Bargain hunting after three days of gains could erase the drop during the day."
+            },
+            {
+              "etf": "XLP",
+              "direction": "hausse",
+              "raison_fr": "Quand la tech recule, les investisseurs se replient souvent sur les produits de consommation courante, jugés plus sûrs, comme le montre la bonne tenue du Dow Jones. Des taux qui grimperaient encore pourraient freiner ces valeurs à dividendes.",
+              "raison_en": "When tech falls, investors often move to consumer staples, seen as safer, as the firmer Dow suggests. Yields climbing further could hold back these dividend stocks."
+            }
+          ]
+        },
+        {
+          "titre_fr": "Le taux à dix ans reste au-dessus de 5 %, la Fed devrait relever ses taux la semaine prochaine",
+          "titre_en": "The 10-year yield holds above 5% with a Fed hike expected next week",
+          "resume_fr": "Mardi, les offres d’emploi d’octobre sont montées à 7,7 millions, contre 7,4 millions attendus, et l’indice ISM de l’industrie s’est établi à 55,4, au-dessus des 55 prévus. Le taux à dix ans a gagné 11 points de base mardi, à plus de 5 %, et se tenait vers 5,07 % mercredi, selon Bloomberg. Les marchés voient plus de 90 % de chances d’une hausse d’un quart de point des taux de la Fed, aujourd’hui entre 3,75 % et 4 %, à sa réunion des 8 et 9 décembre, et parient sur au moins trois hausses d’ici fin 2027. Le rapport ADP sur l’emploi privé est publié à 8 h 15.",
+          "resume_en": "On Tuesday, October job openings rose to 7.7 million versus 7.4 million expected, and the ISM manufacturing index came in at 55.4, above the 55 forecast. The 10-year yield climbed 11 basis points on Tuesday to above 5% and stood near 5.07% on Wednesday, according to Bloomberg. Markets see more than a 90% chance of a quarter-point hike in Fed rates, now between 3.75% and 4%, at its 8-9 December meeting, and are betting on at least three hikes by the end of 2027. The ADP private payrolls report is due at 8:15 a.m.",
+          "sources": [
+            {
+              "nom": "World Today Journal",
+              "url": "https://world-today-journal.com/treasury-yields-hold-above-5-on-strong-jobs-and-manufacturing-data/"
+            },
+            {
+              "nom": "Bloomberg via SWI swissinfo.ch",
+              "url": "https://www.swissinfo.ch/eng/stocks-pare-gains,-futures-fall-on-nvidia-comments:-markets-wrap/92471490"
+            },
+            {
+              "nom": "Investing.com",
+              "url": "https://investing.com/news/stock-market-news/key-economic-data-to-watch-the-week-of-nov-30dec-4-2026-93CH-5056669"
+            }
+          ],
+          "impacts": [
+            {
+              "etf": "XLU",
+              "direction": "baisse",
+              "raison_fr": "Les services publics, achetés pour leurs dividendes et très endettés, souffrent quand les obligations rapportent plus de 5 %. Un chiffre ADP faible qui ferait baisser les taux renverserait la prévision, tout comme un repli général vers les valeurs prudentes.",
+              "raison_en": "Utilities, bought for their dividends and heavily indebted, suffer when bonds pay more than 5%. A weak ADP reading that pulled yields down would reverse this call, as would a broad move into defensive stocks."
+            },
+            {
+              "etf": "XLRE",
+              "direction": "baisse",
+              "raison_fr": "Des taux au-dessus de 5 % renchérissent le crédit et pèsent sur la valeur des immeubles. Une détente des taux après le chiffre ADP aiderait le secteur.",
+              "raison_en": "Yields above 5% make credit costlier and weigh on property values. Easing yields after the ADP report would help the sector."
+            }
+          ]
+        },
+        {
+          "titre_fr": "Le pétrole monte encore après de nouvelles explosions de pétroliers dans le détroit d’Ormuz",
+          "titre_en": "Oil climbs again after more tanker explosions in the Strait of Hormuz",
+          "resume_fr": "À 2 h 56 à New York, le Brent gagnait 0,95 % à 95,69 dollars le baril et le pétrole américain 1,2 % à 87,45 dollars, après un bond de plus de 4 dollars mardi, selon Reuters. Selon la marine des Gardiens de la révolution iraniens, deux pétroliers ont explosé et pris feu mardi soir après avoir heurté des mines, l’un près du port omanais de Khasab ; trois autres en avaient heurté la veille. Les stocks de brut américains ont baissé la semaine dernière selon les données du secteur, mais une analyste juge que la hausse tient davantage à la peur qu’à un vrai manque de pétrole. Les chiffres officiels des stocks sont publiés à 10 h 30.",
+          "resume_en": "At 2:56 a.m. New York time, Brent was up 0.95% at $95.69 a barrel and US crude 1.2% at $87.45, after jumping more than $4 on Tuesday, according to Reuters. According to Iran’s Revolutionary Guards navy, two tankers exploded and caught fire on Tuesday night after hitting mines, one near Oman’s port of Khasab; three others had struck mines the day before. US crude stocks fell last week according to industry data, but one analyst says the rally is driven more by fear than by a real shortage of oil. Official inventory figures are due at 10:30 a.m.",
+          "sources": [
+            {
+              "nom": "Reuters via Yahoo Finance",
+              "url": "https://finance.yahoo.com/energy/articles/oil-prices-extend-gains-shipping-022130117.html"
+            }
+          ],
+          "impacts": [
+            {
+              "etf": "XLE",
+              "direction": "hausse",
+              "raison_fr": "Un baril plus cher soutient directement les revenus des producteurs de pétrole. Si la peur autour d’Ormuz retombe ou si les stocks officiels montent, le pétrole et le secteur pourraient rendre leurs gains.",
+              "raison_en": "A pricier barrel directly supports oil producers’ revenue. If fear around Hormuz fades or official inventories rise, oil and the sector could give back their gains."
+            },
+            {
+              "etf": "XLY",
+              "direction": "baisse",
+              "raison_fr": "Un carburant plus cher et un crédit plus coûteux réduisent le budget des ménages, et le secteur dépend aussi d’Amazon et Tesla, exposés au recul de la tech. Un bon chiffre ADP sur l’emploi pourrait rassurer sur la consommation.",
+              "raison_en": "Pricier fuel and costlier credit squeeze household budgets, and the sector also relies on Amazon and Tesla, exposed to the tech pullback. A strong ADP jobs reading could reassure on spending."
+            }
+          ]
+        },
+        {
+          "titre_fr": "Mort de Warren Buffett à 96 ans, l’action Berkshire Hathaway recule",
+          "titre_en": "Warren Buffett dies at 96 and Berkshire Hathaway shares slip",
+          "resume_fr": "Berkshire Hathaway a annoncé mardi que Warren Buffett, son président d’honneur, est mort paisiblement à 96 ans, sans préciser la cause. Il avait quitté la présidence du conseil en septembre ; Greg Abel dirige le groupe et son fils Howard Buffett préside le conseil, qui assure que l’entreprise est « entre d’excellentes mains ». L’action Berkshire de classe B reculait dans les échanges après la clôture, selon Investing.com. Selon Bloomberg, sa fortune atteignait 157,8 milliards de dollars, dont il avait promis de donner une grande partie.",
+          "resume_en": "Berkshire Hathaway announced on Tuesday that Warren Buffett, its chairman emeritus, died peacefully at 96, without giving a cause. He had stepped down as chairman in September; Greg Abel runs the group and his son Howard Buffett chairs the board, which says the company is “in excellent hands.” Berkshire’s Class B shares fell in after-hours trading, according to Investing.com. According to Bloomberg, his fortune stood at $157.8 billion, much of which he had pledged to give away.",
+          "sources": [
+            {
+              "nom": "Business Wire (communiqué de Berkshire Hathaway)",
+              "url": "https://www.businesswire.com/news/home/20261201817704/en/Berkshire-Hathaway-Announces-the-Passing-of-Warren-E.-Buffett-its-Chairman-Emeritus"
+            },
+            {
+              "nom": "Investing.com",
+              "url": "https://za.investing.com/news/economy-news/warren-buffett-dies-at-96-huang-appears-on-capitol-hill--whats-moving-markets-4605408"
+            }
+          ],
+          "impacts": [
+            {
+              "etf": "XLF",
+              "direction": "hausse",
+              "raison_fr": "La succession est en place depuis longtemps, et les banques profitent de taux longs au-dessus de 5 % et du retour des investisseurs vers les valeurs classiques plutôt que la tech. Une vente marquée de Berkshire, premier poids du fonds, renverserait la prévision.",
+              "raison_en": "The succession has long been in place, and banks benefit from long-term yields above 5% and investors moving to traditional stocks rather than tech. A heavy sell-off in Berkshire, the fund’s largest weight, would reverse this call."
+            }
+          ]
+        }
+      ],
+      "a_surveiller_fr": [
+        "8 h 15 : rapport ADP sur l’emploi privé de novembre (80 000 créations attendues, après 86 000).",
+        "10 h 30 : stocks officiels de pétrole brut américains (EIA).",
+        "Jeudi : audition publique de Jensen Huang devant la commission bancaire du Sénat ; vendredi : rapport sur l’emploi de novembre.",
+        "8 et 9 décembre : réunion de la Fed, une hausse d’un quart de point est attendue."
+      ],
+      "a_surveiller_en": [
+        "8:15 a.m.: ADP private payrolls for November (80,000 jobs expected, after 86,000).",
+        "10:30 a.m.: official US crude oil inventories (EIA).",
+        "Thursday: Jensen Huang’s public hearing before the Senate Banking Committee; Friday: November jobs report.",
+        "8-9 December: Fed meeting, with a quarter-point hike expected."
+      ]
+    },
+    {
       "date": "2026-12-01",
       "horizon": {
         "du": "2026-12-01",
