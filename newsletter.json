@@ -1,6 +1,170 @@
 {
   "editions": [
     {
+      "date": "2026-12-03",
+      "horizon": {
+        "du": "2026-12-03",
+        "au": "2026-12-03"
+      },
+      "redige_par": "Claude (Anthropic)",
+      "titre_fr": "Salesforce chute, le bitcoin plonge et Jensen Huang témoigne devant le Sénat",
+      "titre_en": "Salesforce slides, bitcoin plunges and Jensen Huang testifies before the Senate",
+      "intro_fr": "Cinq nouvelles pour la séance de ce jeudi 3 décembre. Les contrats à terme reculent, le Dow Jones plus que le Nasdaq, après des prévisions décevantes de Salesforce, une chute de 11 % du bitcoin liée aux craintes sur l’informatique quantique et avant l’audition publique du patron de Nvidia. Le pétrole recule après une hausse des stocks américains, et le taux à dix ans reste vers 5,08 % à une semaine d’une hausse des taux attendue de la Fed.",
+      "intro_en": "Five stories for the session of Thursday 3 December. Futures are falling, the Dow more than the Nasdaq, after disappointing guidance from Salesforce, an 11% drop in bitcoin tied to quantum computing fears, and ahead of the public hearing of Nvidia’s CEO. Oil slips after a rise in US stockpiles, and the 10-year yield stays near 5.08% a week before an expected Fed rate hike.",
+      "nouvelles": [
+        {
+          "titre_fr": "Salesforce recule d’environ 10 % sur des prévisions décevantes, Snowflake bondit",
+          "titre_en": "Salesforce drops about 10% on weak guidance while Snowflake jumps",
+          "resume_fr": "Salesforce a battu les attentes au troisième trimestre, avec un chiffre d’affaires de 11,6 milliards de dollars, en hausse de 13 %, et un bénéfice ajusté de 4,14 dollars par action contre 3,45 attendus. Mais il prévoit pour le quatrième trimestre un chiffre d’affaires de 12,14 à 12,29 milliards, sous les 12,34 milliards attendus, et l’action perdait environ 10 % après la clôture, sur fond de craintes face à la concurrence de l’IA, selon Investing.com repris par Yahoo Finance. À l’inverse, Snowflake gagnait 8 % avant l’ouverture après un chiffre d’affaires de 1,74 milliard de dollars, en hausse de 43 %, et un engagement de plusieurs milliards de dollars sur cinq ans avec Microsoft Azure. Les contrats à terme sur le Nasdaq 100 cédaient 0,2 % vers 3 h 50 à New York.",
+          "resume_en": "Salesforce beat expectations in the third quarter, with revenue of $11.6 billion, up 13%, and adjusted earnings of $4.14 per share versus $3.45 expected. But it forecasts fourth-quarter revenue of $12.14 billion to $12.29 billion, below the $12.34 billion expected, and the stock lost about 10% after the close amid worries about AI competition, according to Investing.com via Yahoo Finance. By contrast, Snowflake gained 8% before the open after revenue of $1.74 billion, up 43%, and a multi-billion-dollar five-year commitment to Microsoft Azure. Nasdaq 100 futures were down 0.2% around 3:50 a.m. New York time.",
+          "sources": [
+            {
+              "nom": "Investing.com via Yahoo Finance",
+              "url": "https://finance.yahoo.com/markets/stocks/articles/huang-public-testimony-salesforce-shares-093519233.html"
+            },
+            {
+              "nom": "Yahoo Finance via AOL",
+              "url": "https://www.aol.com/articles/snowflake-stock-soars-solid-q3-220011000.html"
+            }
+          ],
+          "impacts": [
+            {
+              "etf": "XLK",
+              "direction": "baisse",
+              "raison_fr": "Salesforce fait partie du fonds et ses prévisions ravivent la peur que l’IA grignote les logiciels classiques. La hausse de Snowflake et un rebond des puces pourraient compenser une partie de la baisse.",
+              "raison_en": "Salesforce is in the fund and its guidance revives fears that AI eats into traditional software. Snowflake’s rise and a rebound in chipmakers could offset part of the drop."
+            }
+          ]
+        },
+        {
+          "titre_fr": "Jensen Huang témoigne en public devant le Sénat, Nvidia sous pression",
+          "titre_en": "Jensen Huang testifies publicly before the Senate as Nvidia stays under pressure",
+          "resume_fr": "Le patron de Nvidia témoigne ce jeudi devant la commission bancaire du Sénat, après une audition à huis clos à la Chambre où des élus ont jugé ses réponses peu convaincantes sur les contrôles à l’exportation. Selon un compte rendu de la commission des affaires étrangères de la Chambre, il a reconnu que des puces Nvidia avaient été détournées vers la Chine. Dans sa déclaration écrite, il dit ne pas croire que Nvidia a détourné des puces et s’engage à lutter contre leur contrebande. L’action Nvidia a perdu 3,16 % mercredi et Deutsche Bank estime que ces nouvelles font craindre de nouvelles restrictions à l’exportation votées par le Congrès.",
+          "resume_en": "Nvidia’s CEO testifies on Thursday before the Senate Banking Committee, after a closed-door House interview where lawmakers found his answers on export controls unconvincing. According to a House Foreign Affairs Committee readout, he acknowledged that Nvidia chips had been diverted to China. In his prepared statement, he says he does not believe Nvidia diverted chips and commits to fighting chip smuggling. Nvidia shares lost 3.16% on Wednesday, and Deutsche Bank says the headlines raise fears that Congress could pass new export restrictions.",
+          "sources": [
+            {
+              "nom": "Investing.com via Yahoo Finance",
+              "url": "https://finance.yahoo.com/markets/stocks/articles/huang-public-testimony-salesforce-shares-093519233.html"
+            },
+            {
+              "nom": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-091840533.html"
+            }
+          ],
+          "impacts": [
+            {
+              "etf": "XLK",
+              "direction": "baisse",
+              "raison_fr": "Nvidia est l’un des plus gros poids du fonds, et une audition tendue pourrait relancer la crainte de nouvelles limites aux ventes de puces. Un témoignage jugé rassurant pourrait au contraire déclencher un rebond.",
+              "raison_en": "Nvidia is one of the fund’s biggest weights, and a tense hearing could revive fears of new limits on chip sales. Testimony seen as reassuring could instead spark a rebound."
+            }
+          ]
+        },
+        {
+          "titre_fr": "Le bitcoin chute de près de 12 % sur des craintes liées à l’informatique quantique",
+          "titre_en": "Bitcoin falls nearly 12% on quantum computing fears",
+          "resume_fr": "Le bitcoin s’échangeait vers 53 800 dollars jeudi, en baisse de 11,9 % sur 24 heures selon CoinGecko, à son plus bas depuis plus de deux ans. Mercredi soir, Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI et Oracle ont soutenu ensemble l’appel des autorités américaines à adopter au plus vite des méthodes de chiffrement résistantes aux ordinateurs quantiques ; la NSA et deux autres agences précisent qu’il n’y a pas de menace immédiate. Le bitcoin repose sur un chiffrement qu’un ordinateur quantique assez puissant pourrait en théorie casser, et plus de 1,79 milliard de dollars de positions ont été liquidées en 24 heures. Coinbase, Robinhood et Strategy reculaient jusqu’à 16 % avant l’ouverture, tandis que CrowdStrike gagnait plus de 7 %.",
+          "resume_en": "Bitcoin traded near $53,800 on Thursday, down 11.9% over 24 hours according to CoinGecko, its lowest level in more than two years. On Wednesday evening, Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle jointly backed the US government’s call to adopt encryption that resists quantum computers as soon as possible; the NSA and two other agencies say there is no immediate threat. Bitcoin relies on encryption that a powerful enough quantum computer could in theory break, and more than $1.79 billion in positions were liquidated in 24 hours. Coinbase, Robinhood and Strategy fell as much as 16% before the open, while CrowdStrike gained more than 7%.",
+          "sources": [
+            {
+              "nom": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-plunges-double-digits-big-101222622.html"
+            },
+            {
+              "nom": "Upstox",
+              "url": "https://upstox.com/news/market-news/us-stocks/more-pain-for-us-markets-dow-s-and-p-500-nasdaq-futures-hint-weak-open-on-dec-3-crypto-stocks-ai-stocks-to-watch/article-204429/"
+            }
+          ],
+          "impacts": [
+            {
+              "etf": "XLF",
+              "direction": "baisse",
+              "raison_fr": "Coinbase et Robinhood, qui font partie du fonds, souffrent directement de la chute du bitcoin, et la nervosité peut gagner les courtiers. Leur poids reste faible face aux grandes banques, qui profitent de taux longs élevés et pourraient maintenir le secteur à flot.",
+              "raison_en": "Coinbase and Robinhood, both in the fund, are hit directly by bitcoin’s fall, and nervousness can spread to brokers. Their weight is small next to the big banks, which benefit from high long-term yields and could keep the sector afloat."
+            }
+          ]
+        },
+        {
+          "titre_fr": "Le pétrole recule après une hausse des stocks américains, malgré les tensions à Ormuz",
+          "titre_en": "Oil slips after a rise in US stockpiles despite Hormuz tensions",
+          "resume_fr": "Les stocks de brut américains ont augmenté de 3,3 millions de barils la semaine dernière, à leur plus haut depuis près de deux mois, bien plus que les 363 000 barils attendus, selon les chiffres officiels cités par CNBC TV18. Le Brent reculait de 1,57 % à 93,82 dollars jeudi matin selon Upstox, et le pétrole américain d’environ 1,1 % vers 86 dollars selon Yahoo Finance, après deux séances de forte hausse. Les affrontements entre les États-Unis et l’Iran autour du détroit d’Ormuz restent les plus intenses depuis l’été, mais les exportations du Golfe sont restées au-dessus de 80 % de leur niveau d’avant-guerre en novembre.",
+          "resume_en": "US crude stockpiles rose by 3.3 million barrels last week, to their highest in nearly two months, far more than the 363,000 barrels expected, according to official data cited by CNBC TV18. Brent was down 1.57% at $93.82 on Thursday morning according to Upstox, and US crude about 1.1% lower near $86 according to Yahoo Finance, after two sessions of strong gains. Clashes between the United States and Iran around the Strait of Hormuz remain the most intense since the summer, but Gulf exports stayed above 80% of pre-war levels in November.",
+          "sources": [
+            {
+              "nom": "CNBC TV18 via TradingView",
+              "url": "https://www.tradingview.com/news/cnbctv:199699d0e094b:0/"
+            },
+            {
+              "nom": "Upstox",
+              "url": "https://upstox.com/news/market-news/us-stocks/more-pain-for-us-markets-dow-s-and-p-500-nasdaq-futures-hint-weak-open-on-dec-3-crypto-stocks-ai-stocks-to-watch/article-204429/"
+            },
+            {
+              "nom": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-091840533.html"
+            }
+          ],
+          "impacts": [
+            {
+              "etf": "XLE",
+              "direction": "baisse",
+              "raison_fr": "Des stocks qui gonflent montrent que l’offre ne manque pas, et le baril rend une partie de ses gains, ce qui pèse sur les producteurs. Une nouvelle attaque de pétroliers à Ormuz ferait vite remonter les prix.",
+              "raison_en": "Growing stockpiles show supply is not short, and oil gives back some of its gains, weighing on producers. A new tanker attack in Hormuz would quickly push prices back up."
+            },
+            {
+              "etf": "XLY",
+              "direction": "hausse",
+              "raison_fr": "Un carburant un peu moins cher soulage le budget des ménages. Mais Amazon et Tesla pèsent lourd dans le fonds et pourraient suivre la baisse de la tech.",
+              "raison_en": "Slightly cheaper fuel eases household budgets. But Amazon and Tesla weigh heavily in the fund and could follow tech lower."
+            }
+          ]
+        },
+        {
+          "titre_fr": "Le taux à dix ans reste vers 5,08 %, la Fed devrait relever ses taux la semaine prochaine",
+          "titre_en": "The 10-year yield holds near 5.08% with a Fed hike expected next week",
+          "resume_fr": "Selon ADP, les entreprises privées ont créé 76 000 emplois en novembre, après 67 000 en octobre, un chiffre revu en baisse. Le taux à dix ans se maintenait au-dessus de 5 %, à 5,08 %, et le dollar se raffermissait jeudi matin, selon Investing.com. Les investisseurs s’attendent à une hausse d’un quart de point des taux de la Fed à sa réunion de la semaine prochaine, et de bons chiffres sur l’emploi lui laisseraient plus de marge pour monter. Les inscriptions au chômage sont publiées à 8 h 30 et l’indice ISM des services à 10 h, avant le rapport sur l’emploi de vendredi.",
+          "resume_en": "According to ADP, private companies added 76,000 jobs in November, after 67,000 in October, a figure revised lower. The 10-year yield held above 5%, at 5.08%, and the dollar firmed on Thursday morning, according to Investing.com. Investors expect a quarter-point Fed rate hike at next week’s meeting, and strong jobs data would give it more room to raise rates. Jobless claims are due at 8:30 a.m. and the ISM services index at 10 a.m., ahead of Friday’s jobs report.",
+          "sources": [
+            {
+              "nom": "Investing.com via Yahoo Finance",
+              "url": "https://finance.yahoo.com/markets/stocks/articles/huang-public-testimony-salesforce-shares-093519233.html"
+            },
+            {
+              "nom": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/economy/articles/key-economic-data-watch-week-205118232.html"
+            }
+          ],
+          "impacts": [
+            {
+              "etf": "XLU",
+              "direction": "hausse",
+              "raison_fr": "Quand la tech et la finance reculent, les investisseurs se replient souvent sur les services publics, jugés plus sûrs. Des taux qui monteraient encore après les chiffres de l’emploi renverseraient la prévision.",
+              "raison_en": "When tech and financials fall, investors often move into utilities, seen as safer. Yields climbing further after the jobs data would reverse this call."
+            },
+            {
+              "etf": "XLRE",
+              "direction": "baisse",
+              "raison_fr": "Des taux au-dessus de 5 % renchérissent le crédit et pèsent sur la valeur des immeubles. Des inscriptions au chômage plus fortes que prévu feraient baisser les taux et aideraient le secteur.",
+              "raison_en": "Yields above 5% make credit costlier and weigh on property values. Higher than expected jobless claims would pull yields down and help the sector."
+            }
+          ]
+        }
+      ],
+      "a_surveiller_fr": [
+        "Avant l’ouverture : résultats de Kroger (6 h 45) et de Dollar General (6 h 50).",
+        "8 h 30 : inscriptions hebdomadaires au chômage (188 000 attendues, après 189 000).",
+        "10 h : indice ISM des services de novembre (54,5 attendu, comme le mois précédent).",
+        "Jeudi : audition publique de Jensen Huang devant la commission bancaire du Sénat.",
+        "Vendredi 8 h 30 : rapport sur l’emploi de novembre (92 000 créations attendues, chômage à 4,1 %)."
+      ],
+      "a_surveiller_en": [
+        "Before the open: results from Kroger (6:45 a.m.) and Dollar General (6:50 a.m.).",
+        "8:30 a.m.: weekly jobless claims (188,000 expected, after 189,000).",
+        "10 a.m.: ISM services index for November (54.5 expected, same as the prior month).",
+        "Thursday: Jensen Huang’s public hearing before the Senate Banking Committee.",
+        "Friday 8:30 a.m.: November jobs report (92,000 jobs expected, unemployment at 4.1%)."
+      ]
+    },
+    {
       "date": "2026-12-02",
       "horizon": {
         "du": "2026-12-02",
