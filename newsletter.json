@@ -1,6 +1,154 @@
 {
   "editions": [
     {
+      "date": "2026-12-04",
+      "horizon": {
+        "du": "2026-12-04",
+        "au": "2026-12-04"
+      },
+      "redige_par": "Claude (Anthropic)",
+      "titre_fr": "Les revenus d’OpenAI déçoivent, la tech recule avant un rapport sur l’emploi décisif pour la Fed",
+      "titre_en": "OpenAI revenue disappoints and tech slides ahead of a jobs report that matters for the Fed",
+      "intro_fr": "Cinq nouvelles pour la séance de ce vendredi 4 décembre. Les contrats à terme sur le Nasdaq 100 perdent près de 2 % après un article du Wall Street Journal sur des revenus d’OpenAI inférieurs à ses objectifs, qui pèse sur les fabricants de puces. Le rapport sur l’emploi de novembre, publié à 8 h 30, pourrait confirmer la hausse des taux attendue de la Fed la semaine prochaine, tandis que le pétrole, l’or et l’argent reculent.",
+      "intro_en": "Five stories for the session of Friday 4 December. Nasdaq 100 futures are down nearly 2% after a Wall Street Journal report that OpenAI’s revenue is below its targets, weighing on chipmakers. The November jobs report, due at 8:30 a.m., could confirm the Fed rate hike expected next week, while oil, gold and silver are falling.",
+      "nouvelles": [
+        {
+          "titre_fr": "OpenAI sous ses objectifs de revenus : Nvidia et les puces reculent avant l’ouverture",
+          "titre_en": "OpenAI falls short of its revenue targets: Nvidia and chipmakers drop before the open",
+          "resume_fr": "Selon le Wall Street Journal, cité par Forbes et Yahoo Finance, OpenAI a terminé novembre avec un chiffre d’affaires annualisé d’environ 50 milliards de dollars, au même niveau que deux mois plus tôt et près de 20 % sous son objectif interne pour le trimestre. Cette nouvelle ravive la crainte que les énormes dépenses dans l’IA rapportent moins que prévu. Avant l’ouverture, Nvidia perdait près de 3,7 % à 145,02 dollars, Micron 3,64 % et SanDisk 4,15 %, selon Forbes. Vers 6 h à New York, les contrats à terme sur le Nasdaq 100 cédaient environ 1,83 % et ceux sur le S&P 500 près de 0,7 %, alors que la Bourse de Corée du Sud a chuté d’environ 5 %.",
+          "resume_en": "According to the Wall Street Journal, cited by Forbes and Yahoo Finance, OpenAI ended November with annualized revenue of about $50 billion, the same level as two months earlier and nearly 20% below its internal target for the quarter. The news revives fears that huge AI spending will pay off less than hoped. Before the open, Nvidia was down nearly 3.7% at $145.02, Micron 3.64% and SanDisk 4.15%, according to Forbes. Around 6 a.m. New York time, Nasdaq 100 futures were down about 1.83% and S&P 500 futures nearly 0.7%, while South Korea’s stock market fell about 5%.",
+          "sources": [
+            {
+              "nom": "Forbes",
+              "url": "https://www.forbes.com/sites/siladityaray/2026/12/04/ai-stocks-slide-and-nasdaq-futures-fall-after-report-of-openais-revenue-woes/"
+            },
+            {
+              "nom": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-jobs-090432413.html"
+            }
+          ],
+          "impacts": [
+            {
+              "etf": "XLK",
+              "direction": "baisse",
+              "raison_fr": "Nvidia et les autres fabricants de puces pèsent lourd dans le fonds, et ils dépendent des dépenses des entreprises d’IA comme OpenAI. Un rebond des acheteurs à bon compte après la forte hausse de la semaine pourrait limiter la baisse.",
+              "raison_en": "Nvidia and other chipmakers weigh heavily in the fund, and they depend on spending by AI companies like OpenAI. Bargain hunters stepping in after the week’s strong gains could limit the drop."
+            },
+            {
+              "etf": "XLP",
+              "direction": "hausse",
+              "raison_fr": "Quand la tech chute, les investisseurs se replient souvent sur les produits de consommation courante, jugés plus sûrs. Des taux qui montent après le rapport sur l’emploi pourraient freiner ce repli.",
+              "raison_en": "When tech falls, investors often move into consumer staples, seen as safer. Yields rising after the jobs report could slow that shift."
+            }
+          ]
+        },
+        {
+          "titre_fr": "Rapport sur l’emploi à 8 h 30 : la Fed devrait relever ses taux la semaine prochaine",
+          "titre_en": "Jobs report at 8:30 a.m.: the Fed is expected to raise rates next week",
+          "resume_fr": "Le rapport sur l’emploi de novembre est publié à 8 h 30. Les économistes interrogés par Reuters attendent 86 000 créations d’emplois et un taux de chômage stable à 4,1 %, selon TipRanks ; Yahoo Finance cite un consensus de 93 000 emplois, après 165 000 le mois précédent, et une hausse du salaire horaire de 0,3 % sur un mois. Selon l’outil FedWatch du CME, le marché voit 92 % de chances que la Fed relève ses taux d’un quart de point à sa réunion de décembre. Le taux à dix ans reste à 5,08 %.",
+          "resume_en": "The November jobs report is released at 8:30 a.m. Economists polled by Reuters expect 86,000 new jobs and an unemployment rate steady at 4.1%, according to TipRanks; Yahoo Finance cites a consensus of 93,000 jobs, after 165,000 the prior month, and a 0.3% monthly rise in hourly pay. According to CME’s FedWatch tool, the market sees a 92% chance that the Fed raises rates by a quarter point at its December meeting. The 10-year yield stays at 5.08%.",
+          "sources": [
+            {
+              "nom": "TipRanks",
+              "url": "https://www.tipranks.com/news/stock-market-today-dec-4-markets-await-jobs-report-openai-revenue-miss-weighs-on-sentiment"
+            },
+            {
+              "nom": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-jobs-090432413.html"
+            }
+          ],
+          "impacts": [
+            {
+              "etf": "XLF",
+              "direction": "hausse",
+              "raison_fr": "Des taux plus élevés permettent aux banques de mieux gagner leur vie sur les prêts, et le secteur souffre peu de l’inquiétude sur l’IA. Un rapport très faible, qui ferait craindre un ralentissement, pèserait sur les banques.",
+              "raison_en": "Higher rates let banks earn more on loans, and the sector is little exposed to AI worries. A very weak report, raising fears of a slowdown, would weigh on banks."
+            },
+            {
+              "etf": "XLRE",
+              "direction": "baisse",
+              "raison_fr": "Une hausse des taux de la Fed renchérit le crédit immobilier et pèse sur la valeur des immeubles. Des créations d’emplois nettement sous les attentes feraient baisser les taux et aideraient le secteur.",
+              "raison_en": "A Fed rate hike makes property credit costlier and weighs on building values. Job gains well below expectations would pull yields down and help the sector."
+            }
+          ]
+        },
+        {
+          "titre_fr": "Le pétrole recule encore, les stocks américains pesant plus que les attaques à Ormuz",
+          "titre_en": "Oil falls again as US stockpiles outweigh the attacks in Hormuz",
+          "resume_fr": "Le Brent perdait 84 cents, soit 0,90 %, à 92,10 dollars le baril vendredi vers 4 h 21 GMT, après une chute de 2,5 % jeudi, et le pétrole américain cédait 0,92 % à 83,58 dollars après 3 % de baisse la veille, selon Reuters repris par Yahoo Finance. Les chiffres officiels publiés mercredi ont montré une hausse des stocks de brut et de carburants aux États-Unis. L’Iran continue d’attaquer des pétroliers dans le détroit d’Ormuz, mais les chargements du Golfe sont restés au-dessus de 80 % de leur niveau d’avant-guerre en novembre, selon Vortexa. Des analystes d’ANZ voient surtout des investisseurs qui allègent leurs positions avant le week-end.",
+          "resume_en": "Brent was down 84 cents, or 0.90%, at $92.10 a barrel on Friday around 4:21 GMT, after a 2.5% drop on Thursday, and US crude fell 0.92% to $83.58 after a 3% decline the day before, according to Reuters via Yahoo Finance. Official data released on Wednesday showed higher US crude and fuel stockpiles. Iran keeps attacking tankers in the Strait of Hormuz, but Gulf loadings stayed above 80% of pre-war levels in November, according to Vortexa. ANZ analysts mostly see investors trimming positions ahead of the weekend.",
+          "sources": [
+            {
+              "nom": "Reuters via Yahoo Finance",
+              "url": "https://finance.yahoo.com/energy/articles/oil-extends-decline-rising-us-044331186.html"
+            }
+          ],
+          "impacts": [
+            {
+              "etf": "XLE",
+              "direction": "baisse",
+              "raison_fr": "Un baril qui baisse pour la deuxième séance réduit les profits attendus des producteurs. Une nouvelle attaque grave dans le Golfe ferait vite remonter les prix.",
+              "raison_en": "Oil falling for a second session cuts producers’ expected profits. A new serious attack in the Gulf would quickly push prices back up."
+            }
+          ]
+        },
+        {
+          "titre_fr": "L’or et l’argent reculent nettement avant les chiffres de l’emploi",
+          "titre_en": "Gold and silver fall sharply ahead of the jobs data",
+          "resume_fr": "L’once d’or reculait de 1,51 % à 3 713 dollars et celle d’argent de 3,55 % à 44 dollars vendredi matin, heure de l’Inde, selon Business Today, qui évoque des prises de bénéfices après une forte hausse la semaine précédente. Un peu plus tard, le contrat à terme sur l’or perdait 2,93 % à 3 660,60 dollars, selon Yahoo Finance. L’indice du dollar évolue près de 105, et les chiffres de l’emploi américain sont vus comme le prochain déclencheur, car ils peuvent influencer la décision de la Fed. Des taux plus élevés rendent l’or, qui ne rapporte pas d’intérêts, moins attrayant.",
+          "resume_en": "Gold was down 1.51% at $3,713 an ounce and silver 3.55% at $44 on Friday morning, India time, according to Business Today, which cites profit-taking after a strong rally the previous week. A little later, gold futures were down 2.93% at $3,660.60, according to Yahoo Finance. The dollar index hovers near 105, and US jobs data are seen as the next trigger because they can shape the Fed’s decision. Higher rates make gold, which pays no interest, less attractive.",
+          "sources": [
+            {
+              "nom": "Business Today",
+              "url": "https://www.businesstoday.in/markets/story/gold-silver-prices-fall-us-jobs-data-to-decide-bullions-next-big-move-571185-2026-12-04"
+            },
+            {
+              "nom": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-jobs-090432413.html"
+            }
+          ],
+          "impacts": [
+            {
+              "etf": "XLB",
+              "direction": "baisse",
+              "raison_fr": "Les mines d’or et de métaux font partie du fonds et suivent la baisse des prix des métaux. Un rapport sur l’emploi faible, qui ferait reculer le dollar et les taux, pourrait relancer l’or.",
+              "raison_en": "Gold and metal miners are part of the fund and follow metal prices lower. A weak jobs report, pulling the dollar and yields down, could revive gold."
+            }
+          ]
+        },
+        {
+          "titre_fr": "Ulta Beauty dépasse les attentes et relève ses prévisions annuelles",
+          "titre_en": "Ulta Beauty beats expectations and raises its full-year outlook",
+          "resume_fr": "Ulta Beauty a publié jeudi soir un bénéfice ajusté de 5,90 dollars par action au troisième trimestre, contre 5,63 attendus, et un chiffre d’affaires de 3,08 milliards de dollars, en hausse de 7,8 %, au-dessus des 2,99 milliards prévus, selon Investing.com. Les ventes à magasins comparables ont progressé de 5,8 %. Le distributeur de produits de beauté relève sa prévision de croissance des ventes annuelles à 7,9 % à 8,0 %, contre 6,7 % à 7,2 % auparavant, mais sa prévision de bénéfice par action, de 29,05 à 29,25 dollars, reste un peu sous les 29,38 attendus. TD Cowen juge que la beauté reste l’une des catégories les plus solides de cette saison des fêtes.",
+          "resume_en": "Ulta Beauty reported on Thursday evening adjusted third-quarter earnings of $5.90 per share, versus $5.63 expected, and revenue of $3.08 billion, up 7.8%, above the $2.99 billion forecast, according to Investing.com. Comparable sales rose 5.8%. The beauty retailer raises its full-year sales growth forecast to 7.9% to 8.0%, from 6.7% to 7.2%, but its earnings per share outlook of $29.05 to $29.25 remains slightly below the $29.38 expected. TD Cowen says beauty remains one of the strongest categories this holiday season.",
+          "sources": [
+            {
+              "nom": "Investing.com",
+              "url": "https://www.investing.com/news/stock-market-news/ulta-beauty-stock-rises-2-as-earnings-and-revenue-top-estimates-5065411"
+            }
+          ],
+          "impacts": [
+            {
+              "etf": "XLY",
+              "direction": "hausse",
+              "raison_fr": "De bonnes ventes chez Ulta et un carburant moins cher suggèrent que les ménages continuent de dépenser pour les fêtes. Mais Amazon et Tesla pèsent lourd dans le fonds et pourraient suivre la baisse de la tech.",
+              "raison_en": "Strong sales at Ulta and cheaper fuel suggest households keep spending for the holidays. But Amazon and Tesla weigh heavily in the fund and could follow tech lower."
+            }
+          ]
+        }
+      ],
+      "a_surveiller_fr": [
+        "8 h 30 : rapport sur l’emploi de novembre (86 000 créations attendues selon Reuters, chômage à 4,1 %).",
+        "Aujourd’hui : indice préliminaire de confiance des consommateurs de l’Université du Michigan pour décembre (51,5 le mois précédent).",
+        "Semaine prochaine : réunion de la Fed, avec 92 % de chances d’une hausse d’un quart de point selon le CME."
+      ],
+      "a_surveiller_en": [
+        "8:30 a.m.: November jobs report (86,000 jobs expected according to Reuters, unemployment at 4.1%).",
+        "Today: University of Michigan preliminary consumer sentiment index for December (51.5 the prior month).",
+        "Next week: Fed meeting, with a 92% chance of a quarter-point hike according to CME."
+      ]
+    },
+    {
       "date": "2026-12-03",
       "horizon": {
         "du": "2026-12-03",
