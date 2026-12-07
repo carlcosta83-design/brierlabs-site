@@ -1,6 +1,150 @@
 {
   "editions": [
     {
+      "date": "2026-12-07",
+      "horizon": {
+        "du": "2026-12-07",
+        "au": "2026-12-07"
+      },
+      "redige_par": "Claude (Anthropic)",
+      "titre_fr": "Nvidia retarde un rapport, l’emploi recule et la Fed s’apprête à monter ses taux",
+      "titre_en": "Nvidia delays a filing, jobs slip and the Fed gets ready to raise rates",
+      "intro_fr": "Quatre nouvelles pour la séance de ce lundi 7 décembre, au début d’une semaine chargée avec la décision de la Fed mercredi et l’inflation jeudi. Les contrats à terme sur le Nasdaq 100 reculent d’environ 0,5 % après les ennuis comptables de Nvidia, tandis que le pétrole remonte après une nouvelle attaque contre un pétrolier et que le bitcoin rebondit.",
+      "intro_en": "Four stories for the session of Monday 7 December, at the start of a busy week with the Fed decision on Wednesday and inflation data on Thursday. Nasdaq 100 futures are down about 0.5% after Nvidia’s accounting troubles, while oil climbs after another tanker attack and bitcoin rebounds.",
+      "nouvelles": [
+        {
+          "titre_fr": "Nvidia retarde son rapport trimestriel et reconnaît des failles dans ses contrôles financiers",
+          "titre_en": "Nvidia delays its quarterly filing and admits weaknesses in its financial controls",
+          "resume_fr": "Vendredi après la clôture, Nvidia a prévenu le gendarme boursier américain (SEC) qu’il ne pourrait pas déposer à temps son rapport du troisième trimestre, une première depuis 2006, selon StockAnalysis. Le groupe dit avoir trouvé des « faiblesses importantes » dans ses contrôles internes, sans erreur dans les comptes déjà publiés, et précise que l’avis de son auditeur PwC sur ces contrôles ne doit plus être pris en compte. Il compte déposer le rapport d’ici mercredi 9 décembre. L’action a perdu 7,8 % vendredi, puis 2,7 % de plus après la clôture. Lundi vers 6 h, les contrats à terme sur le Nasdaq 100 cédaient 0,50 %, contre 0,09 % pour le S&P 500, selon Yahoo Finance.",
+          "resume_en": "On Friday after the close, Nvidia told the US securities regulator (SEC) that it could not file its third-quarter report on time, a first since 2006, according to StockAnalysis. The company says it found “material weaknesses” in its internal controls, with no errors in accounts already published, and says its auditor PwC’s opinion on those controls should no longer be relied on. It plans to file the report by Wednesday, 9 December. The stock lost 7.8% on Friday, then 2.7% more after the close. On Monday around 6 a.m., Nasdaq 100 futures were down 0.50%, versus 0.09% for the S&P 500, according to Yahoo Finance.",
+          "sources": [
+            {
+              "nom": "StockAnalysis",
+              "url": "https://stockanalysis.com/news/nvidia-delays-10-q-material-weaknesses/"
+            },
+            {
+              "nom": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-7-dow-sp-500-nasdaq-092820982.html"
+            }
+          ],
+          "impacts": [
+            {
+              "etf": "XLK",
+              "direction": "baisse",
+              "raison_fr": "Nvidia est l’un des plus gros poids du fonds, et le doute sur ses comptes s’ajoute à la crainte sur les revenus de l’IA. Un dépôt rapide du rapport, sans mauvaise surprise, pourrait déclencher un rebond.",
+              "raison_en": "Nvidia is one of the fund’s largest weights, and doubt about its accounts adds to worries about AI revenue. A quick filing with no bad surprise could spark a rebound."
+            },
+            {
+              "etf": "XLV",
+              "direction": "hausse",
+              "raison_fr": "Quand la tech vacille, les investisseurs se tournent souvent vers la santé, jugée plus stable. Si les acheteurs reviennent en force sur les puces, ce repli perdrait son intérêt.",
+              "raison_en": "When tech wobbles, investors often turn to health care, seen as steadier. If buyers rush back into chipmakers, that shift would lose its appeal."
+            }
+          ]
+        },
+        {
+          "titre_fr": "L’emploi recule en novembre, mais la Fed devrait quand même relever ses taux mercredi",
+          "titre_en": "Jobs fall in November, but the Fed is still expected to raise rates on Wednesday",
+          "resume_fr": "Selon le Bureau des statistiques du travail, l’économie américaine a perdu 6 000 emplois en novembre, et les chiffres de septembre et d’octobre ont été révisés en baisse de 78 000 au total. Le chômage est à 4,0 % et le salaire horaire a augmenté de 0,2 % sur un mois et de 3,0 % sur un an. Les prévisions tablaient sur 90 000 créations, selon Yahoo Finance, et les paris sur une hausse d’un demi-point ont reculé. Le marché attend toujours une hausse d’un quart de point mercredi, qui porterait le taux directeur entre 4,00 % et 4,25 %, selon TipRanks. Le taux à dix ans recule à 5,02 %.",
+          "resume_en": "According to the Bureau of Labor Statistics, the US economy lost 6,000 jobs in November, and September and October figures were revised down by a combined 78,000. Unemployment is at 4.0% and hourly pay rose 0.2% over the month and 3.0% over the year. Forecasts called for 90,000 new jobs, according to Yahoo Finance, and bets on a half-point hike have faded. The market still expects a quarter-point hike on Wednesday, which would lift the policy rate to 4.00% to 4.25%, according to TipRanks. The 10-year yield slips to 5.02%.",
+          "sources": [
+            {
+              "nom": "Bureau of Labor Statistics",
+              "url": "https://www.bls.gov/news.release/empsit.nr0.htm"
+            },
+            {
+              "nom": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/markets/stocks/articles/stocks-drop-traders-struggle-recover-031250372.html"
+            },
+            {
+              "nom": "TipRanks",
+              "url": "https://www.tipranks.com/news/stock-market-today-dec-7-markets-turn-to-feds-interest-rate-decision-cpi-report"
+            }
+          ],
+          "impacts": [
+            {
+              "etf": "XLU",
+              "direction": "hausse",
+              "raison_fr": "Des taux longs qui reculent rendent plus attrayants les dividendes réguliers des services publics, un secteur peu sensible au ralentissement de l’emploi. Une remontée des taux avant la Fed ou l’inflation de jeudi annulerait cet avantage.",
+              "raison_en": "Falling long-term yields make utilities’ steady dividends more attractive, and the sector is little affected by a weaker job market. Yields rising again before the Fed or Thursday’s inflation data would erase that edge."
+            },
+            {
+              "etf": "XLRE",
+              "direction": "hausse",
+              "raison_fr": "L’immobilier profite d’un taux à dix ans en baisse, qui allège le coût du crédit. Mais si la Fed laisse entendre d’autres hausses en 2027, les taux pourraient vite remonter.",
+              "raison_en": "Real estate benefits from a lower 10-year yield, which eases borrowing costs. But if the Fed hints at more hikes in 2027, yields could climb again quickly."
+            }
+          ]
+        },
+        {
+          "titre_fr": "Le pétrole remonte après l’attaque d’un pétrolier au large des Émirats",
+          "titre_en": "Oil climbs after a tanker is attacked off the UAE",
+          "resume_fr": "Le Brent remontait à 92,99 dollars le baril et le pétrole américain à 84,43 dollars lundi vers 0 h 40 à New York, après une baisse de près de 4 % sur les deux séances précédentes, selon TokenPost et Yahoo Finance. Un pétrolier sous pavillon indien a été touché par un « projectile non identifié » près de Fujaïrah, sur la côte est des Émirats arabes unis, après une série d’incidents autour du détroit d’Ormuz. La hausse reste limitée par l’Agence internationale de l’énergie, qui prévoit un retour à un surplus mondial de pétrole l’an prochain. Selon TipRanks, le Brent gagnait 1,10 % à 92,70 dollars vers 5 h 43.",
+          "resume_en": "Brent rose to $92.99 a barrel and US crude to $84.43 on Monday around 12:40 a.m. New York time, after falling nearly 4% over the previous two sessions, according to TokenPost and Yahoo Finance. An Indian-flagged tanker was hit by an “unidentified projectile” near Fujairah, on the east coast of the United Arab Emirates, after a series of incidents around the Strait of Hormuz. Gains are capped by the International Energy Agency, which expects a return to a global oil surplus next year. According to TipRanks, Brent was up 1.10% at $92.70 around 5:43 a.m.",
+          "sources": [
+            {
+              "nom": "TokenPost",
+              "url": "https://www.tokenpost.com/news/investing/70173"
+            },
+            {
+              "nom": "TipRanks",
+              "url": "https://www.tipranks.com/news/stock-market-today-dec-7-markets-turn-to-feds-interest-rate-decision-cpi-report"
+            }
+          ],
+          "impacts": [
+            {
+              "etf": "XLE",
+              "direction": "hausse",
+              "raison_fr": "Un baril plus cher augmente les profits attendus des producteurs de pétrole. Si aucun nouvel incident ne survient, la prévision d’un surplus l’an prochain pourrait vite faire retomber les prix.",
+              "raison_en": "Higher oil prices lift producers’ expected profits. If no new incident occurs, the forecast of a surplus next year could quickly push prices back down."
+            },
+            {
+              "etf": "XLI",
+              "direction": "baisse",
+              "raison_fr": "Les compagnies aériennes et les transporteurs du fonds paient plus cher leur carburant quand le pétrole monte. Une baisse des taux qui soutient les valeurs liées à l’économie pourrait compenser.",
+              "raison_en": "Airlines and transport companies in the fund pay more for fuel when oil rises. Lower yields supporting economy-linked stocks could offset that."
+            }
+          ]
+        },
+        {
+          "titre_fr": "Le bitcoin rebondit après les assurances d’Anthropic et d’OpenAI sur le chiffrement",
+          "titre_en": "Bitcoin rebounds after Anthropic and OpenAI reassure on encryption",
+          "resume_fr": "Le bitcoin remontait à 48 545 dollars lundi à 3 h 57 à New York, contre un plus bas d’environ 40 900 dollars samedi, son niveau le plus faible en près de trois ans, selon StockAnalysis. Il avait chuté après un avertissement de l’agence de sécurité nationale (NSA) sur des failles du chiffrement actuel découvertes par des modèles d’IA. Dans un communiqué commun samedi, Anthropic et OpenAI ont assuré que ces failles ne font pas courir de « risque immédiat » au public et qu’elles passeront leurs systèmes à un chiffrement résistant aux ordinateurs quantiques au premier semestre 2027. Les valeurs de l’informatique quantique montaient avant l’ouverture, IonQ de plus de 6 %, selon Investing.com.",
+          "resume_en": "Bitcoin climbed back to $48,545 on Monday at 3:57 a.m. New York time, from a low of about $40,900 on Saturday, its weakest level in nearly three years, according to StockAnalysis. It had tumbled after a warning from the National Security Agency (NSA) about weaknesses in current encryption found by AI models. In a joint statement on Saturday, Anthropic and OpenAI said these weaknesses pose no “immediate risk” to the public and that they will move their systems to quantum-resistant encryption in the first half of 2027. Quantum computing stocks were rising before the open, with IonQ up more than 6%, according to Investing.com.",
+          "sources": [
+            {
+              "nom": "StockAnalysis",
+              "url": "https://stockanalysis.com/news/bitcoin-rebounds-48000-ai-labs-fears/"
+            },
+            {
+              "nom": "Investing.com",
+              "url": "https://www.investing.com/news/stock-market-news/quantum-stocks-jump-after-openai-and-anthropics-2027-encryption-pivot-5070316"
+            }
+          ],
+          "impacts": [
+            {
+              "etf": "XLF",
+              "direction": "hausse",
+              "raison_fr": "Des plateformes d’échange de cryptomonnaies comme Coinbase et Robinhood font partie du fonds et profitent du rebond du bitcoin. Les banques, bien plus lourdes dans le fonds, pourraient souffrir de taux en baisse et d’une économie qui ralentit.",
+              "raison_en": "Crypto trading platforms such as Coinbase and Robinhood are part of the fund and benefit from bitcoin’s rebound. Banks, which weigh far more in the fund, could suffer from lower yields and a slowing economy."
+            }
+          ]
+        }
+      ],
+      "a_surveiller_fr": [
+        "Aujourd’hui : anticipations d’inflation à un an de la Fed de New York pour novembre (3,85 % attendu, 3,91 % le mois précédent).",
+        "Aujourd’hui : crédit à la consommation d’octobre (14,1 milliards de dollars attendus) et résultats de Toll Brothers.",
+        "Mercredi : décision de la Fed, avec une hausse d’un quart de point attendue, et date limite du rapport trimestriel de Nvidia.",
+        "Jeudi : indice des prix à la consommation de novembre."
+      ],
+      "a_surveiller_en": [
+        "Today: New York Fed one-year inflation expectations for November (3.85% expected, 3.91% the prior month).",
+        "Today: October consumer credit ($14.1 billion expected) and Toll Brothers earnings.",
+        "Wednesday: Fed decision, with a quarter-point hike expected, and Nvidia’s quarterly report deadline.",
+        "Thursday: November consumer price index."
+      ]
+    },
+    {
       "date": "2026-12-04",
       "horizon": {
         "du": "2026-12-04",
