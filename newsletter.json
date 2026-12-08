@@ -1,6 +1,154 @@
 {
   "editions": [
     {
+      "date": "2026-12-08",
+      "horizon": {
+        "du": "2026-12-08",
+        "au": "2026-12-08"
+      },
+      "redige_par": "Claude (Anthropic)",
+      "titre_fr": "Les puces se reprennent, Tesla reste sous pression et la Fed ouvre sa réunion",
+      "titre_en": "Chipmakers recover, Tesla stays under pressure and the Fed opens its meeting",
+      "intro_fr": "Quatre nouvelles pour la séance de ce mardi 8 décembre, premier jour de la réunion de la Fed. Après deux baisses d’environ 1 % du S&P 500, les contrats à terme remontent, menés par le Nasdaq 100 et un rebond de Nvidia, tandis que Tesla prolonge sa chute et que le pétrole recule pour la quatrième séance de suite.",
+      "intro_en": "Four stories for the session of Tuesday 8 December, the first day of the Fed meeting. After two drops of about 1% for the S&P 500, futures are climbing, led by the Nasdaq 100 and a rebound in Nvidia, while Tesla extends its slide and oil falls for a fourth straight session.",
+      "nouvelles": [
+        {
+          "titre_fr": "Nvidia et les valeurs des puces rebondissent avant l’ouverture après quatre jours de baisse",
+          "titre_en": "Nvidia and chip stocks rebound before the open after four days of losses",
+          "resume_fr": "Nvidia a clôturé lundi en baisse de 5,7 % à 130,87 dollars, après le report de son rapport trimestriel et l’annonce de faiblesses dans ses contrôles internes, selon AP. Micron a perdu 6,7 % et Broadcom 2,2 %. Mardi vers 5 h, Nvidia gagnait 1,4 % avant l’ouverture, après une chute de plus de 16 % en quatre séances, selon PiQ. Les contrats à terme sur le Nasdaq 100 progressaient d’environ 0,9 % vers 4 h, selon Yahoo Finance. Le groupe doit déposer son rapport d’ici mercredi, et son patron Jensen Huang est attendu jeudi devant la commission du renseignement de la Chambre, sur la façon dont des puces ont fini en Chine.",
+          "resume_en": "Nvidia closed Monday down 5.7% at $130.87, after delaying its quarterly report and disclosing weaknesses in its internal controls, according to AP. Micron lost 6.7% and Broadcom 2.2%. On Tuesday around 5 a.m., Nvidia was up 1.4% before the open, after falling more than 16% over four sessions, according to PiQ. Nasdaq 100 futures were up about 0.9% around 4 a.m., according to Yahoo Finance. The company must file its report by Wednesday, and CEO Jensen Huang is due Thursday before the House intelligence committee over how chips ended up in China.",
+          "sources": [
+            {
+              "nom": "AP (KSAT)",
+              "url": "https://www.ksat.com/business/2026/12/08/asian-stocks-advance-after-nvidia-and-other-ai-stocks-drag-wall-st-lower/"
+            },
+            {
+              "nom": "PiQ",
+              "url": "https://piqmarkets.com/story/us-futures-edge-higher-as-nvidia-rebounds-before-fed-meeting"
+            },
+            {
+              "nom": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-dec-8-dow-sp-500-nasdaq-091431911.html"
+            }
+          ],
+          "impacts": [
+            {
+              "etf": "XLK",
+              "direction": "hausse",
+              "raison_fr": "Après une forte baisse, les acheteurs reviennent sur les fabricants de puces, très lourds dans le fonds. Une nouvelle inquiétante sur l’enquête interne de Nvidia ou sur les ventes en Chine pourrait vite effacer ce rebond.",
+              "raison_en": "After a steep drop, buyers are returning to chipmakers, which weigh heavily in the fund. Worrying news on Nvidia’s internal investigation or its sales to China could quickly erase this rebound."
+            },
+            {
+              "etf": "XLP",
+              "direction": "baisse",
+              "raison_fr": "Quand les investisseurs reprennent des risques sur la tech, les valeurs prudentes comme l’alimentation et les produits ménagers sont souvent délaissées. Si le rebond des puces s’essouffle dans la matinée, ces valeurs refuges retrouveraient la faveur du marché.",
+              "raison_en": "When investors take on risk again in tech, cautious stocks such as food and household goods are often left behind. If the chip rebound fades during the morning, these safe havens would regain favor."
+            }
+          ]
+        },
+        {
+          "titre_fr": "Tesla prolonge sa chute après la fin des discussions de fusion avec SpaceX",
+          "titre_en": "Tesla extends its slide after merger talks with SpaceX end",
+          "resume_fr": "Tesla et SpaceX ont annoncé lundi, dans des documents officiels, l’arrêt de leurs discussions de fusion, faute d’accord sur les conditions, notamment la valorisation. L’action Tesla a perdu environ 10 % lundi, soit environ 168 milliards de dollars de valeur boursière, sa plus forte perte en dollars sur une journée, selon les calculs de Yahoo Finance. L’analyste Dan Ives (Yorkville) estime que « le prix a toujours été le problème ». Mardi vers 5 h, Tesla reculait encore de 1,8 % avant l’ouverture, selon PiQ.",
+          "resume_en": "Tesla and SpaceX said on Monday, in official filings, that they had ended merger talks after failing to agree on terms, including valuation. Tesla shares lost about 10% on Monday, or roughly $168 billion in market value, its biggest one-day loss in dollar terms, according to Yahoo Finance calculations. Analyst Dan Ives (Yorkville) said “price was always the issue.” On Tuesday around 5 a.m., Tesla was down another 1.8% before the open, according to PiQ.",
+          "sources": [
+            {
+              "nom": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/markets/article/tesla-stock-sees-record-176b-wipeout-as-spacex-merger-talks-collapse-213853748.html"
+            },
+            {
+              "nom": "PiQ",
+              "url": "https://piqmarkets.com/story/us-futures-edge-higher-as-nvidia-rebounds-before-fed-meeting"
+            }
+          ],
+          "impacts": [
+            {
+              "etf": "XLY",
+              "direction": "baisse",
+              "raison_fr": "Tesla est l’un des plus gros poids du fonds, et sa baisse continue avant l’ouverture. Les résultats d’AutoZone ce matin ou un rebond de Tesla après une chute aussi forte pourraient limiter les dégâts.",
+              "raison_en": "Tesla is one of the fund’s largest weights, and its decline continues before the open. AutoZone’s results this morning or a Tesla bounce after such a steep drop could limit the damage."
+            }
+          ]
+        },
+        {
+          "titre_fr": "La Fed entame deux jours de réunion, avec une hausse de taux presque certaine mercredi",
+          "titre_en": "The Fed begins a two-day meeting, with a rate hike almost certain on Wednesday",
+          "resume_fr": "La Réserve fédérale ouvre mardi une réunion de deux jours et annoncera sa décision mercredi. Selon l’outil CME FedWatch cité par TipRanks, le marché voit environ 95 % de chances d’une hausse d’un quart de point. L’inflation reste nettement au-dessus de 3 %, loin de l’objectif de 2 % de la Fed, et les économistes attendent environ 3,7 % sur un an pour l’indice des prix de novembre publié jeudi, selon AP. Le taux à dix ans reculait légèrement à 5,00 % mardi matin, contre 5,01 %.",
+          "resume_en": "The Federal Reserve opens a two-day meeting on Tuesday and will announce its decision on Wednesday. According to the CME FedWatch tool cited by TipRanks, the market sees about a 95% chance of a quarter-point hike. Inflation remains well above 3%, far from the Fed’s 2% goal, and economists expect about 3.7% year-over-year for the November consumer price index due Thursday, according to AP. The 10-year yield eased slightly to 5.00% on Tuesday morning, from 5.01%.",
+          "sources": [
+            {
+              "nom": "TipRanks",
+              "url": "https://www.tipranks.com/news/stock-market-today-dec-8-markets-focus-on-feds-interest-rate-decision"
+            },
+            {
+              "nom": "AP (KSAT)",
+              "url": "https://www.ksat.com/business/2026/12/08/asian-stocks-advance-after-nvidia-and-other-ai-stocks-drag-wall-st-lower/"
+            }
+          ],
+          "impacts": [
+            {
+              "etf": "XLRE",
+              "direction": "baisse",
+              "raison_fr": "Avec un taux à dix ans autour de 5 % et une hausse attendue mercredi, le crédit reste cher pour l’immobilier, et les investisseurs préfèrent la tech ce matin. Une nette baisse des taux longs avant la décision soutiendrait au contraire le secteur.",
+              "raison_en": "With the 10-year yield around 5% and a hike expected on Wednesday, borrowing stays expensive for real estate, and investors favor tech this morning. A clear drop in long-term yields before the decision would instead support the sector."
+            },
+            {
+              "etf": "XLU",
+              "direction": "baisse",
+              "raison_fr": "Les services publics, achetés pour leurs dividendes réguliers, sont moins attrayants quand les obligations rapportent 5 % et que le marché reprend des risques. Si la tech rechute, les investisseurs pourraient revenir vers ces valeurs stables.",
+              "raison_en": "Utilities, bought for their steady dividends, look less attractive when bonds pay 5% and the market takes on risk again. If tech falls back, investors could return to these steady stocks."
+            }
+          ]
+        },
+        {
+          "titre_fr": "Le pétrole recule pour la quatrième séance malgré les attaques dans le détroit d’Ormuz",
+          "titre_en": "Oil falls for a fourth session despite attacks in the Strait of Hormuz",
+          "resume_fr": "Le Brent reculait de 0,5 % à 89,41 dollars le baril mardi matin et le pétrole américain de 0,6 % à 81,09 dollars, selon AP. C’est une quatrième baisse de suite, selon Eurasia Business News. Les opérateurs jugent l’offre abondante malgré de nouvelles attaques contre des pétroliers près du détroit d’Ormuz. Selon le vice-Premier ministre russe Alexandre Novak, cité par TipRanks, l’alliance OPEP+ gardera ses limites de production actuelles jusqu’en 2027.",
+          "resume_en": "Brent fell 0.5% to $89.41 a barrel on Tuesday morning and US crude 0.6% to $81.09, according to AP. It is a fourth straight decline, according to Eurasia Business News. Traders see supply as ample despite new attacks on tankers near the Strait of Hormuz. According to Russian Deputy Prime Minister Alexander Novak, cited by TipRanks, the OPEC+ alliance will keep its current production limits through 2027.",
+          "sources": [
+            {
+              "nom": "AP (KSAT)",
+              "url": "https://www.ksat.com/business/2026/12/08/asian-stocks-advance-after-nvidia-and-other-ai-stocks-drag-wall-st-lower/"
+            },
+            {
+              "nom": "Eurasia Business News",
+              "url": "https://eurasiabusinessnews.com/2026/12/08/stock-market-today-december-8-2026-futures-rise-before-the-fed-meeting-after-two-tech-sell-offs/"
+            },
+            {
+              "nom": "TipRanks",
+              "url": "https://www.tipranks.com/news/stock-market-today-dec-8-markets-focus-on-feds-interest-rate-decision"
+            }
+          ],
+          "impacts": [
+            {
+              "etf": "XLE",
+              "direction": "baisse",
+              "raison_fr": "Un baril qui recule réduit les profits attendus des producteurs de pétrole, et le marché préfère ce matin la tech. Une nouvelle attaque grave dans le détroit d’Ormuz pourrait faire remonter les prix rapidement.",
+              "raison_en": "A falling oil price cuts producers’ expected profits, and the market favors tech this morning. A new serious attack in the Strait of Hormuz could send prices back up quickly."
+            },
+            {
+              "etf": "XLI",
+              "direction": "hausse",
+              "raison_fr": "Les compagnies aériennes et les transporteurs du fonds profitent d’un carburant moins cher. Des taux élevés qui pèsent sur l’activité pourraient freiner ce gain.",
+              "raison_en": "Airlines and transport companies in the fund benefit from cheaper fuel. High interest rates weighing on business activity could hold back that gain."
+            }
+          ]
+        }
+      ],
+      "a_surveiller_fr": [
+        "Aujourd’hui : début de la réunion de deux jours de la Fed ; décision mercredi, avec une hausse d’un quart de point attendue.",
+        "Aujourd’hui : optimisme des petites entreprises NFIB de novembre (98,4 attendu) et productivité du troisième trimestre, chiffre final (4,2 % attendu).",
+        "Avant l’ouverture : résultats d’AutoZone (35,24 dollars par action attendus). Après la clôture : Lululemon, Synopsys, GameStop et Casey’s.",
+        "Mercredi : date limite du rapport trimestriel de Nvidia. Jeudi : indice des prix de novembre et audition de Jensen Huang à la Chambre."
+      ],
+      "a_surveiller_en": [
+        "Today: start of the Fed’s two-day meeting; decision on Wednesday, with a quarter-point hike expected.",
+        "Today: November NFIB small business optimism (98.4 expected) and final third-quarter productivity (4.2% expected).",
+        "Before the open: AutoZone earnings ($35.24 per share expected). After the close: Lululemon, Synopsys, GameStop and Casey’s.",
+        "Wednesday: deadline for Nvidia’s quarterly report. Thursday: November consumer prices and Jensen Huang’s House hearing."
+      ]
+    },
+    {
       "date": "2026-12-07",
       "horizon": {
         "du": "2026-12-07",
