@@ -1,6 +1,168 @@
 {
   "editions": [
     {
+      "date": "2026-12-09",
+      "horizon": {
+        "du": "2026-12-09",
+        "au": "2026-12-09"
+      },
+      "redige_par": "Claude (Anthropic)",
+      "titre_fr": "Jour de Fed : les puces reculent, Lululemon chute et le pétrole reste près de 90 dollars",
+      "titre_en": "Fed day: chipmakers slip, Lululemon tumbles and oil stays near $90",
+      "intro_fr": "Quatre nouvelles pour la séance de ce mercredi 9 décembre, jour de la décision de la Fed à 14 h. Après une hausse de 0,5 % du S&P 500 mardi, les contrats à terme reculent, entraînés par les valeurs des puces, alors que Nvidia doit déposer aujourd’hui son rapport trimestriel retardé.",
+      "intro_en": "Four stories for the session of Wednesday 9 December, the day of the Fed decision at 2 p.m. After a 0.5% gain for the S&P 500 on Tuesday, futures are falling, dragged down by chip stocks, as Nvidia must file its delayed quarterly report today.",
+      "nouvelles": [
+        {
+          "titre_fr": "Les valeurs des puces repartent à la baisse le jour où Nvidia doit déposer son rapport",
+          "titre_en": "Chip stocks fall again on the day Nvidia must file its report",
+          "resume_fr": "Vers 5 h 30, les contrats à terme sur le Nasdaq 100 perdaient 1,12 % et ceux sur le S&P 500 0,61 %, selon TipRanks. Le fonds des semi-conducteurs SOXX reculait de près de 2 %, effaçant les gains de mardi, selon Yahoo Finance, et Nvidia perdait 1 % avant l’ouverture, selon PiQ. Nvidia doit déposer aujourd’hui son rapport trimestriel retardé, avec une date limite à 17 h 30, selon Kiplinger ; le groupe a cité une enquête de son conseil d’administration et un examen de ses contrôles internes. En Asie, Tokyo Electron a chuté de 8 % et SK Hynix de 3,2 %, selon AP. À l’inverse, Synopsys, qui fournit des logiciels de conception de puces, gagnait 7 % après des résultats records, selon Investing.com.",
+          "resume_en": "Around 5:30 a.m., Nasdaq 100 futures were down 1.12% and S&P 500 futures down 0.61%, according to TipRanks. The SOXX semiconductor fund fell nearly 2%, reversing Tuesday’s gains, according to Yahoo Finance, and Nvidia was down 1% before the open, according to PiQ. Nvidia must file its delayed quarterly report today, with a 5:30 p.m. deadline, according to Kiplinger; the company cited a board investigation and a review of its internal controls. In Asia, Tokyo Electron fell 8% and SK Hynix 3.2%, according to AP. On the other hand, Synopsys, which sells chip design software, was up 7% after record results, according to Investing.com.",
+          "sources": [
+            {
+              "nom": "TipRanks",
+              "url": "https://www.tipranks.com/news/stock-market-today-dec-9-futures-waver-ahead-of-feds-interest-rate-decision"
+            },
+            {
+              "nom": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-091741216.html"
+            },
+            {
+              "nom": "PiQ",
+              "url": "https://piqmarkets.com/story/us-equity-futures-slip-as-nvidia-drags-chips-before-fed-decision"
+            },
+            {
+              "nom": "AP (KSAT)",
+              "url": "https://www.ksat.com/business/2026/12/09/asian-stocks-mostly-fall-despite-a-rebound-in-technology-shares-on-wall-street/"
+            },
+            {
+              "nom": "Investing.com",
+              "url": "https://www.investing.com/news/stock-market-news/afterhours-movers-snps-smci-avav-navn-nrix-lulu-432SI-5074726"
+            }
+          ],
+          "impacts": [
+            {
+              "etf": "XLK",
+              "direction": "baisse",
+              "raison_fr": "Les fabricants de puces, très lourds dans le fonds, mènent la baisse avant l’ouverture, et l’incertitude autour du rapport de Nvidia pèse. Le bond de Synopsys ou un rapport de Nvidia déposé sans mauvaise surprise pourrait limiter la baisse.",
+              "raison_en": "Chipmakers, which weigh heavily in the fund, lead the decline before the open, and uncertainty over Nvidia’s report weighs. Synopsys’s jump or a Nvidia report filed without bad surprises could limit the drop."
+            },
+            {
+              "etf": "XLP",
+              "direction": "hausse",
+              "raison_fr": "Quand la tech recule et que la prudence domine avant la Fed, les investisseurs se replient souvent sur l’alimentation et les produits ménagers. Un rebond rapide des puces dans la matinée enlèverait cet avantage.",
+              "raison_en": "When tech falls and caution dominates before the Fed, investors often shift to food and household goods. A quick rebound in chip stocks during the morning would remove that advantage."
+            }
+          ]
+        },
+        {
+          "titre_fr": "La Fed devrait relever ses taux d’un quart de point à 14 h",
+          "titre_en": "The Fed is expected to raise rates by a quarter point at 2 p.m.",
+          "resume_fr": "La Réserve fédérale annoncera sa décision à 14 h, et son président Kevin Warsh tiendra une conférence de presse à 14 h 30, selon Kiplinger. Selon l’outil CME FedWatch cité par TipRanks, le marché voit environ 95 % de chances d’une hausse d’un quart de point, qui porterait la fourchette des taux de 3,75 %-4,00 % à 4,00 %-4,25 %. Ce serait la deuxième hausse de 2026, selon PiQ. Les analystes de StoneX s’attendent à ce que les prévisions des responsables de la Fed montrent, en médiane, deux hausses de plus en 2027. Le taux à dix ans était à 5,02 % et le taux à deux ans à 4,83 %, selon AP.",
+          "resume_en": "The Federal Reserve will announce its decision at 2 p.m., and Chair Kevin Warsh will hold a press conference at 2:30 p.m., according to Kiplinger. According to the CME FedWatch tool cited by TipRanks, the market sees about a 95% chance of a quarter-point hike, which would lift the rate range from 3.75%-4.00% to 4.00%-4.25%. It would be the second hike of 2026, according to PiQ. StoneX analysts expect Fed officials’ projections to show a median of two more hikes in 2027. The 10-year yield stood at 5.02% and the 2-year yield at 4.83%, according to AP.",
+          "sources": [
+            {
+              "nom": "Kiplinger",
+              "url": "https://www.kiplinger.com/investing/live/december-fed-meeting-2026-updates-and-commentary"
+            },
+            {
+              "nom": "TipRanks",
+              "url": "https://www.tipranks.com/news/stock-market-today-dec-9-futures-waver-ahead-of-feds-interest-rate-decision"
+            },
+            {
+              "nom": "PiQ",
+              "url": "https://piqmarkets.com/story/us-equity-futures-slip-as-nvidia-drags-chips-before-fed-decision"
+            },
+            {
+              "nom": "AP (KSAT)",
+              "url": "https://www.ksat.com/business/2026/12/09/asian-stocks-mostly-fall-despite-a-rebound-in-technology-shares-on-wall-street/"
+            }
+          ],
+          "impacts": [
+            {
+              "etf": "XLRE",
+              "direction": "baisse",
+              "raison_fr": "Avec un taux à dix ans au-dessus de 5 % et une hausse des taux attendue, le crédit reste cher pour l’immobilier. Un ton plus doux de Kevin Warsh, laissant entendre une pause en 2027, ferait baisser les taux longs et soutiendrait le secteur.",
+              "raison_en": "With the 10-year yield above 5% and a rate hike expected, borrowing stays expensive for real estate. A softer tone from Kevin Warsh, hinting at a pause in 2027, would push long-term yields down and support the sector."
+            },
+            {
+              "etf": "XLF",
+              "direction": "hausse",
+              "raison_fr": "Des taux plus élevés permettent souvent aux banques de gagner davantage sur leurs prêts, et le secteur est peu exposé à la baisse des puces. Des prévisions annonçant trop de hausses en 2027 feraient craindre un ralentissement et des impayés, ce qui pèserait sur les banques.",
+              "raison_en": "Higher rates often let banks earn more on their loans, and the sector has little exposure to the chip sell-off. Projections showing too many hikes in 2027 would raise fears of a slowdown and unpaid loans, which would weigh on banks."
+            }
+          ]
+        },
+        {
+          "titre_fr": "Le pétrole se maintient près de 90 dollars après une attaque de drone en Arabie saoudite",
+          "titre_en": "Oil holds near $90 after a drone attack in Saudi Arabia",
+          "resume_fr": "Un drone lancé par les Houthis du Yémen a touché mardi une installation gazière à Khamis Mushait, dans le sud de l’Arabie saoudite, selon la coalition menée par Riyad, citée par Wisevoter. Le Brent avait gagné 1,0 % mardi pour clôturer à 90,75 dollars le baril, selon la même source, qui cite Reuters. Mercredi matin, le Brent gagnait 0,1 % à 90,84 dollars, selon AP, puis reculait de 0,2 % à 90,57 dollars vers 5 h 30, selon TipRanks. Les stocks américains de pétrole brut ont augmenté de 2,23 millions de barils la semaine dernière, selon les données de l’API, ce qui limite la hausse des prix.",
+          "resume_en": "A drone launched by Yemen’s Houthis hit a gas facility in Khamis Mushait, in southern Saudi Arabia, on Tuesday, according to the Saudi-led coalition, cited by Wisevoter. Brent had gained 1.0% on Tuesday to settle at $90.75 a barrel, according to the same source, citing Reuters. On Wednesday morning, Brent was up 0.1% at $90.84, according to AP, then down 0.2% at $90.57 around 5:30 a.m., according to TipRanks. US crude stocks rose by 2.23 million barrels last week, according to API data, which limits the rise in prices.",
+          "sources": [
+            {
+              "nom": "Wisevoter (d’après Reuters)",
+              "url": "https://wisevoter.com/world/2026/12/09/brent-crude-rises-houthi-drone-saudi-gas"
+            },
+            {
+              "nom": "AP (KSAT)",
+              "url": "https://www.ksat.com/business/2026/12/09/asian-stocks-mostly-fall-despite-a-rebound-in-technology-shares-on-wall-street/"
+            },
+            {
+              "nom": "TipRanks",
+              "url": "https://www.tipranks.com/news/stock-market-today-dec-9-futures-waver-ahead-of-feds-interest-rate-decision"
+            }
+          ],
+          "impacts": [
+            {
+              "etf": "XLE",
+              "direction": "hausse",
+              "raison_fr": "Un baril proche de 90 dollars et le risque d’autres attaques dans le Golfe soutiennent les producteurs, qui ont peu de lien avec la baisse de la tech. De nouvelles hausses des stocks américains de pétrole ou un recul général des marchés pourraient faire baisser les prix.",
+              "raison_en": "Oil near $90 a barrel and the risk of more attacks in the Gulf support producers, which have little link to the tech decline. Further increases in US oil stocks or a broad market decline could push prices down."
+            }
+          ]
+        },
+        {
+          "titre_fr": "Lululemon et GameStop chutent après leurs résultats",
+          "titre_en": "Lululemon and GameStop tumble after their results",
+          "resume_fr": "Lululemon reculait de 8,7 % avant l’ouverture, après avoir abaissé sa prévision de chiffre d’affaires et annoncé l’abandon des chaussures, selon PiQ. Au troisième trimestre, ses ventes ont baissé de 9 % sur un an, à 2,34 milliards de dollars, et ses ventes à magasins comparables de 13 %, selon Investing.com. Le groupe prévoit de 30 à 35 millions de dollars de charges au quatrième trimestre pour sa sortie des chaussures, selon Finexus. GameStop perdait 5,4 % avant l’ouverture, après un chiffre d’affaires trimestriel inférieur aux attentes, selon PiQ.",
+          "resume_en": "Lululemon was down 8.7% before the open, after cutting its revenue forecast and announcing its exit from footwear, according to PiQ. In the third quarter, its sales fell 9% from a year earlier to $2.34 billion, and comparable sales fell 13%, according to Investing.com. The company expects $30 million to $35 million in fourth-quarter charges for its footwear exit, according to Finexus. GameStop was down 5.4% before the open, after quarterly revenue missed estimates, according to PiQ.",
+          "sources": [
+            {
+              "nom": "PiQ",
+              "url": "https://piqmarkets.com/story/us-equity-futures-slip-as-nvidia-drags-chips-before-fed-decision"
+            },
+            {
+              "nom": "Investing.com",
+              "url": "https://www.investing.com/news/stock-market-news/afterhours-movers-snps-smci-avav-navn-nrix-lulu-432SI-5074726"
+            },
+            {
+              "nom": "Finexus",
+              "url": "https://api.finexus.net/api/news/earnings/135186/html"
+            }
+          ],
+          "impacts": [
+            {
+              "etf": "XLY",
+              "direction": "baisse",
+              "raison_fr": "Les déceptions de Lululemon et de GameStop ravivent les doutes sur les dépenses des ménages, et des taux plus élevés pèsent sur les achats non essentiels. Leur poids dans le fonds est faible : un rebond de Tesla ou d’Amazon suffirait à renverser la tendance.",
+              "raison_en": "Disappointments at Lululemon and GameStop revive doubts about household spending, and higher rates weigh on non-essential purchases. Their weight in the fund is small: a rebound in Tesla or Amazon would be enough to reverse the trend."
+            }
+          ]
+        }
+      ],
+      "a_surveiller_fr": [
+        "14 h : décision de la Fed, avec une hausse d’un quart de point attendue ; 14 h 30 : conférence de presse de Kevin Warsh.",
+        "Aujourd’hui : ventes de logements anciens de novembre (baisse de 2 % attendue sur un mois) et stocks des grossistes d’octobre.",
+        "Après la clôture : résultats de Broadcom et Adobe. 17 h 30 : date limite du rapport trimestriel de Nvidia.",
+        "Jeudi 8 h 30 : indice des prix à la consommation de novembre."
+      ],
+      "a_surveiller_en": [
+        "2 p.m.: Fed decision, with a quarter-point hike expected; 2:30 p.m.: Kevin Warsh’s press conference.",
+        "Today: November existing home sales (2% monthly drop expected) and October wholesale inventories.",
+        "After the close: Broadcom and Adobe earnings. 5:30 p.m.: deadline for Nvidia’s quarterly report.",
+        "Thursday 8:30 a.m.: November consumer price index."
+      ]
+    },
+    {
       "date": "2026-12-08",
       "horizon": {
         "du": "2026-12-08",
