@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Google tag (GTM-K6XMQ34F) : mesure d'audience, juste après <head> comme le demande Google -->
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-K6XMQ34F"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+  </script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Macro map — Brier-Labs</title>
+<meta name="description" content="A world map of macroeconomic conditions: exchange-rate regimes, currency moves, central banks, inflation and government debt, with the rule behind every color.">
+<link rel="icon" href="favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=IBM+Plex+Sans:wght@400;450;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<nav class="nav">
+  <div class="wrap nav-in">
+    <a class="nav-logo" href="index.html"><img src="logo-wordmark.png" alt="Brier-Labs"></a>
+    <div class="nav-menu">
+      <a href="index.html"><span lang="en">Home</span><span lang="fr">Accueil</span></a>
+      <div class="nav-groupe">
+        <button class="nav-deroule" type="button" aria-expanded="false" aria-controls="sous-resultats"><span lang="en">Results</span><span lang="fr">Résultats</span><span class="nav-fleche" aria-hidden="true">▾</span></button>
+        <div class="nav-sous" id="sous-resultats" hidden>
+          <a href="results.html"><span lang="en">Daily results</span><span lang="fr">Résultats quotidiens</span></a>
+          <a href="method.html"><span lang="en">Method</span><span lang="fr">Méthode</span></a>
+        </div>
+      </div>
+      <div class="nav-groupe">
+        <button class="nav-deroule on" type="button" aria-expanded="false" aria-controls="sous-recherche"><span lang="en">Research</span><span lang="fr">Recherche</span><span class="nav-fleche" aria-hidden="true">▾</span></button>
+        <div class="nav-sous" id="sous-recherche" hidden>
+          <a href="research.html"><span lang="en">Research notes</span><span lang="fr">Notes de recherche</span></a>
+          <a href="macro-map.html" class="on" aria-current="page"><span lang="en">Macro map</span><span lang="fr">Carte macro</span></a>
+        </div>
+      </div>
+      <a href="newsletter.html"><span lang="en">Newsletter</span><span lang="fr">Newsletter</span></a>
+      <a href="updates.html"><span lang="en">Updates</span><span lang="fr">Mises à jour</span></a>
+      <a href="about.html"><span lang="en">About</span><span lang="fr">À propos</span></a>
+      <button class="lang" type="button">FR</button>
+    </div>
+  </div>
+</nav>
+
+<header class="page-head">
+  <div class="wrap">
+    <p class="eyebrow"><span lang="en">Research</span><span lang="fr">Recherche</span></p>
+    <h1 lang="en">Macro map</h1>
+    <h1 lang="fr">Carte macro</h1>
+    <p class="lede" lang="en">Pick a view and the map colors every country by a written rule. Click a country to see the figures behind its color. The figures come from the IMF and the Bank for International Settlements.</p>
+    <p class="lede" lang="fr">Choisissez une vue : la carte colore chaque pays selon une règle écrite. Cliquez sur un pays pour voir les chiffres derrière sa couleur. Les chiffres viennent du FMI et de la Banque des règlements internationaux.</p>
+  </div>
+</header>
+
+<section class="section-tight mm">
+  <div class="wrap">
+    <p class="loading" id="mm-etat"><span lang="en">Loading the map…</span><span lang="fr">Chargement de la carte…</span></p>
+
+    <div id="mm-corps" hidden>
+      <div class="mm-vues" id="mm-vues"></div>
+
+      <div class="mm-tete">
+        <div class="mm-tete-txt">
+          <h2 class="mm-sr" id="mm-titre"></h2>
+          <p class="mm-lecture" id="mm-lecture"></p>
+        </div>
+        <div class="mm-recherche">
+          <label for="mm-cherche"><span lang="en">Find a country</span><span lang="fr">Trouver un pays</span></label>
+          <input id="mm-cherche" type="search" autocomplete="off" spellcheck="false">
+          <ul class="mm-resultats" id="mm-resultats" hidden></ul>
+        </div>
+      </div>
+
+      <div class="mm-grille">
+        <div class="mm-carte" id="mm-carte"></div>
+        <div class="mm-legende" id="mm-legende"></div>
+        <aside class="mm-fiche" id="mm-fiche" aria-live="polite"></aside>
+      </div>
+
+      <div class="mm-regle" id="mm-regle"></div>
+
+      <details class="mm-liste">
+        <summary><span lang="en">All countries in this view</span><span lang="fr">Tous les pays de cette vue</span> (<span id="mm-liste-n"></span>)</summary>
+        <div class="mm-liste-defile">
+          <table>
+            <thead>
+              <tr>
+                <th scope="col"><span lang="en">Country</span><span lang="fr">Pays</span></th>
+                <th scope="col"><span lang="en">Color</span><span lang="fr">Couleur</span></th>
+                <th scope="col" class="mm-num"><span lang="en">Figure</span><span lang="fr">Chiffre</span></th>
+              </tr>
+            </thead>
+            <tbody id="mm-liste-corps"></tbody>
+          </table>
+        </div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-top">
+      <img src="logo-wordmark-white.png" alt="Brier-Labs">
+      <div class="foot-links">
+        <a href="index.html"><span lang="en">Home</span><span lang="fr">Accueil</span></a>
+        <a href="results.html"><span lang="en">Results</span><span lang="fr">Résultats</span></a>
+        <a href="method.html"><span lang="en">Method</span><span lang="fr">Méthode</span></a>
+        <a href="research.html"><span lang="en">Research</span><span lang="fr">Recherche</span></a>
+        <a href="macro-map.html"><span lang="en">Macro map</span><span lang="fr">Carte macro</span></a>
+        <a href="newsletter.html"><span lang="en">Newsletter</span><span lang="fr">Newsletter</span></a>
+        <a href="updates.html"><span lang="en">Updates</span><span lang="fr">Mises à jour</span></a>
+        <a href="about.html"><span lang="en">About</span><span lang="fr">À propos</span></a>
+      </div>
+    </div>
+    <p class="disclaimer" lang="en">Brier-Labs produces automated analysis of publicly available information. It is a research and analysis project, not investment advice, and nothing here is a recommendation to buy or sell any security. Past accuracy does not predict future accuracy. © 2026 Brier-Labs, Montréal.</p>
+    <p class="disclaimer" lang="fr">Brier-Labs produit une analyse automatisée d’informations publiquement disponibles. Il s’agit d’un projet de recherche et d’analyse, non d’un conseil en investissement, et rien ici ne constitue une recommandation d’achat ou de vente. La justesse passée ne préjuge pas de la justesse future. © 2026 Brier-Labs, Montréal.</p>
+  </div>
+</footer>
+
+<script src="config.js"></script>
+<script src="macro.js"></script>
+<script src="site.js"></script>
+</body>
+</html>
