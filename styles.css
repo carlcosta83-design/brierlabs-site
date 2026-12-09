@@ -555,14 +555,15 @@ footer{background:var(--navy);color:#a8bbdd;padding:56px 0 44px;font-size:14.5px
 .mm-pays path{stroke:#ffffff;stroke-width:.6;vector-effect:non-scaling-stroke;cursor:pointer;transition:opacity .15s}
 .mm-pays path.mm-hors{cursor:default;pointer-events:none;fill:url(#mm-hachure)}
 .mm-pays path:hover{stroke:var(--navy);stroke-width:1.1}
-.mm-euro{fill:none;stroke:var(--navy);stroke-width:1.3;vector-effect:non-scaling-stroke;pointer-events:none;display:none}
+/* Zone euro : trait tireté, pour ne pas la confondre avec le pays choisi (trait plein et épais). */
+.mm-euro{fill:none;stroke:var(--navy);stroke-width:1.2;stroke-dasharray:4 3;vector-effect:non-scaling-stroke;pointer-events:none;display:none}
 .mm-svg.avec-euro .mm-euro{display:inline}
 .mm-points g{cursor:pointer;transition:opacity .15s}
 .mm-zone{fill:transparent}
 .mm-point{stroke:#fff;stroke-width:1;vector-effect:non-scaling-stroke}
 .mm-points g:hover .mm-point{stroke:var(--navy)}
-.mm-svg .mm-choisi,.mm-svg .mm-choisi:hover{stroke:var(--ink);stroke-width:1.6}
-.mm-svg g.mm-choisi .mm-point{stroke:var(--ink);stroke-width:1.6}
+.mm-svg .mm-choisi,.mm-svg .mm-choisi:hover{stroke:var(--ink);stroke-width:2.6}
+.mm-svg g.mm-choisi .mm-point{stroke:var(--ink);stroke-width:2.2}
 .mm-filtre .mm-pays path:not(.mm-allume),.mm-filtre .mm-points g:not(.mm-allume){opacity:.16}
 
 .mm-bulle{
@@ -572,7 +573,7 @@ footer{background:var(--navy);color:#a8bbdd;padding:56px 0 44px;font-size:14.5px
 .mm-bulle strong{display:block;color:var(--ink);font-weight:600}
 
 .mm-pastille{display:inline-block;width:12px;height:12px;border-radius:2px;margin-right:8px;vertical-align:-1px;flex:none}
-.mm-cadre{background:#fff;box-shadow:inset 0 0 0 1.5px var(--navy)}
+.mm-cadre{background:#fff;border:1.5px dashed var(--navy);box-sizing:border-box}
 .mm-hachee,.mm-pastille[data-vide]{background:repeating-linear-gradient(45deg,#cfd4dc 0 1.4px,#f4f5f7 1.4px 4px);box-shadow:inset 0 0 0 1px #e1e4e9}
 
 .mm-legende{display:flex;flex-wrap:wrap;gap:6px 8px}
