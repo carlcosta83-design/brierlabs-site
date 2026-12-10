@@ -1,6 +1,186 @@
 {
   "editions": [
     {
+      "date": "2026-12-10",
+      "horizon": {
+        "du": "2026-12-10",
+        "au": "2026-12-10"
+      },
+      "redige_par": "Claude (Anthropic)",
+      "titre_fr": "Inflation à 8 h 30 : l’IA vacille après la pause de Nscale, Birkenstock plonge",
+      "titre_en": "Inflation at 8:30 a.m.: AI wobbles after Nscale’s pause, Birkenstock plunges",
+      "intro_fr": "Cinq nouvelles pour la séance de ce jeudi 10 décembre, au lendemain de la hausse des taux de la Fed. Les contrats à terme reculent, entraînés par les craintes sur le financement des centres de données pour l’IA, avant l’indice des prix à la consommation de novembre publié à 8 h 30.",
+      "intro_en": "Five stories for the session of Thursday 10 December, the day after the Fed’s rate hike. Futures are falling, dragged down by worries over the financing of AI data centers, ahead of the November consumer price index at 8:30 a.m.",
+      "nouvelles": [
+        {
+          "titre_fr": "Nscale suspend le chantier d’un centre de données pour Anthropic, faute de financement",
+          "titre_en": "Nscale pauses work on a data center for Anthropic for lack of financing",
+          "resume_fr": "La société britannique Nscale suspend temporairement la construction de son centre de données de Virginie-Occidentale, lié à un contrat de 45 milliards de dollars avec Anthropic, selon Investing.com, qui cite Bloomberg. Nscale explique que son financement complet n’est pas encore assuré ; elle prévoit une reprise du chantier au premier trimestre 2027 et a renoncé à racheter Anyscale pour 1,65 milliard de dollars. Selon Bloomberg, cité par SWI swissinfo, les contrats à terme sur le Nasdaq 100 ont perdu jusqu’à 1,6 % dans la nuit. Vers 5 h 50, ils reculaient encore de 0,95 %, et ceux sur le S&P 500 de 0,61 %, selon TipRanks.",
+          "resume_en": "UK-based Nscale is temporarily pausing construction of its West Virginia data center, tied to a $45 billion contract with Anthropic, according to Investing.com, citing Bloomberg. Nscale says its full financing is not yet secured; it expects work to resume in the first quarter of 2027 and has dropped its $1.65 billion purchase of Anyscale. According to Bloomberg, cited by SWI swissinfo, Nasdaq 100 futures fell as much as 1.6% overnight. Around 5:50 a.m., they were still down 0.95%, and S&P 500 futures down 0.61%, according to TipRanks.",
+          "sources": [
+            {
+              "nom": "Investing.com (Yahoo Finance)",
+              "url": "https://finance.yahoo.com/technology/ai/articles/nscale-temporarily-pause-construction-anthropic-030017825.html"
+            },
+            {
+              "nom": "Bloomberg (SWI swissinfo)",
+              "url": "https://www.swissinfo.ch/eng/us-stock-futures-decline,-treasuries-extend-gains:-markets-wrap/92516573"
+            },
+            {
+              "nom": "TipRanks",
+              "url": "https://www.tipranks.com/news/stock-market-today-dec-10-futures-jittery-ahead-of-november-cpi-data"
+            }
+          ],
+          "impacts": [
+            {
+              "etf": "XLK",
+              "direction": "baisse",
+              "raison_fr": "Si les centres de données peinent à se financer, les commandes de puces et de serveurs pourraient ralentir, ce qui pèse sur les géants de la tech. Un chiffre d’inflation rassurant à 8 h 30 pourrait relancer les achats sur ces valeurs.",
+              "raison_en": "If data centers struggle to get financing, orders for chips and servers could slow, which weighs on tech giants. A reassuring inflation figure at 8:30 a.m. could revive buying in these stocks."
+            },
+            {
+              "etf": "XLU",
+              "direction": "baisse",
+              "raison_fr": "Une partie de la hausse récente des services publics repose sur la forte demande d’électricité attendue des centres de données ; un chantier suspendu fait douter de cette demande. La baisse des taux longs, qui rend leurs dividendes plus attirants, pourrait compenser.",
+              "raison_en": "Part of utilities’ recent gains rests on the strong power demand expected from data centers; a paused project raises doubts about that demand. Lower long-term yields, which make their dividends more attractive, could offset this."
+            }
+          ]
+        },
+        {
+          "titre_fr": "Nvidia évoque des amendes possibles, Broadcom rassure et Adobe déçoit",
+          "titre_en": "Nvidia flags possible fines, Broadcom reassures and Adobe disappoints",
+          "resume_fr": "Dans son rapport trimestriel déposé avec retard mercredi, Nvidia signale de possibles amendes « significatives » liées à des livraisons à Taïwan et à des manquements à certaines règles américaines d’exportation, selon Investing.com. Le groupe reconnaît aussi des faiblesses dans ses contrôles internes, sans erreur dans ses comptes passés. L’action Nvidia oscillait autour de zéro avant l’ouverture. Broadcom a publié un chiffre d’affaires trimestriel de 35,44 milliards de dollars, au-dessus des 34,88 milliards attendus, et gagnait 1,4 % après la clôture, selon Benzinga. Adobe perdait 5 % : sa prévision de chiffre d’affaires pour 2027, de 27,90 à 28,10 milliards, est inférieure aux 29,02 milliards attendus.",
+          "resume_en": "In its quarterly report filed late on Wednesday, Nvidia flagged possible “material” fines linked to deliveries to Taiwan and breaches of some US export rules, according to Investing.com. The company also acknowledged weaknesses in its internal controls, with no errors in its past accounts. Nvidia shares hovered around flat before the open. Broadcom reported quarterly revenue of $35.44 billion, above the $34.88 billion expected, and was up 1.4% after the close, according to Benzinga. Adobe was down 5%: its 2027 revenue forecast of $27.90 billion to $28.10 billion is below the $29.02 billion expected.",
+          "sources": [
+            {
+              "nom": "Investing.com",
+              "url": "https://investing.com/news/stock-market-news/nvidia-files-delayed-10q-ceo-jensen-huangs-base-salary-reduced-to-1-5077580"
+            },
+            {
+              "nom": "Benzinga",
+              "url": "https://www.benzinga.com/trading-ideas/long-ideas/26/12/64022837/ciena-adobe-and-3-stocks-to-watch-heading-into-thursday"
+            },
+            {
+              "nom": "Investing.com (Yahoo Finance)",
+              "url": "https://finance.yahoo.com/markets/stocks/articles/adobe-shares-fall-q4-beat-214330708.html"
+            }
+          ],
+          "impacts": [
+            {
+              "etf": "XLK",
+              "direction": "baisse",
+              "raison_fr": "Le risque d’amendes pour Nvidia et la chute d’Adobe s’ajoutent aux doutes sur l’IA, alors que Nvidia pèse lourd dans le fonds. Les bons résultats de Broadcom, autre poids lourd, pourraient limiter la baisse.",
+              "raison_en": "The risk of fines for Nvidia and Adobe’s drop add to doubts about AI, and Nvidia weighs heavily in the fund. Strong results from Broadcom, another heavyweight, could limit the decline."
+            }
+          ]
+        },
+        {
+          "titre_fr": "La Fed relève ses taux et annonce d’autres hausses en 2027 ; l’inflation tombe à 8 h 30",
+          "titre_en": "The Fed raises rates and signals more hikes in 2027; inflation data due at 8:30 a.m.",
+          "resume_fr": "La Fed a relevé mercredi ses taux d’un quart de point, à 4,00 %-4,25 %, à l’unanimité, selon Kitco. Ses responsables prévoient au moins un demi-point de hausses supplémentaires en 2027, et 8 sur 18 en voient une troisième. Kevin Warsh a dit que des taux plus élevés devraient tempérer la prise de risque des investisseurs. Le taux à dix ans a reculé à 4,94 %, selon Bloomberg cité par SWI swissinfo. Pour l’inflation de novembre, les économistes attendent 3,7 % sur un an et un recul de 0,1 % sur un mois, et 2,9 % sur un an hors énergie et alimentation, selon Wisevoter.",
+          "resume_en": "The Fed raised rates by a quarter point on Wednesday, to 4.00%-4.25%, unanimously, according to Kitco. Officials project at least another half point of hikes in 2027, and 8 of 18 see a third. Kevin Warsh said higher rates should temper investor risk-taking. The 10-year yield fell to 4.94%, according to Bloomberg cited by SWI swissinfo. For November inflation, economists expect 3.7% over a year and a 0.1% monthly decline, and 2.9% over a year excluding food and energy, according to Wisevoter.",
+          "sources": [
+            {
+              "nom": "Kitco",
+              "url": "https://www.kitco.com/news/off-the-wire/2026-12-09/fed-unanimously-raises-rates-treasury-yields-pull-back"
+            },
+            {
+              "nom": "Bloomberg (SWI swissinfo)",
+              "url": "https://www.swissinfo.ch/eng/us-stock-futures-decline,-treasuries-extend-gains:-markets-wrap/92516573"
+            },
+            {
+              "nom": "Wisevoter",
+              "url": "https://wisevoter.com/world/us/2026/12/10/cpi-report-december-10-inflation-forecast"
+            },
+            {
+              "nom": "TipRanks",
+              "url": "https://www.tipranks.com/news/stock-market-today-dec-10-futures-jittery-ahead-of-november-cpi-data"
+            }
+          ],
+          "impacts": [
+            {
+              "etf": "XLRE",
+              "direction": "baisse",
+              "raison_fr": "La perspective d’autres hausses en 2027 garde le crédit cher pour l’immobilier. Une inflation plus faible que prévu à 8 h 30 ferait encore baisser les taux longs et pourrait renverser la prévision.",
+              "raison_en": "The prospect of more hikes in 2027 keeps borrowing expensive for real estate. Lower-than-expected inflation at 8:30 a.m. would push long-term yields down further and could reverse the call."
+            },
+            {
+              "etf": "XLF",
+              "direction": "hausse",
+              "raison_fr": "Des taux courts plus élevés aident les banques à gagner davantage sur leurs prêts, et le secteur est peu exposé aux craintes sur l’IA. Une courbe des taux qui s’aplatit encore réduirait cette marge et pèserait sur les banques.",
+              "raison_en": "Higher short-term rates help banks earn more on their loans, and the sector has little exposure to AI worries. A yield curve that flattens further would squeeze that margin and weigh on banks."
+            }
+          ]
+        },
+        {
+          "titre_fr": "Le pétrole remonte un peu après des stocks américains plus élevés que prévu",
+          "titre_en": "Oil edges up after bigger-than-expected US stockpiles",
+          "resume_fr": "Le Brent a perdu 1,16 % mercredi pour clôturer à 89,70 dollars le baril, son plus bas niveau en plus de deux semaines, selon Reuters repris par The Star. Les stocks américains de pétrole brut ont augmenté de 2,4 millions de barils, contre 1,3 million attendu, et ceux de gazole et fioul de 5,9 millions, selon l’agence américaine de l’énergie (EIA). Les attaques contre des navires dans le détroit d’Ormuz maintiennent toutefois un plancher sous les prix. Jeudi matin, le Brent gagnait 0,55 % à 90,17 dollars, selon TipRanks.",
+          "resume_en": "Brent lost 1.16% on Wednesday to settle at $89.70 a barrel, its lowest close in more than two weeks, according to Reuters carried by The Star. US crude stocks rose by 2.4 million barrels, versus 1.3 million expected, and diesel and heating oil stocks by 5.9 million, according to the US Energy Information Administration (EIA). Attacks on ships in the Strait of Hormuz, however, keep a floor under prices. On Thursday morning, Brent was up 0.55% at $90.17, according to TipRanks.",
+          "sources": [
+            {
+              "nom": "Reuters (The Star)",
+              "url": "https://www.thestar.com.my/business/2026/12/10/oil-settles-lower-on-hefty-us-crude-stock-build"
+            },
+            {
+              "nom": "TipRanks",
+              "url": "https://www.tipranks.com/news/stock-market-today-dec-10-futures-jittery-ahead-of-november-cpi-data"
+            }
+          ],
+          "impacts": [
+            {
+              "etf": "XLE",
+              "direction": "hausse",
+              "raison_fr": "Un baril qui remonte vers 90 dollars et le risque persistant dans le détroit d’Ormuz soutiennent les producteurs, peu liés aux craintes sur l’IA. Des stocks américains qui continuent de gonfler ou un dollar plus fort pourraient faire rechuter les prix.",
+              "raison_en": "Oil climbing back toward $90 and the lasting risk in the Strait of Hormuz support producers, which have little link to AI worries. US stockpiles that keep growing or a stronger dollar could push prices down again."
+            }
+          ]
+        },
+        {
+          "titre_fr": "Birkenstock chute après une prévision décevante, Costco publie ce soir",
+          "titre_en": "Birkenstock tumbles on a disappointing forecast, Costco reports tonight",
+          "resume_fr": "Birkenstock perdait environ 14 % avant l’ouverture, selon Investing.com. Pour l’exercice 2027, le groupe prévoit un chiffre d’affaires de 2,53 à 2,56 milliards d’euros, contre 2,68 milliards attendus, et des ventes stables sur le continent américain. Son patron, Oliver Reichert, évoque un marché de la chaussure plus porté sur les promotions et un début de saison des fêtes plus faible aux États-Unis. Costco publiera ses résultats après la clôture ; les analystes attendent un chiffre d’affaires de 74,85 milliards de dollars, selon Benzinga.",
+          "resume_en": "Birkenstock was down about 14% before the open, according to Investing.com. For fiscal 2027, the company expects revenue of €2.53 billion to €2.56 billion, versus €2.68 billion expected, and flat sales in the Americas. Its CEO, Oliver Reichert, pointed to a more promotional footwear market and a weaker start to the holiday season in the United States. Costco will report results after the close; analysts expect revenue of $74.85 billion, according to Benzinga.",
+          "sources": [
+            {
+              "nom": "Investing.com (Yahoo Finance)",
+              "url": "https://finance.yahoo.com/markets/stocks/articles/birkenstock-sinks-14-premarket-fiscal-104010182.html"
+            },
+            {
+              "nom": "Benzinga",
+              "url": "https://www.benzinga.com/trading-ideas/long-ideas/26/12/64022837/ciena-adobe-and-3-stocks-to-watch-heading-into-thursday"
+            }
+          ],
+          "impacts": [
+            {
+              "etf": "XLY",
+              "direction": "baisse",
+              "raison_fr": "Après Lululemon hier, Birkenstock signale à son tour un début de saison des fêtes faible aux États-Unis, et les taux en hausse pèsent sur les achats non essentiels. Le fonds dépend surtout d’Amazon et de Tesla : un rebond de ces deux titres suffirait à renverser la tendance.",
+              "raison_en": "After Lululemon yesterday, Birkenstock also signals a weak start to the US holiday season, and rising rates weigh on non-essential purchases. The fund depends mostly on Amazon and Tesla: a rebound in those two stocks would be enough to reverse the trend."
+            },
+            {
+              "etf": "XLP",
+              "direction": "hausse",
+              "raison_fr": "Quand la tech recule et que les ménages réduisent leurs achats non essentiels, les investisseurs se replient souvent sur l’alimentation et les produits du quotidien, avant les résultats de Costco. Un rebond rapide de la tech après le chiffre d’inflation enlèverait cet avantage.",
+              "raison_en": "When tech falls and households cut non-essential spending, investors often shift to food and everyday goods, ahead of Costco’s results. A quick tech rebound after the inflation figure would remove that advantage."
+            }
+          ]
+        }
+      ],
+      "a_surveiller_fr": [
+        "8 h 30 : indice des prix à la consommation de novembre (3,7 % sur un an attendu, 2,9 % hors énergie et alimentation).",
+        "Aujourd’hui : inscriptions hebdomadaires au chômage.",
+        "Avant l’ouverture : résultats de Ciena.",
+        "Après la clôture : résultats de Costco et de RH."
+      ],
+      "a_surveiller_en": [
+        "8:30 a.m.: November consumer price index (3.7% over a year expected, 2.9% excluding food and energy).",
+        "Today: weekly jobless claims.",
+        "Before the open: Ciena earnings.",
+        "After the close: Costco and RH earnings."
+      ]
+    },
+    {
       "date": "2026-12-09",
       "horizon": {
         "du": "2026-12-09",
