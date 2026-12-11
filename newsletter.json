@@ -1,6 +1,162 @@
 {
   "editions": [
     {
+      "date": "2026-12-11",
+      "horizon": {
+        "du": "2026-12-11",
+        "au": "2026-12-11"
+      },
+      "redige_par": "Claude (Anthropic)",
+      "titre_fr": "Après une chute de 3 %, Wall Street hésite ; le pétrole recule sur l’espoir de paix avec l’Iran",
+      "titre_en": "After a 3% drop, Wall Street hesitates; oil falls on hopes of peace with Iran",
+      "intro_fr": "Quatre nouvelles pour la séance de ce vendredi 11 décembre, au lendemain d’une chute d’environ 3 % des grands indices américains. Les contrats à terme reculent encore un peu, le pétrole perd environ 4 % sur l’espoir d’une fin de la guerre avec l’Iran, et aucun chiffre économique majeur n’est prévu aujourd’hui.",
+      "intro_en": "Four stories for the session of Friday 11 December, the day after a drop of about 3% in the main US indexes. Futures are slipping a little further, oil is down about 4% on hopes of an end to the war with Iran, and no major economic data is scheduled today.",
+      "nouvelles": [
+        {
+          "titre_fr": "Wall Street a perdu près de 3 % jeudi : inflation tenace, craintes sur l’IA et paris sur de nouvelles hausses de taux",
+          "titre_en": "Wall Street lost nearly 3% on Thursday: sticky inflation, AI worries and bets on more rate hikes",
+          "resume_fr": "Jeudi, le S&P 500 a perdu 2,91 %, le Dow Jones 3,13 % et le Nasdaq 3,03 %, selon TipRanks. L’inflation de novembre est restée à 3,7 % sur un an, et à 2,9 % hors énergie et alimentation, contre 2,6 % en octobre, selon CoinDesk. Après le chiffre, les marchés voyaient 80 % de chances d’une nouvelle hausse des taux de la Fed en janvier, contre 76 % avant, selon Reuters. Vendredi à 5 h 07, les contrats à terme sur le S&P 500 reculaient de 0,43 % et ceux sur le Nasdaq 100 de 0,48 % ; Meta et Alphabet perdaient plus de 1 % avant l’ouverture et Dell 6,2 %, selon Reuters.",
+          "resume_en": "On Thursday, the S&P 500 lost 2.91%, the Dow 3.13% and the Nasdaq 3.03%, according to TipRanks. November inflation stayed at 3.7% over a year, and at 2.9% excluding food and energy, versus 2.6% in October, according to CoinDesk. After the data, markets saw an 80% chance of another Fed rate hike in January, up from 76% before, according to Reuters. On Friday at 5:07 a.m., S&P 500 futures were down 0.43% and Nasdaq 100 futures down 0.48%; Meta and Alphabet were down more than 1% before the open and Dell 6.2%, according to Reuters.",
+          "sources": [
+            {
+              "nom": "TipRanks",
+              "url": "https://www.tipranks.com/news/stock-market-today-dec-11-ai-concerns-and-rising-rates-rattle-investors"
+            },
+            {
+              "nom": "CoinDesk",
+              "url": "https://www.coindesk.com/markets/2026/12/10/u-s-cpi-fell-in-november-but-core-inflation-pressures-remained-well-above-fed-s-2-target"
+            },
+            {
+              "nom": "Reuters (GV Wire)",
+              "url": "https://gvwire.com/2026/12/10/wall-street-declines-as-tech-industrials-weigh-rate-hike-bets-build-after-data/"
+            },
+            {
+              "nom": "Reuters (WHTC)",
+              "url": "https://whtc.com/2026/12/11/us-stock-futures-inch-lower-after-ai-rate-hike-bets-drive-selloff/"
+            }
+          ],
+          "impacts": [
+            {
+              "etf": "XLK",
+              "direction": "baisse",
+              "raison_fr": "Les doutes sur le financement de l’IA et la perspective de taux plus élevés pèsent d’abord sur les grandes valeurs technologiques, et Dell recule encore avant l’ouverture. Après une chute aussi forte, un rebond d’achats à bon compte sur Nvidia pourrait renverser la prévision.",
+              "raison_en": "Doubts about AI financing and the prospect of higher rates weigh first on big tech stocks, and Dell is falling again before the open. After such a steep drop, bargain buying in Nvidia could reverse the call."
+            },
+            {
+              "etf": "XLC",
+              "direction": "baisse",
+              "raison_fr": "Meta et Alphabet, qui pèsent lourd dans le fonds, perdent plus de 1 % avant l’ouverture, car elles investissent massivement dans l’IA. Une stabilisation rapide du Nasdaq pourrait effacer ce recul.",
+              "raison_en": "Meta and Alphabet, which weigh heavily in the fund, are down more than 1% before the open, as they invest heavily in AI. A quick stabilization of the Nasdaq could erase this decline."
+            },
+            {
+              "etf": "XLRE",
+              "direction": "baisse",
+              "raison_fr": "La forte probabilité d’une hausse des taux en janvier garde le crédit cher pour l’immobilier. Un recul net des taux longs, si les investisseurs se réfugient dans les obligations, pourrait au contraire aider le secteur.",
+              "raison_en": "The high probability of a rate hike in January keeps borrowing expensive for real estate. A clear fall in long-term yields, if investors seek safety in bonds, could instead help the sector."
+            }
+          ]
+        },
+        {
+          "titre_fr": "Le pétrole recule de 4 % après le vote de la Chambre contre la guerre avec l’Iran et le départ de Netanyahu",
+          "titre_en": "Oil falls 4% after the House vote against the war with Iran and Netanyahu’s exit",
+          "resume_fr": "La Chambre des représentants a adopté de justesse jeudi une résolution visant à arrêter la guerre avec l’Iran tant que le Congrès ne l’autorise pas, selon Reuters. Le même jour, l’ancien chef de l’armée Gadi Eisenkot a remplacé Benjamin Netanyahu au poste de Premier ministre d’Israël, et pourrait se montrer moins favorable à de nouvelles frappes contre l’Iran. Vendredi matin, le Brent perdait 4,50 % à 86,12 dollars le baril et le pétrole américain WTI 4,65 % à 78,11 dollars, selon TipRanks. Une analyste de Phillip Nova note que les marchés anticipent « la possibilité de la paix, pas la paix elle-même ».",
+          "resume_en": "The House of Representatives narrowly passed a resolution on Thursday aimed at stopping the war with Iran unless Congress authorizes it, according to Reuters. The same day, former army chief Gadi Eisenkot replaced Benjamin Netanyahu as Israel’s prime minister, and may be less inclined toward new strikes on Iran. On Friday morning, Brent was down 4.50% at $86.12 a barrel and US crude (WTI) down 4.65% at $78.11, according to TipRanks. An analyst at Phillip Nova said markets are pricing in “the possibility of peace, not peace itself.”",
+          "sources": [
+            {
+              "nom": "Reuters (Yahoo Finance)",
+              "url": "https://finance.yahoo.com/energy/articles/oil-falls-us-house-vote-021031005.html"
+            },
+            {
+              "nom": "TipRanks",
+              "url": "https://www.tipranks.com/news/stock-market-today-dec-11-ai-concerns-and-rising-rates-rattle-investors"
+            }
+          ],
+          "impacts": [
+            {
+              "etf": "XLE",
+              "direction": "baisse",
+              "raison_fr": "Un baril qui perd 4 % réduit directement les revenus attendus des producteurs de pétrole. Une nouvelle attaque dans le détroit d’Ormuz ou un refus de la paix par Téhéran ferait vite remonter les prix.",
+              "raison_en": "A 4% drop in oil directly cuts the expected revenue of oil producers. A new attack in the Strait of Hormuz or a rejection of peace by Tehran would quickly push prices back up."
+            },
+            {
+              "etf": "XLI",
+              "direction": "hausse",
+              "raison_fr": "Un carburant moins cher allège les coûts des compagnies aériennes et des transporteurs, présents dans le fonds industriel. Mais des industriels liés à l’IA, comme Caterpillar, ont chuté jeudi et pourraient encore peser.",
+              "raison_en": "Cheaper fuel lowers costs for airlines and freight carriers, which are part of the industrials fund. But AI-linked industrials such as Caterpillar fell sharply on Thursday and could keep weighing."
+            }
+          ]
+        },
+        {
+          "titre_fr": "Le réseau électrique du Texas reporte 18 projets liés à l’IA",
+          "titre_en": "Texas’s power grid delays 18 AI-related projects",
+          "resume_fr": "L’opérateur du réseau électrique du Texas, ERCOT, a reporté jeudi soir 18 projets liés à l’IA, qui représentent une demande d’électricité estimée à 11 gigawatts, après un audit, selon Seeking Alpha. Plus de 90 % des projets examinés poursuivent toutefois leur raccordement au réseau. Cette nouvelle s’ajoute à la suspension, mercredi, d’un chantier de centre de données de Nscale en Virginie-Occidentale, faute de financement complet.",
+          "resume_en": "Texas grid operator ERCOT delayed 18 AI-related projects late on Thursday, representing an estimated 11 gigawatts of power demand, following an audit, according to Seeking Alpha. More than 90% of the reviewed projects are still moving toward a grid connection. The news adds to Wednesday’s pause of a Nscale data center project in West Virginia, for lack of full financing.",
+          "sources": [
+            {
+              "nom": "Seeking Alpha",
+              "url": "https://seekingalpha.com/news/4681487-texas-grid-delays-18-ai-projects-clears-most"
+            },
+            {
+              "nom": "TipRanks",
+              "url": "https://www.tipranks.com/news/stock-market-today-dec-11-ai-concerns-and-rising-rates-rattle-investors"
+            }
+          ],
+          "impacts": [
+            {
+              "etf": "XLU",
+              "direction": "baisse",
+              "raison_fr": "Une partie de la valeur des services publics repose sur la demande d’électricité attendue des centres de données ; des projets reportés font douter de cette croissance. Comme plus de 90 % des projets avancent, les investisseurs pourraient juger l’effet limité.",
+              "raison_en": "Part of utilities’ value rests on the power demand expected from data centers; delayed projects cast doubt on that growth. Since more than 90% of projects are moving ahead, investors could judge the impact limited."
+            }
+          ]
+        },
+        {
+          "titre_fr": "Costco dépasse les attentes, RH chute de plus de 11 % sur la faiblesse de l’immobilier",
+          "titre_en": "Costco beats expectations, RH drops more than 11% on housing weakness",
+          "resume_fr": "Costco a publié jeudi soir un chiffre d’affaires trimestriel de 75,77 milliards de dollars, contre 74,92 milliards attendus, et un bénéfice ajusté de 4,93 dollars par action, contre 4,92, selon AP. Ses ventes à magasins comparables ont progressé de 11,0 %, selon GuruFocus. Le vendeur de meubles RH a annoncé un chiffre d’affaires de 909 millions de dollars, contre 932,49 millions attendus, selon Investing.com. Son patron, Gary Friedman, attribue cette faiblesse à la hausse des taux immobiliers, passés d’environ 6,5 % fin août à environ 7,5 % mi-octobre. L’action RH perdait 11,7 % avant l’ouverture, selon Reuters.",
+          "resume_en": "Costco reported quarterly revenue of $75.77 billion on Thursday evening, versus $74.92 billion expected, and adjusted earnings of $4.93 per share, versus $4.92, according to AP. Its comparable sales rose 11.0%, according to GuruFocus. Furniture retailer RH reported revenue of $909 million, versus $932.49 million expected, according to Investing.com. Its CEO, Gary Friedman, blamed the weakness on rising mortgage rates, which climbed from the mid-6% range in late August to the mid-7% range by mid-October. RH shares were down 11.7% before the open, according to Reuters.",
+          "sources": [
+            {
+              "nom": "AP (Yahoo Finance)",
+              "url": "https://finance.yahoo.com/markets/stocks/articles/costco-fiscal-q1-earnings-snapshot-212612681.html"
+            },
+            {
+              "nom": "GuruFocus",
+              "url": "https://www.gurufocus.com/news/9251135/costco-cost-beats-q1-estimates-on-126-revenue-growth-shares-rise-after-hours"
+            },
+            {
+              "nom": "Investing.com",
+              "url": "https://www.investing.com/news/earnings/rh-shares-fall-after-q3-revenue-misses-estimates-outlook-disappoints-5080426"
+            },
+            {
+              "nom": "Reuters (WHTC)",
+              "url": "https://whtc.com/2026/12/11/us-stock-futures-inch-lower-after-ai-rate-hike-bets-drive-selloff/"
+            }
+          ],
+          "impacts": [
+            {
+              "etf": "XLP",
+              "direction": "hausse",
+              "raison_fr": "Les bons résultats de Costco, l’un des poids lourds du fonds, et le repli des investisseurs vers les produits du quotidien quand la tech chute soutiennent le secteur. Un rebond marqué de la tech détournerait les acheteurs de ces valeurs prudentes.",
+              "raison_en": "Strong results from Costco, one of the fund’s heavyweights, and investors shifting to everyday goods when tech falls support the sector. A sharp tech rebound would draw buyers away from these defensive stocks."
+            },
+            {
+              "etf": "XLY",
+              "direction": "baisse",
+              "raison_fr": "Après Lululemon et Birkenstock, RH confirme que la hausse des taux freine les achats non essentiels, surtout ceux liés à la maison. Le fonds dépend surtout d’Amazon et de Tesla : un rebond de ces deux titres suffirait à renverser la tendance.",
+              "raison_en": "After Lululemon and Birkenstock, RH confirms that rising rates are slowing non-essential spending, especially on the home. The fund depends mostly on Amazon and Tesla: a rebound in those two stocks would be enough to reverse the trend."
+            }
+          ]
+        }
+      ],
+      "a_surveiller_fr": [
+        "Aujourd’hui : aucun chiffre économique ni résultat d’entreprise majeur n’est prévu, selon Yahoo Finance."
+      ],
+      "a_surveiller_en": [
+        "Today: no major economic data or earnings reports are scheduled, according to Yahoo Finance."
+      ]
+    },
+    {
       "date": "2026-12-10",
       "horizon": {
         "du": "2026-12-10",
