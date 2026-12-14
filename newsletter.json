@@ -1,6 +1,146 @@
 {
   "editions": [
     {
+      "date": "2026-12-14",
+      "horizon": {
+        "du": "2026-12-14",
+        "au": "2026-12-14"
+      },
+      "redige_par": "Claude (Anthropic)",
+      "titre_fr": "Wall Street cherche son souffle avant Oracle ; le pétrole rebondit sur des attaques dans le Golfe",
+      "titre_en": "Wall Street catches its breath before Oracle; oil rebounds on attacks in the Gulf",
+      "intro_fr": "Quatre nouvelles pour la séance de ce lundi 14 décembre, après une semaine où le S&P 500 a perdu 3,2 %. Les contrats à terme sont presque stables, le pétrole remonte après des attaques revendiquées contre l’Arabie saoudite, et Oracle publie ses résultats ce soir, premier test de la semaine pour l’IA.",
+      "intro_en": "Four stories for the session of Monday 14 December, after a week in which the S&P 500 lost 3.2%. Futures are nearly flat, oil is rising after claimed attacks on Saudi Arabia, and Oracle reports results tonight, the week’s first test for AI.",
+      "nouvelles": [
+        {
+          "titre_fr": "Après une semaine difficile, les contrats à terme hésitent ; Oracle publie ce soir",
+          "titre_en": "After a rough week, futures hesitate; Oracle reports tonight",
+          "resume_fr": "Vendredi, le S&P 500 a gagné 0,28 % à 7 066,17 points et le Nasdaq 1,09 %, porté par un rebond des fabricants de puces, tandis que le Dow Jones perdait 0,31 %, selon Eurasia Business News. Sur la semaine, le S&P 500 a cédé 3,2 %, le Dow Jones 3,5 % et le Nasdaq 2,5 %, selon TipRanks. Lundi à 5 h 30, les contrats à terme sur le S&P 500 gagnaient 0,19 % et ceux sur le Dow 0,29 %, mais ceux sur le Nasdaq 100 perdaient 0,08 % ; Intel reculait de 0,8 % et AMD de 1 % avant l’ouverture, selon Reuters. La Fed a relevé ses taux de 0,25 point la semaine dernière, et le président de la Fed de Saint-Louis, Alberto Musalem, s’exprime plus tard dans la journée. Oracle publie ses résultats ce soir après la clôture, selon StockTitan.",
+          "resume_en": "On Friday, the S&P 500 gained 0.28% to 7,066.17 and the Nasdaq 1.09%, lifted by a rebound in chipmakers, while the Dow lost 0.31%, according to Eurasia Business News. Over the week, the S&P 500 fell 3.2%, the Dow 3.5% and the Nasdaq 2.5%, according to TipRanks. On Monday at 5:30 a.m., S&P 500 futures were up 0.19% and Dow futures 0.29%, but Nasdaq 100 futures were down 0.08%; Intel was down 0.8% and AMD 1% before the open, according to Reuters. The Fed raised rates by 0.25 point last week, and St. Louis Fed President Alberto Musalem speaks later in the day. Oracle reports results tonight after the close, according to StockTitan.",
+          "sources": [
+            {
+              "nom": "Reuters (Yahoo Finance)",
+              "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-muted-ai-111120884.html"
+            },
+            {
+              "nom": "TipRanks",
+              "url": "https://www.tipranks.com/news/stock-market-today-dec-14-markets-struggle-for-direction-after-last-weeks-losses"
+            },
+            {
+              "nom": "Eurasia Business News",
+              "url": "https://eurasiabusinessnews.com/2026/12/12/stock-market-at-close-december-11-2026-nasdaq-rebounds-1-1-but-wall-street-ends-a-rough-week/"
+            },
+            {
+              "nom": "StockTitan",
+              "url": "https://www.stocktitan.net/articles/earnings-calendar-week-of-december-14-2026"
+            }
+          ],
+          "impacts": [
+            {
+              "etf": "XLK",
+              "direction": "baisse",
+              "raison_fr": "Les contrats sur le Nasdaq 100 font moins bien que ceux sur le Dow, et les investisseurs risquent d’attendre les résultats d’Oracle avant de racheter la technologie. Un nouveau rebond des fabricants de puces, comme vendredi, renverserait la prévision.",
+              "raison_en": "Nasdaq 100 futures are lagging Dow futures, and investors may wait for Oracle’s results before buying tech again. Another rebound in chipmakers, like Friday’s, would reverse the call."
+            },
+            {
+              "etf": "XLF",
+              "direction": "hausse",
+              "raison_fr": "Les contrats sur le Dow, riche en banques et en valeurs classiques, font mieux que le reste, et des taux plus élevés aident les banques à gagner plus sur leurs prêts. Un discours de Musalem qui raviverait la peur d’un ralentissement pèserait sur le secteur.",
+              "raison_en": "Futures on the Dow, rich in banks and traditional stocks, are doing better than the rest, and higher rates help banks earn more on their loans. Remarks from Musalem that revive fears of a slowdown would weigh on the sector."
+            }
+          ]
+        },
+        {
+          "titre_fr": "Le pétrole remonte après des attaques revendiquées contre des installations saoudiennes et des navires dans le Golfe",
+          "titre_en": "Oil rises after claimed attacks on Saudi facilities and ships in the Gulf",
+          "resume_fr": "Samedi, les Houthis du Yémen ont revendiqué cinq attaques en Arabie saoudite, dont une station de pompage de l’oléoduc Est-Ouest et le port de Djeddah ; ces affirmations n’ont pas pu être vérifiées et Riyad n’a pas commenté dans l’immédiat, selon The Defense Post. Dimanche, l’Iran a affirmé que cinq pétroliers avaient pris feu après avoir heurté des mines près du détroit d’Ormuz, ce que le commandement militaire américain a qualifié de faux, selon The National. Après une chute de 6 % vendredi, le Brent gagnait 1,32 % à 85,89 dollars le baril lundi matin et le WTI 1,35 % à 78,21 dollars, selon TipRanks.",
+          "resume_en": "On Saturday, Yemen’s Houthis claimed five attacks in Saudi Arabia, including a pumping station on the East-West oil pipeline and the port of Jeddah; the claims could not be verified and Riyadh gave no immediate comment, according to The Defense Post. On Sunday, Iran said five oil tankers caught fire after hitting mines near the Strait of Hormuz, which US Central Command called false, according to The National. After a 6% drop on Friday, Brent was up 1.32% at $85.89 a barrel on Monday morning and WTI up 1.35% at $78.21, according to TipRanks.",
+          "sources": [
+            {
+              "nom": "The National",
+              "url": "https://www.thenationalnews.com/business/energy/2026/12/14/oil-prices-today-hormuz-attacks/"
+            },
+            {
+              "nom": "The Defense Post",
+              "url": "https://thedefensepost.com/2026/12/13/houthis-claim-five-attacks-on-saudi-pipeline-jeddah-port-riyadh/"
+            },
+            {
+              "nom": "TipRanks",
+              "url": "https://www.tipranks.com/news/stock-market-today-dec-14-markets-struggle-for-direction-after-last-weeks-losses"
+            }
+          ],
+          "impacts": [
+            {
+              "etf": "XLE",
+              "direction": "hausse",
+              "raison_fr": "Un baril qui remonte après sa chute de 6 % vendredi soutient les producteurs de pétrole, qui avaient pesé sur le marché vendredi. Si les attaques revendiquées se révèlent sans dégâts réels, le rebond du pétrole pourrait s’essouffler.",
+              "raison_en": "Oil bouncing back after Friday’s 6% drop supports oil producers, which weighed on the market on Friday. If the claimed attacks turn out to have caused no real damage, the oil rebound could fade."
+            },
+            {
+              "etf": "XLI",
+              "direction": "baisse",
+              "raison_fr": "Un carburant plus cher pèse sur les coûts des compagnies aériennes et des transporteurs, présents dans le fonds industriel. La hausse du pétrole reste modeste, et un bon accueil des contrats sur le Dow pourrait l’emporter.",
+              "raison_en": "More expensive fuel raises costs for airlines and freight carriers, which are part of the industrials fund. The oil rise is modest, and the firmer tone in Dow futures could outweigh it."
+            }
+          ]
+        },
+        {
+          "titre_fr": "Baker Hughes vend une activité sous-marine à Expro pour 3,5 milliards de dollars",
+          "titre_en": "Baker Hughes sells a subsea business to Expro for $3.5 billion",
+          "resume_fr": "Le groupe de services pétroliers Baker Hughes va vendre son activité d’équipements sous-marins et de surface à Expro pour environ 3,5 milliards de dollars, selon StockAnalysis. Le paiement associe environ 1,9 milliard en espèces, des actions Expro et 350 millions de dollars d’actions privilégiées ; Baker Hughes détiendra environ 47 % du nouvel ensemble. La vente doit se conclure au second semestre 2027, et l’argent servira à réduire la dette du groupe. L’action Baker Hughes gagnait 6,1 % dans les échanges de nuit, à 49,23 dollars.",
+          "resume_en": "Oilfield services group Baker Hughes will sell its subsea and surface pressure systems business to Expro for about $3.5 billion, according to StockAnalysis. Payment combines about $1.9 billion in cash, Expro shares and $350 million of preferred stock; Baker Hughes will own about 47% of the combined company. The deal is expected to close in the second half of 2027, and the cash will help reduce the group’s debt. Baker Hughes shares were up 6.1% in overnight trading, at $49.23.",
+          "sources": [
+            {
+              "nom": "StockAnalysis",
+              "url": "https://stockanalysis.com/news/baker-hughes-sells-subsea-unit-expro/"
+            }
+          ],
+          "impacts": [
+            {
+              "etf": "XLE",
+              "direction": "hausse",
+              "raison_fr": "Baker Hughes fait partie du fonds énergie, et une vente bien accueillie peut aussi faire remonter d’autres sociétés de services pétroliers. Son poids dans le fonds est limité : un recul du pétrole pendant la séance compterait davantage.",
+              "raison_en": "Baker Hughes is part of the energy fund, and a well-received sale can also lift other oilfield services companies. Its weight in the fund is limited: a drop in oil during the session would matter more."
+            }
+          ]
+        },
+        {
+          "titre_fr": "AstraZeneca serait proche de racheter Rhythm pour 10 milliards de dollars ; refus de la FDA pour Vanda",
+          "titre_en": "AstraZeneca reportedly nears a $10 billion deal for Rhythm; FDA rejection for Vanda",
+          "resume_fr": "Selon le Financial Times, cité par Investing.com, AstraZeneca est proche d’un accord d’environ 10 milliards de dollars pour racheter Rhythm Pharmaceuticals, qui traite des formes génétiques rares d’obésité ; rien n’est encore signé et un accord pourrait être annoncé dès cette semaine. L’action Rhythm gagnait 3,5 % avant l’ouverture lundi, selon Reuters. À l’inverse, Vanda Pharmaceuticals perdait 9,5 % après le refus de l’agence américaine du médicament (FDA) d’approuver son traitement contre une maladie rare de la peau.",
+          "resume_en": "According to the Financial Times, cited by Investing.com, AstraZeneca is close to a deal of about $10 billion to buy Rhythm Pharmaceuticals, which treats rare genetic forms of obesity; nothing is signed yet and a deal could be announced as early as this week. Rhythm shares were up 3.5% before the open on Monday, according to Reuters. In contrast, Vanda Pharmaceuticals was down 9.5% after the US drug regulator (FDA) declined to approve its treatment for a rare skin disease.",
+          "sources": [
+            {
+              "nom": "Investing.com",
+              "url": "https://www.investing.com/news/company-news/astrazeneca-eyes-10-billion-rhythm-deal-to-boost-rare-disease-business--ft-5083865"
+            },
+            {
+              "nom": "Reuters (Yahoo Finance)",
+              "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-muted-ai-111120884.html"
+            }
+          ],
+          "impacts": [
+            {
+              "etf": "XLV",
+              "direction": "hausse",
+              "raison_fr": "Les rachats à prix élevé rappellent que les grands laboratoires paient cher pour leurs nouveaux médicaments, ce qui soutient la valeur du secteur, déjà recherché quand la technologie hésite. Rhythm et Vanda ne sont pas dans le fonds : si la tech rebondit fort, la santé pourrait être délaissée.",
+              "raison_en": "High-priced buyouts are a reminder that big drugmakers pay well for new medicines, which supports the sector’s value, already in demand when tech hesitates. Rhythm and Vanda are not in the fund: if tech rebounds strongly, health care could be left behind."
+            }
+          ]
+        }
+      ],
+      "a_surveiller_fr": [
+        "Aujourd’hui : aucun chiffre économique majeur n’est prévu ; le Trésor américain adjuge des bons à 13 et 26 semaines à 11 h 30, selon Helious.",
+        "Plus tard dans la journée : discours d’Alberto Musalem, président de la Fed de Saint-Louis, selon Reuters.",
+        "Après la clôture : résultats trimestriels d’Oracle, conférence à 17 h, selon StockTitan."
+      ],
+      "a_surveiller_en": [
+        "Today: no major economic data is scheduled; the US Treasury auctions 13-week and 26-week bills at 11:30 a.m., according to Helious.",
+        "Later in the day: remarks by St. Louis Fed President Alberto Musalem, according to Reuters.",
+        "After the close: Oracle quarterly results, call at 5:00 p.m., according to StockTitan."
+      ]
+    },
+    {
       "date": "2026-12-11",
       "horizon": {
         "du": "2026-12-11",
