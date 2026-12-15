@@ -1,6 +1,182 @@
 {
   "editions": [
     {
+      "date": "2026-12-15",
+      "horizon": {
+        "du": "2026-12-15",
+        "au": "2026-12-15"
+      },
+      "redige_par": "Claude (Anthropic)",
+      "titre_fr": "Oracle relance la tech après une lourde séance ; Nvidia suspend des livraisons en Chine, l’inflation des producteurs attendue",
+      "titre_en": "Oracle revives tech after a heavy session; Nvidia halts some China shipments, producer prices due",
+      "intro_fr": "Cinq nouvelles pour la séance de ce mardi 15 décembre, après une chute de 1,2 % du S&P 500 lundi. Les contrats à terme remontent grâce aux bons résultats d’Oracle, mais Nvidia suspend des livraisons de puces en Chine. Les prix à la production de novembre tombent à 8 h 30, et Donald Trump reçoit Xi Jinping en marge du G20.",
+      "intro_en": "Five stories for the session of Tuesday 15 December, after a 1.2% drop in the S&P 500 on Monday. Futures are rising on strong results from Oracle, but Nvidia is halting some chip shipments to China. November producer prices are out at 8:30 a.m., and Donald Trump hosts Xi Jinping on the sidelines of the G20.",
+      "nouvelles": [
+        {
+          "titre_fr": "Oracle dépasse les attentes et fait remonter les contrats à terme après une séance à -1,2 %",
+          "titre_en": "Oracle beats forecasts and lifts futures after a 1.2% drop",
+          "resume_fr": "Lundi, le S&P 500 et le Nasdaq ont chacun perdu 1,2 % et le Dow Jones 1,01 %, entraînés par les banques et la technologie, selon TipRanks. Oracle a ensuite publié un bénéfice ajusté de 2,04 dollars par action, contre 1,89 attendu, et un chiffre d’affaires de 22,09 milliards de dollars, contre 21,32 milliards attendus. Ses ventes d’infrastructure cloud ont plus que doublé, à 10 milliards de dollars contre 9,06 milliards attendus, et l’action a gagné jusqu’à 7 % après la clôture avant de réduire sa hausse, selon Bloomberg. À 5 h 53, les contrats sur le S&P 500, le Dow et le Nasdaq 100 gagnaient chacun 0,4 %, et Oracle plus de 1 % avant l’ouverture, selon Investing.com.",
+          "resume_en": "On Monday, the S&P 500 and the Nasdaq each fell 1.2% and the Dow 1.01%, led lower by banks and tech, according to TipRanks. Oracle then reported adjusted earnings of $2.04 per share, versus $1.89 expected, and revenue of $22.09 billion, versus $21.32 billion expected. Its cloud infrastructure sales more than doubled to $10 billion, against $9.06 billion expected, and the stock rose as much as 7% after the close before paring gains, according to Bloomberg. At 5:53 a.m., S&P 500, Dow and Nasdaq 100 futures were each up 0.4%, and Oracle was up more than 1% before the open, according to Investing.com.",
+          "sources": [
+            {
+              "nom": "TipRanks",
+              "url": "https://www.tipranks.com/news/oracle-earnings-lift-u-s-stock-futures-ahead-of-november-ppi-report"
+            },
+            {
+              "nom": "Bloomberg (Swissinfo)",
+              "url": "https://www.swissinfo.ch/eng/us-stock-futures-rise-as-oracle-beat-lifts-tech:-markets-wrap/92541958"
+            },
+            {
+              "nom": "Investing.com",
+              "url": "https://www.investing.com/news/stock-market-news/us-stock-futures-advance-after-tech-losses-dent-wall-st-oracle-rises-5086091"
+            }
+          ],
+          "impacts": [
+            {
+              "etf": "XLK",
+              "direction": "hausse",
+              "raison_fr": "Des ventes cloud bien au-dessus des attentes rassurent sur la demande liée à l’IA, après une séance où la technologie a mené la baisse. Le recul de Nvidia, poids lourd du fonds, pourrait effacer cet effet.",
+              "raison_en": "Cloud sales well above forecasts reassure investors about AI demand, after a session in which tech led the decline. The drop in Nvidia, a heavyweight in the fund, could erase this effect."
+            },
+            {
+              "etf": "XLP",
+              "direction": "baisse",
+              "raison_fr": "Quand l’appétit pour le risque revient, les investisseurs délaissent souvent les valeurs refuges comme l’alimentation et les produits ménagers. Si le rebond s’essouffle dans la matinée, ces secteurs prudents pourraient de nouveau être recherchés.",
+              "raison_en": "When risk appetite returns, investors often move away from safe havens such as food and household goods. If the rebound fades during the morning, these defensive sectors could be in demand again."
+            }
+          ]
+        },
+        {
+          "titre_fr": "Nvidia suspend en Chine des livraisons de puces IA pourtant autorisées par Washington",
+          "titre_en": "Nvidia halts China shipments of AI chips that US rules allow",
+          "resume_fr": "Nvidia a informé ses clients chinois qu’il suspendait les livraisons de plusieurs puces IA conformes aux règles américaines d’exportation, dont les L20, RTX Pro 5000 et RTX Pro 6000D, selon deux sources citées par Reuters. Le groupe a aussi annulé de petites livraisons prévues en décembre de la RTX Pro 5500. Les raisons et la durée de cette pause ne sont pas connues, et Nvidia n’a pas répondu dans l’immédiat. Ses clients de Chine et de Hong Kong ont représenté 11,05 milliards de dollars de ventes au trimestre clos le 25 octobre. Par ailleurs, selon le Financial Times cité par Investing.com, Nvidia a accordé 364 jours à Amazon pour payer ses puces, et 90 jours à Meta.",
+          "resume_en": "Nvidia told Chinese customers it is suspending shipments of several AI chips that comply with US export rules, including the L20, RTX Pro 5000 and RTX Pro 6000D, according to two sources cited by Reuters. The company also cancelled small shipments of the RTX Pro 5500 planned for December. The reasons and length of the pause are not known, and Nvidia did not immediately respond. Customers in China and Hong Kong accounted for $11.05 billion of sales in the quarter ended 25 October. Separately, according to the Financial Times cited by Investing.com, Nvidia gave Amazon 364 days to pay for its chips, and Meta 90 days.",
+          "sources": [
+            {
+              "nom": "Reuters (Yahoo Finance)",
+              "url": "https://finance.yahoo.com/technology/ai/articles/exclusive-nvidia-halts-china-shipments-050918960.html"
+            },
+            {
+              "nom": "Investing.com (Yahoo Finance)",
+              "url": "https://finance.yahoo.com/markets/articles/oracle-cloud-sales-jump-ppi-093200714.html"
+            }
+          ],
+          "impacts": [
+            {
+              "etf": "XLK",
+              "direction": "baisse",
+              "raison_fr": "La Chine pèse plus de 11 milliards de dollars de ventes par trimestre pour Nvidia, l’une des plus grosses lignes du fonds, et les délais de paiement accordés interrogent sur la solidité de la demande. Les bons chiffres d’Oracle pourraient l’emporter sur cette inquiétude.",
+              "raison_en": "China brings Nvidia more than $11 billion in sales per quarter, and Nvidia is one of the fund’s largest holdings; the long payment terms also raise questions about how solid demand is. Oracle’s strong numbers could outweigh this worry."
+            }
+          ]
+        },
+        {
+          "titre_fr": "Prix à la production de novembre à 8 h 30, alors que la Fed laisse entrevoir d’autres hausses de taux",
+          "titre_en": "November producer prices at 8:30 a.m., as the Fed hints at more rate hikes",
+          "resume_fr": "L’indice des prix à la production de novembre, qui mesure les prix payés aux entreprises, paraît à 8 h 30 ; les économistes attendent une baisse de 0,1 % à 0,2 % sur un mois et une hausse de 5,9 % sur un an, après +0,3 % sur un mois en octobre, selon TipRanks et Investing.com. La Fed a relevé ses taux d’un quart de point la semaine dernière, sa deuxième hausse de l’année, et les marchés voient environ 80 % de chances d’une nouvelle hausse dès janvier, selon l’outil FedWatch du CME. Le président de la Fed de Saint-Louis, Alberto Musalem, a jugé nécessaires « quelques hausses de taux de plus », selon Newsquawk. Le rendement à 10 ans était proche de 4,86 %.",
+          "resume_en": "The November producer price index, which tracks prices paid to businesses, is out at 8:30 a.m.; economists expect a 0.1% to 0.2% monthly decline and a 5.9% annual rise, after +0.3% on the month in October, according to TipRanks and Investing.com. The Fed raised rates by a quarter point last week, its second hike this year, and markets see about an 80% chance of another hike as soon as January, according to CME FedWatch. St. Louis Fed President Alberto Musalem said “a few more rate increases” were needed, according to Newsquawk. The 10-year yield was near 4.86%.",
+          "sources": [
+            {
+              "nom": "TipRanks",
+              "url": "https://www.tipranks.com/news/oracle-earnings-lift-u-s-stock-futures-ahead-of-november-ppi-report"
+            },
+            {
+              "nom": "Investing.com (Yahoo Finance)",
+              "url": "https://finance.yahoo.com/markets/articles/oracle-cloud-sales-jump-ppi-093200714.html"
+            },
+            {
+              "nom": "Newsquawk (StockNow)",
+              "url": "https://stocknow.ai/en/breaking-news/f5bzqychqpduefhv3uff16eo/newsquawk-daily-us-opening-news-15th-december-2026"
+            }
+          ],
+          "impacts": [
+            {
+              "etf": "XLRE",
+              "direction": "baisse",
+              "raison_fr": "Des taux élevés et la perspective de nouvelles hausses renchérissent le crédit des sociétés immobilières et rendent leurs dividendes moins attractifs. Des prix à la production plus faibles que prévu feraient baisser les taux et aideraient le secteur.",
+              "raison_en": "High rates and the prospect of more hikes make borrowing costlier for real estate companies and their dividends less attractive. Weaker-than-expected producer prices would push rates down and help the sector."
+            },
+            {
+              "etf": "XLU",
+              "direction": "baisse",
+              "raison_fr": "Les services publics, très endettés et achetés pour leurs dividendes, souffrent quand les rendements des obligations restent hauts. Un chiffre d’inflation rassurant ou un discours prudent de la Fed renverserait la prévision.",
+              "raison_en": "Utilities, which carry heavy debt and are bought for their dividends, suffer when bond yields stay high. A reassuring inflation figure or cautious Fed remarks would reverse the call."
+            }
+          ]
+        },
+        {
+          "titre_fr": "Le pétrole hésite : l’Arabie saoudite réduit sa production, mais la crainte d’un surplus domine",
+          "titre_en": "Oil hesitates: Saudi Arabia cuts output, but surplus fears dominate",
+          "resume_fr": "L’Arabie saoudite a réduit sa production de plus de 10 % en novembre, selon un rapport de l’OPEP publié lundi, cité par Reuters. Les attaques contre des pétroliers autour du détroit d’Ormuz se poursuivent depuis deux mois, et la marine iranienne a affirmé que cinq navires ont pris feu lundi après avoir heurté des mines. Mais les analystes s’attendent à une offre légèrement excédentaire en 2027, ce qui limite la hausse des prix. Vers 2 h 48, le Brent gagnait 0,1 % à 84,83 dollars le baril ; il reculait ensuite de 0,86 % à 84,05 dollars et le WTI de 0,39 % à 76,58 dollars, selon Investing.com.",
+          "resume_en": "Saudi Arabia cut its output by more than 10% in November, according to an OPEC report released Monday, cited by Reuters. Attacks on tankers around the Strait of Hormuz have continued for two months, and Iran’s navy said five ships caught fire on Monday after hitting mines. But analysts expect slight oversupply in 2027, which limits price gains. Around 2:48 a.m., Brent was up 0.1% at $84.83 a barrel; it later fell 0.86% to $84.05 and WTI 0.39% to $76.58, according to Investing.com.",
+          "sources": [
+            {
+              "nom": "Reuters (Euronext)",
+              "url": "https://live.euronext.com/en/financial-news/oil-little-changed-surplus-concerns-even-saudi-arabia-cuts-output"
+            },
+            {
+              "nom": "Investing.com",
+              "url": "https://www.investing.com/news/stock-market-news/us-stock-futures-advance-after-tech-losses-dent-wall-st-oracle-rises-5086091"
+            }
+          ],
+          "impacts": [
+            {
+              "etf": "XLE",
+              "direction": "baisse",
+              "raison_fr": "Un baril qui glisse malgré la baisse de production saoudienne montre que la crainte d’un surplus l’emporte, et un marché tourné vers la technologie délaisse l’énergie. Une nouvelle attaque grave dans le Golfe ferait remonter le pétrole.",
+              "raison_en": "Oil slipping despite the Saudi output cut shows that surplus fears are winning, and a market focused on tech tends to neglect energy. A new serious attack in the Gulf would push oil back up."
+            }
+          ]
+        },
+        {
+          "titre_fr": "G20 : Trump reçoit Xi pour des discussions commerciales, après des accords avec l’Inde et le Vietnam",
+          "titre_en": "G20: Trump hosts Xi for trade talks, after deals with India and Vietnam",
+          "resume_fr": "Donald Trump reçoit Xi Jinping ce mardi pour des discussions commerciales et un dîner, leur quatrième rencontre de l’année, en marge du G20 en Floride, selon Reuters. La trêve commerciale entre les deux pays, qui porte sur les droits de douane et les exportations de minerais stratégiques, expire le 10 janvier ; Trump a prédit sa prolongation, mais la Maison-Blanche ne s’attend pas à une percée majeure. Lundi, Trump a conclu des accords avec l’Inde et le Vietnam : selon lui, l’Inde achètera plus de 500 milliards de dollars de produits américains en cinq ans et le Vietnam plus de 20 avions Boeing, selon Newsquawk.",
+          "resume_en": "Donald Trump hosts Xi Jinping on Tuesday for trade talks and a dinner, their fourth meeting this year, on the sidelines of the G20 in Florida, according to Reuters. The trade truce between the two countries, covering tariffs and exports of critical minerals, expires on 10 January; Trump has predicted it will be extended, but the White House does not expect a major breakthrough. On Monday, Trump struck deals with India and Vietnam: he said India will buy more than $500 billion of US products over five years and Vietnam more than 20 Boeing jets, according to Newsquawk.",
+          "sources": [
+            {
+              "nom": "Reuters (TimesLIVE)",
+              "url": "https://www.timeslive.co.za/news/world/2026-12-15-watch-trump-xi-take-centre-stage-at-g20-as-trade-truce-nears-expiry/"
+            },
+            {
+              "nom": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/15/g20-summit-opens-with-leaders-divided-on-ukraine-war-international-trade"
+            },
+            {
+              "nom": "Newsquawk (StockNow)",
+              "url": "https://stocknow.ai/en/breaking-news/f5bzqychqpduefhv3uff16eo/newsquawk-daily-us-opening-news-15th-december-2026"
+            }
+          ],
+          "impacts": [
+            {
+              "etf": "XLI",
+              "direction": "hausse",
+              "raison_fr": "Les commandes de Boeing et la promesse d’achats indiens profitent aux industriels exportateurs, et une trêve prolongée avec la Chine éviterait le retour de droits de douane élevés. Un échange tendu entre Trump et Xi raviverait la peur d’une guerre commerciale.",
+              "raison_en": "Boeing orders and India’s promised purchases help exporting industrial companies, and an extended truce with China would avoid a return of high tariffs. A tense exchange between Trump and Xi would revive fears of a trade war."
+            },
+            {
+              "etf": "XLB",
+              "direction": "hausse",
+              "raison_fr": "Les producteurs de matériaux dépendent de la demande chinoise et de l’accès aux minerais stratégiques, que couvre la trêve. Les résultats concrets ne seront sans doute connus qu’après la séance, ce qui peut limiter l’effet.",
+              "raison_en": "Materials producers depend on Chinese demand and access to critical minerals, which the truce covers. Concrete results will probably only be known after the session, which may limit the effect."
+            }
+          ]
+        }
+      ],
+      "a_surveiller_fr": [
+        "8 h 30 : indice des prix à la production de novembre, attendu en baisse de 0,1 % à 0,2 % sur un mois, selon TipRanks et Newsquawk.",
+        "Dans la journée : discours de Michelle Bowman et John Williams, de la Fed, selon Newsquawk.",
+        "Dans la journée : rencontre entre Donald Trump et Xi Jinping au G20, en Floride, selon Reuters.",
+        "Mercredi : ventes au détail de novembre, selon Bloomberg."
+      ],
+      "a_surveiller_en": [
+        "8:30 a.m.: November producer price index, expected down 0.1% to 0.2% on the month, according to TipRanks and Newsquawk.",
+        "During the day: remarks by Fed officials Michelle Bowman and John Williams, according to Newsquawk.",
+        "During the day: meeting between Donald Trump and Xi Jinping at the G20 in Florida, according to Reuters.",
+        "Wednesday: November retail sales, according to Bloomberg."
+      ]
+    },
+    {
       "date": "2026-12-14",
       "horizon": {
         "du": "2026-12-14",
