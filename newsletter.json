@@ -1,6 +1,182 @@
 {
   "editions": [
     {
+      "date": "2026-12-16",
+      "horizon": {
+        "du": "2026-12-16",
+        "au": "2026-12-16"
+      },
+      "redige_par": "Claude (Anthropic)",
+      "titre_fr": "Les puces relancent les contrats à terme après une séance rouge ; ventes au détail attendues à plat, la Fed toujours en embuscade",
+      "titre_en": "Chips lift futures after a red session; retail sales seen flat, the Fed still lurking",
+      "intro_fr": "Cinq nouvelles pour la séance de ce mercredi 16 décembre, après une baisse de 1,30 % du S&P 500 et de 1,62 % du Dow Jones mardi. Les contrats à terme remontent grâce au rebond des semi-conducteurs, mais les prix à la production restent élevés et entretiennent les paris sur une nouvelle hausse des taux. Les ventes au détail de novembre tombent à 8 h 30.",
+      "intro_en": "Five stories for the session of Wednesday 16 December, after a 1.30% drop in the S&P 500 and a 1.62% drop in the Dow on Tuesday. Futures are rising on a rebound in chipmakers, but producer prices remain high and keep bets on another rate hike alive. November retail sales are out at 8:30 a.m.",
+      "nouvelles": [
+        {
+          "titre_fr": "Rebond des puces : les contrats sur le Nasdaq 100 gagnent environ 1 % après une séance de repli",
+          "titre_en": "Chip rebound: Nasdaq 100 futures gain about 1% after a losing session",
+          "resume_fr": "Mardi, le Dow Jones a perdu 1,62 %, sa cinquième baisse d’affilée, et repasse en négatif sur l’année ; le S&P 500 a cédé 1,30 % et le Nasdaq 0,87 %, selon TipRanks. Le rebond de la technologie, porté lundi soir par Oracle, s’est essoufflé, selon Reuters. Mercredi à 5 h 20, les contrats sur le Nasdaq 100 gagnaient 0,96 %, ceux sur le S&P 500 0,55 % et ceux sur le Dow 0,15 %. Avant l’ouverture, Nvidia prenait 1,6 %, Intel 2,5 %, Micron 3,1 %, Meta 1,4 % et Microsoft 0,6 %, selon Reuters. Nvidia avait chuté de 3,56 % mardi, sur fond d’inquiétudes liées aux contrôles d’exportation.",
+          "resume_en": "On Tuesday, the Dow fell 1.62%, its fifth straight decline, turning negative for the year; the S&P 500 lost 1.30% and the Nasdaq 0.87%, according to TipRanks. The tech rally sparked by Oracle on Monday evening faded, according to Reuters. On Wednesday at 5:20 a.m., Nasdaq 100 futures were up 0.96%, S&P 500 futures 0.55% and Dow futures 0.15%. Before the open, Nvidia was up 1.6%, Intel 2.5%, Micron 3.1%, Meta 1.4% and Microsoft 0.6%, according to Reuters. Nvidia had dropped 3.56% on Tuesday amid concerns over export controls.",
+          "sources": [
+            {
+              "nom": "Reuters (Yahoo Finance)",
+              "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-rise-ai-110731765.html"
+            },
+            {
+              "nom": "TipRanks",
+              "url": "https://www.tipranks.com/news/stock-market-today-dec-16-futures-rise-as-chip-stocks-rally-ahead-of-retail-sales"
+            }
+          ],
+          "impacts": [
+            {
+              "etf": "XLK",
+              "direction": "hausse",
+              "raison_fr": "Les fabricants de puces, très lourds dans le fonds, mènent le rebond avant l’ouverture. Mais mardi déjà, la hausse matinale de la tech s’est effacée : un nouvel essoufflement renverserait la prévision.",
+              "raison_en": "Chipmakers, which weigh heavily in the fund, are leading the rebound before the open. But on Tuesday the morning tech rally already faded: another fade would reverse the call."
+            },
+            {
+              "etf": "XLC",
+              "direction": "hausse",
+              "raison_fr": "Meta, l’un des poids lourds du fonds, gagne 1,4 % avant l’ouverture, porté par le retour de l’appétit pour l’intelligence artificielle. Si le marché se replie sur les valeurs prudentes, l’effet disparaîtrait.",
+              "raison_en": "Meta, one of the fund’s heavyweights, is up 1.4% before the open, helped by renewed appetite for artificial intelligence. If the market retreats into defensive stocks, the effect would vanish."
+            },
+            {
+              "etf": "XLP",
+              "direction": "baisse",
+              "raison_fr": "Quand les investisseurs reprennent du risque, ils délaissent souvent l’alimentation et les produits ménagers, jugés refuges. Un rebond qui tourne court ramènerait les acheteurs vers ces valeurs.",
+              "raison_en": "When investors take on risk again, they often leave food and household goods, seen as safe havens. A rebound that fizzles would bring buyers back to these stocks."
+            }
+          ]
+        },
+        {
+          "titre_fr": "Prix à la production : -0,1 % en novembre, mais +0,4 % hors énergie et alimentation",
+          "titre_en": "Producer prices: down 0.1% in November, but up 0.4% excluding energy and food",
+          "resume_fr": "Les prix à la production, payés aux entreprises, ont baissé de 0,1 % en novembre, mais grimpent de 5,7 % sur un an, selon le Bureau des statistiques du travail (BLS). La baisse vient surtout de l’énergie (-6,8 %) et de l’essence (-15,6 %) ; hors alimentation, énergie et commerce, les prix ont augmenté de 0,4 %, comme en octobre, et les services de 0,5 %. Selon Reuters, ces chiffres maintiennent les paris sur de nouvelles hausses de taux de la Fed. Goldman Sachs a avancé sa prévision de la dernière hausse du cycle après des propos de John Williams, de la Fed de New York. Le rendement à 10 ans était proche de 4,84 %, selon Yahoo Finance.",
+          "resume_en": "Producer prices, paid to businesses, fell 0.1% in November but are up 5.7% over a year, according to the Bureau of Labor Statistics (BLS). The drop came mainly from energy (-6.8%) and gasoline (-15.6%); excluding food, energy and trade, prices rose 0.4%, as in October, and services rose 0.5%. According to Reuters, the figures keep bets on further Fed rate hikes alive. Goldman Sachs brought forward its forecast for the final hike of the cycle after remarks by New York Fed President John Williams. The 10-year yield was near 4.84%, according to Yahoo Finance.",
+          "sources": [
+            {
+              "nom": "BLS",
+              "url": "https://www.bls.gov/news.release/ppi.nr0.htm"
+            },
+            {
+              "nom": "Reuters (Yahoo Finance)",
+              "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-rise-ai-110731765.html"
+            },
+            {
+              "nom": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-16-dow-sp-500-nasdaq-093640971.html"
+            }
+          ],
+          "impacts": [
+            {
+              "etf": "XLRE",
+              "direction": "baisse",
+              "raison_fr": "La perspective de nouvelles hausses de taux renchérit le crédit des sociétés immobilières et rend leurs dividendes moins attractifs que les obligations. Un recul net des rendements dans la journée aiderait le secteur.",
+              "raison_en": "The prospect of more rate hikes makes borrowing costlier for real estate companies and their dividends less attractive than bonds. A clear drop in yields during the day would help the sector."
+            },
+            {
+              "etf": "XLU",
+              "direction": "baisse",
+              "raison_fr": "Les services publics, endettés et achetés pour leurs dividendes, souffrent quand les taux restent hauts, et un marché qui reprend du risque les délaisse. Des propos prudents de Michelle Bowman, de la Fed, pourraient les soutenir.",
+              "raison_en": "Utilities, which carry debt and are bought for their dividends, suffer when rates stay high, and a market taking on risk tends to neglect them. Cautious remarks from the Fed’s Michelle Bowman could support them."
+            }
+          ]
+        },
+        {
+          "titre_fr": "Ventes au détail de novembre à 8 h 30 : les économistes attendent une stagnation",
+          "titre_en": "November retail sales at 8:30 a.m.: economists expect no growth",
+          "resume_fr": "Les ventes au détail de novembre paraissent à 8 h 30, selon Reuters. Selon Yahoo Finance, les économistes attendent une variation nulle sur un mois, après +0,2 % en octobre, et une baisse de 0,1 % hors automobiles, après +0,6 %. La production industrielle de novembre est aussi attendue stable, après -0,4 % en octobre. Ces chiffres arrivent alors que la Fed relève ses taux, ce qui renchérit le crédit des ménages.",
+          "resume_en": "November retail sales are due at 8:30 a.m., according to Reuters. According to Yahoo Finance, economists expect no change on the month, after +0.2% in October, and a 0.1% decline excluding autos, after +0.6%. November industrial production is also expected flat, after -0.4% in October. The figures come as the Fed is raising rates, which makes borrowing costlier for households.",
+          "sources": [
+            {
+              "nom": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-16-dow-sp-500-nasdaq-093640971.html"
+            },
+            {
+              "nom": "Reuters (Yahoo Finance)",
+              "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-rise-ai-110731765.html"
+            }
+          ],
+          "impacts": [
+            {
+              "etf": "XLY",
+              "direction": "baisse",
+              "raison_fr": "Des ventes à plat, voire en recul hors automobiles, en pleine période des fêtes signaleraient des consommateurs freinés par les taux élevés. Un chiffre nettement meilleur que prévu renverserait la prévision.",
+              "raison_en": "Flat sales, or even a decline excluding autos, during the holiday season would signal consumers held back by high rates. A figure clearly better than expected would reverse the call."
+            }
+          ]
+        },
+        {
+          "titre_fr": "Le pétrole se reprend un peu, aidé par une baisse surprise des stocks américains",
+          "titre_en": "Oil edges up, helped by a surprise drop in US inventories",
+          "resume_fr": "Le Brent gagnait 0,85 % à 83,88 dollars le baril et le WTI américain 0,68 % à 76,61 dollars, selon TipRanks. Les chiffres de la fédération pétrolière API montrent une baisse de 1,43 million de barils des stocks de brut américains la semaine dernière. L’Agence internationale de l’énergie a par ailleurs réduit sa prévision de surplus mondial pour 2027 à 2,5 millions de barils par jour, contre 3,8 millions auparavant. Le baril reste toutefois proche de ses plus bas depuis quatre mois.",
+          "resume_en": "Brent was up 0.85% at $83.88 a barrel and US WTI 0.68% at $76.61, according to TipRanks. Data from the American Petroleum Institute (API) show US crude stocks fell 1.43 million barrels last week. The International Energy Agency also cut its forecast for the 2027 global surplus to 2.5 million barrels a day, from 3.8 million. Oil nonetheless remains near four-month lows.",
+          "sources": [
+            {
+              "nom": "TipRanks",
+              "url": "https://www.tipranks.com/news/stock-market-today-dec-16-futures-rise-as-chip-stocks-rally-ahead-of-retail-sales"
+            }
+          ],
+          "impacts": [
+            {
+              "etf": "XLE",
+              "direction": "hausse",
+              "raison_fr": "Des stocks en baisse et un surplus futur revu à la baisse soutiennent le prix du baril, donc les producteurs. Si les chiffres officiels sur les stocks contredisent ceux de l’API, la reprise pourrait s’effacer.",
+              "raison_en": "Falling inventories and a smaller expected surplus support oil prices, and therefore producers. If official inventory data contradict the API figures, the recovery could fade."
+            }
+          ]
+        },
+        {
+          "titre_fr": "Trêve commerciale avec la Chine : Washington vise une prolongation courte après le dîner Trump-Xi",
+          "titre_en": "China trade truce: Washington eyes a short extension after the Trump-Xi dinner",
+          "resume_fr": "Donald Trump et Xi Jinping ont dîné mardi soir à la fin du G20 en Floride, une rencontre pensée davantage pour le symbole que pour des décisions, selon Yahoo Finance ; aucun résultat n’a été annoncé. Le représentant américain au commerce, Jamieson Greer, a dit à Reuters que les relations sont sur la « bonne trajectoire » et permettraient une courte prolongation de la trêve, qui plafonne les droits de douane et expire le 10 janvier. Il préfère des prolongations courtes et juge l’accès aux terres rares amélioré, mais pas encore au rythme voulu. Par ailleurs, Caterpillar gagnait 2,6 % avant l’ouverture après une recommandation d’achat de Barclays, selon Reuters.",
+          "resume_en": "Donald Trump and Xi Jinping dined on Tuesday evening at the end of the G20 in Florida, a meeting designed more for symbolism than decisions, according to Yahoo Finance; no outcome was announced. US Trade Representative Jamieson Greer told Reuters that relations are on the “right trajectory,” which should allow a short extension of the truce, which caps tariffs and expires on 10 January. He prefers short extensions and said access to rare earths has improved, but not yet at the pace the US wants. Separately, Caterpillar was up 2.6% before the open after an upgrade to “overweight” from Barclays, according to Reuters.",
+          "sources": [
+            {
+              "nom": "Reuters (Yahoo)",
+              "url": "https://www.yahoo.com/news/articles/us-trade-chief-eyes-short-212442786.html"
+            },
+            {
+              "nom": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-16-dow-sp-500-nasdaq-093640971.html"
+            },
+            {
+              "nom": "Reuters (Yahoo Finance)",
+              "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-rise-ai-110731765.html"
+            }
+          ],
+          "impacts": [
+            {
+              "etf": "XLI",
+              "direction": "hausse",
+              "raison_fr": "Une trêve prolongée éviterait le retour de droits de douane élevés pour les industriels exportateurs, et la hausse de Caterpillar, gros poids du fonds, l’aide. Un signal d’échec des discussions raviverait la peur d’une guerre commerciale.",
+              "raison_en": "An extended truce would avoid a return of high tariffs for exporting industrial companies, and the rise in Caterpillar, a large holding, helps the fund. A sign that talks have failed would revive fears of a trade war."
+            },
+            {
+              "etf": "XLB",
+              "direction": "incertain",
+              "raison_fr": "La perspective d’une prolongation rassure les producteurs de matériaux, liés à la demande chinoise, mais aucun accord concret n’est sorti du dîner. Une annonce officielle de prolongation ferait pencher vers la hausse.",
+              "raison_en": "The prospect of an extension reassures materials producers, who depend on Chinese demand, but no concrete deal came out of the dinner. An official extension announcement would tip the balance upward."
+            }
+          ]
+        }
+      ],
+      "a_surveiller_fr": [
+        "8 h 30 : ventes au détail de novembre, attendues stables sur un mois, selon Reuters et Yahoo Finance.",
+        "Dans la journée : production industrielle de novembre, attendue stable, selon Yahoo Finance.",
+        "Après l’ouverture : enquêtes préliminaires S&P Global sur l’activité des entreprises en décembre, selon Reuters.",
+        "Dans la journée : discours de Michelle Bowman, vice-présidente de la Fed chargée de la supervision, selon Reuters.",
+        "Après la clôture : résultats trimestriels du constructeur de maisons Lennar, selon Finviz."
+      ],
+      "a_surveiller_en": [
+        "8:30 a.m.: November retail sales, expected flat on the month, according to Reuters and Yahoo Finance.",
+        "During the day: November industrial production, expected flat, according to Yahoo Finance.",
+        "After the open: S&P Global preliminary December business activity surveys, according to Reuters.",
+        "During the day: remarks by Michelle Bowman, Fed Vice Chair for Supervision, according to Reuters.",
+        "After the close: quarterly results from homebuilder Lennar, according to Finviz."
+      ]
+    },
+    {
       "date": "2026-12-15",
       "horizon": {
         "du": "2026-12-15",
