@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Google tag (GTM-K6XMQ34F) : mesure d'audience, juste après <head> comme le demande Google -->
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-K6XMQ34F"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+  </script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Canada Macro State — Brier-Labs</title>
+<meta name="description" content="Monthly forecasts on Canada’s jobs, inflation, growth and Bank of Canada decisions, recorded before each release and scored in public.">
+<link rel="icon" href="favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=IBM+Plex+Sans:wght@400;450;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<nav class="nav">
+  <div class="wrap nav-in">
+    <a class="nav-logo" href="index.html"><img src="logo-wordmark.png" alt="Brier-Labs"></a>
+    <div class="nav-menu">
+      <a href="index.html"><span lang="en">Home</span><span lang="fr">Accueil</span></a>
+      <div class="nav-groupe">
+        <button class="nav-deroule" type="button" aria-expanded="false" aria-controls="sous-resultats"><span lang="en">Results</span><span lang="fr">Résultats</span><span class="nav-fleche" aria-hidden="true">▾</span></button>
+        <div class="nav-sous" id="sous-resultats" hidden>
+          <a href="results.html"><span lang="en">Daily results</span><span lang="fr">Résultats quotidiens</span></a>
+          <a href="method.html"><span lang="en">Method</span><span lang="fr">Méthode</span></a>
+        </div>
+      </div>
+      <div class="nav-groupe">
+        <button class="nav-deroule on" type="button" aria-expanded="false" aria-controls="sous-recherche"><span lang="en">Research</span><span lang="fr">Recherche</span><span class="nav-fleche" aria-hidden="true">▾</span></button>
+        <div class="nav-sous" id="sous-recherche" hidden>
+          <a href="research.html"><span lang="en">Research notes</span><span lang="fr">Notes de recherche</span></a>
+          <a href="macro-map.html"><span lang="en">Macro map</span><span lang="fr">Carte macro</span></a>
+          <a href="canada-macro-state.html" class="on" aria-current="page"><span lang="en">Canada Macro State</span><span lang="fr">État macro du Canada</span></a>
+        </div>
+      </div>
+      <a href="newsletter.html"><span lang="en">Newsletter</span><span lang="fr">Newsletter</span></a>
+      <a href="updates.html"><span lang="en">Updates</span><span lang="fr">Mises à jour</span></a>
+      <a href="about.html"><span lang="en">About</span><span lang="fr">À propos</span></a>
+      <button class="lang" type="button">FR</button>
+    </div>
+  </div>
+</nav>
+
+<header class="page-head">
+  <div class="wrap">
+    <p class="eyebrow"><span lang="en">Research</span><span lang="fr">Recherche</span></p>
+    <h1 lang="en">Canada Macro State</h1>
+    <h1 lang="fr">État macro du Canada</h1>
+    <p class="lede" lang="en">Before each release on jobs, inflation, growth and the Bank of Canada’s rate, we record how likely each outcome is. After the release, every forecast is scored here, misses included.</p>
+    <p class="lede" lang="fr">Avant chaque publication sur l’emploi, l’inflation, la croissance et le taux de la Banque du Canada, nous enregistrons la probabilité de chaque issue. Après la publication, chaque prévision est notée ici, ratés compris.</p>
+  </div>
+</header>
+
+<section class="section-tight cm">
+  <div class="wrap"><div class="narrow">
+
+    <h2 lang="en">Next forecasts</h2>
+    <h2 lang="fr">Prochaines prévisions</h2>
+    <div id="cm-avenir"><p class="loading"><span lang="en">Loading…</span><span lang="fr">Chargement…</span></p></div>
+
+    <h2 lang="en">Record</h2>
+    <h2 lang="fr">Relevé</h2>
+    <div id="cm-releve"><p class="loading"><span lang="en">Loading…</span><span lang="fr">Chargement…</span></p></div>
+
+    <h2 lang="en">Lessons</h2>
+    <h2 lang="fr">Leçons</h2>
+    <p class="sec-intro" lang="en">After each release, an AI reviews the forecast: what was right, what was wrong, and why. The latest lessons are given back to the versions that read the track record. One miss can be noise, so a lesson only becomes a standing rule after the same mistake happens three times, and that change is announced first.</p>
+    <p class="sec-intro" lang="fr">Après chaque publication, une IA passe la prévision en revue : ce qui était juste, ce qui était faux, et pourquoi. Les dernières leçons sont redonnées aux versions qui lisent le bilan. Un raté peut être du hasard : une leçon ne devient une règle qu’après la même erreur trois fois, et ce changement est d’abord annoncé.</p>
+    <div id="cm-lecons"><p class="loading"><span lang="en">Loading…</span><span lang="fr">Chargement…</span></p></div>
+
+    <h2 lang="en">How it works</h2>
+    <h2 lang="fr">Comment ça marche</h2>
+    <div class="cm-regles">
+      <p lang="en"><strong>Four questions, three outcomes each.</strong> Jobs: is the unemployment rate higher, unchanged or lower than the previous month? Inflation: is annual CPI inflation higher, the same or lower? Growth: is monthly real GDP growth positive, flat or negative? Interest rates: does the Bank of Canada raise, hold or cut at its scheduled decision? “Unchanged” means the same published figure, to one decimal.</p>
+      <p lang="fr"><strong>Quatre questions, trois issues chacune.</strong> Emploi : le taux de chômage est-il en hausse, inchangé ou en baisse par rapport au mois précédent ? Inflation : l’inflation annuelle (IPC) est-elle plus haute, identique ou plus basse ? Croissance : la variation mensuelle du PIB réel est-elle positive, nulle ou négative ? Taux : la Banque du Canada relève-t-elle, maintient-elle ou baisse-t-elle son taux à sa date prévue ? « Inchangé » veut dire le même chiffre publié, à une décimale.</p>
+      <p lang="en"><strong>Recorded before, never changed after.</strong> Forecasts are recorded the evening before each release. Our database refuses any forecast recorded after the release time, and refuses any later change or deletion.</p>
+      <p lang="fr"><strong>Enregistrées avant, jamais modifiées après.</strong> Les prévisions sont enregistrées la veille au soir de chaque publication. Notre base de données refuse toute prévision enregistrée après l’heure de publication, ainsi que toute modification ou suppression ensuite.</p>
+      <p lang="en"><strong>Four versions, side by side.</strong> The <em>model alone</em> is a frozen econometric model, version 1.0. The <em>AI without track record</em> and the <em>AI with track record</em> start from the model and may move each probability by at most 20 points, with a written reason; only the second reads past results and lessons. In the <em>debate</em>, one AI argues for the upside, another for the downside, and a judge starts from the model under the same rules.</p>
+      <p lang="fr"><strong>Quatre versions, côte à côte.</strong> Le <em>modèle seul</em> est un modèle économétrique figé, version 1.0. L’<em>IA sans bilan</em> et l’<em>IA avec bilan</em> partent du modèle et peuvent déplacer chaque probabilité de 20 points au plus, raison écrite à l’appui ; seule la seconde lit les résultats passés et les leçons. Dans le <em>débat</em>, une IA plaide pour le haut, une autre pour le bas, et un juge part du modèle, avec les mêmes règles.</p>
+      <p lang="en"><strong>Scored with the Brier score,</strong> on the figures as first published: the gap between each probability and what happened, squared and added up. 0 is perfect, 0.667 is what you get by giving one third to each outcome.</p>
+      <p lang="fr"><strong>Notées avec le score de Brier,</strong> sur les chiffres tels que publiés la première fois : l’écart entre chaque probabilité et ce qui s’est passé, mis au carré et additionné. 0 est parfait, 0,667 est ce qu’on obtient en donnant un tiers à chaque issue.</p>
+    </div>
+    <h3 lang="en">Model 1.0 on past data, 2012 to 2026</h3>
+    <h3 lang="fr">Le modèle 1.0 sur le passé, de 2012 à 2026</h3>
+    <div class="cm-defile">
+      <table class="cm-table">
+        <thead><tr>
+          <th scope="col"><span lang="en">Question</span><span lang="fr">Question</span></th>
+          <th scope="col" class="cm-num"><span lang="en">Best simple benchmark</span><span lang="fr">Meilleur repère simple</span></th>
+          <th scope="col" class="cm-num"><span lang="en">Model 1.0</span><span lang="fr">Modèle 1.0</span></th>
+        </tr></thead>
+        <tbody>
+          <tr><th scope="row"><span lang="en">Jobs</span><span lang="fr">Emploi</span></th><td class="cm-num"><span lang="en">0.648</span><span lang="fr">0,648</span></td><td class="cm-num cm-fort"><span lang="en">0.622</span><span lang="fr">0,622</span></td></tr>
+          <tr><th scope="row"><span lang="en">Inflation</span><span lang="fr">Inflation</span></th><td class="cm-num"><span lang="en">0.613</span><span lang="fr">0,613</span></td><td class="cm-num cm-fort"><span lang="en">0.479</span><span lang="fr">0,479</span></td></tr>
+          <tr><th scope="row"><span lang="en">Growth</span><span lang="fr">Croissance</span></th><td class="cm-num"><span lang="en">0.496</span><span lang="fr">0,496</span></td><td class="cm-num cm-fort"><span lang="en">0.431</span><span lang="fr">0,431</span></td></tr>
+          <tr><th scope="row"><span lang="en">Interest rates (from 2014)</span><span lang="fr">Taux (depuis 2014)</span></th><td class="cm-num"><span lang="en">0.364</span><span lang="fr">0,364</span></td><td class="cm-num cm-fort"><span lang="en">0.313</span><span lang="fr">0,313</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="cm-note" lang="en">Average Brier score, lower is better. Each past release was forecast using only figures published before it, with today’s revised data. The live record is the real test.</p>
+    <p class="cm-note" lang="fr">Score de Brier moyen, plus bas = mieux. Chaque publication passée a été prévue avec les seuls chiffres publiés avant elle, sur les données révisées d’aujourd’hui. Le relevé en direct est le vrai test.</p>
+    <p class="maj-liens">
+      <a href="updates.html#2026-12-17-canada"><span lang="en">The rules, announced before the first forecast →</span><span lang="fr">Les règles, annoncées avant la première prévision →</span></a>
+      <a href="macro-map.html"><span lang="en">Macro map →</span><span lang="fr">Carte macro →</span></a>
+    </p>
+
+  </div></div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-top">
+      <img src="logo-wordmark-white.png" alt="Brier-Labs">
+      <div class="foot-links">
+        <a href="index.html"><span lang="en">Home</span><span lang="fr">Accueil</span></a>
+        <a href="results.html"><span lang="en">Results</span><span lang="fr">Résultats</span></a>
+        <a href="method.html"><span lang="en">Method</span><span lang="fr">Méthode</span></a>
+        <a href="research.html"><span lang="en">Research</span><span lang="fr">Recherche</span></a>
+        <a href="macro-map.html"><span lang="en">Macro map</span><span lang="fr">Carte macro</span></a>
+        <a href="canada-macro-state.html"><span lang="en">Canada Macro State</span><span lang="fr">État macro du Canada</span></a>
+        <a href="newsletter.html"><span lang="en">Newsletter</span><span lang="fr">Newsletter</span></a>
+        <a href="updates.html"><span lang="en">Updates</span><span lang="fr">Mises à jour</span></a>
+        <a href="about.html"><span lang="en">About</span><span lang="fr">À propos</span></a>
+      </div>
+    </div>
+    <p class="disclaimer" lang="en">Brier-Labs produces automated analysis of publicly available information. It is a research and analysis project, not investment advice, and nothing here is a recommendation to buy or sell any security. Past accuracy does not predict future accuracy. © 2026 Brier-Labs, Montréal.</p>
+    <p class="disclaimer" lang="fr">Brier-Labs produit une analyse automatisée d’informations publiquement disponibles. Il s’agit d’un projet de recherche et d’analyse, non d’un conseil en investissement, et rien ici ne constitue une recommandation d’achat ou de vente. La justesse passée ne préjuge pas de la justesse future. © 2026 Brier-Labs, Montréal.</p>
+  </div>
+</footer>
+
+<script src="config.js"></script>
+<script src="canada.js"></script>
+<script src="site.js"></script>
+</body>
+</html>
