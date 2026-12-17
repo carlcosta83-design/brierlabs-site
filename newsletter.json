@@ -1,6 +1,184 @@
 {
   "editions": [
     {
+      "date": "2026-12-17",
+      "horizon": {
+        "du": "2026-12-17",
+        "au": "2026-12-17"
+      },
+      "redige_par": "Claude (Anthropic)",
+      "titre_fr": "Les puces prolongent le rebond avant Micron ; tankers attaqués dans le Golfe, l’Europe devrait relever ses taux",
+      "titre_en": "Chips extend the rebound ahead of Micron; tankers attacked in the Gulf, Europe expected to raise rates",
+      "intro_fr": "Cinq nouvelles pour la séance de ce jeudi 17 décembre, après une hausse de 1,2 % du S&P 500 mercredi, sa plus forte depuis fin novembre. Les contrats à terme montent encore, portés par les semi-conducteurs avant les résultats de Micron ce soir, tandis que des attaques de pétroliers font grimper le baril. La Banque d’Angleterre et la BCE annoncent leurs décisions sur les taux avant l’ouverture.",
+      "intro_en": "Five stories for the session of Thursday 17 December, after a 1.2% gain in the S&P 500 on Wednesday, its biggest since late November. Futures are rising again, led by chipmakers ahead of Micron’s results this evening, while attacks on oil tankers lift crude prices. The Bank of England and the ECB announce their rate decisions before the open.",
+      "nouvelles": [
+        {
+          "titre_fr": "Les semi-conducteurs mènent toujours : les contrats sur le Nasdaq 100 gagnent environ 1,4 % avant les résultats de Micron",
+          "titre_en": "Chipmakers still in the lead: Nasdaq 100 futures gain about 1.4% ahead of Micron’s results",
+          "resume_fr": "Mercredi, le S&P 500 a gagné 1,2 %, le Nasdaq 1,5 % et le Dow Jones 0,4 %, selon l’Associated Press ; Micron a bondi de 7,9 %, AMD de 9,2 % et Nvidia de 3,4 %. Jeudi avant l’aube, les contrats sur le Nasdaq 100 gagnaient 1,4 %, ceux sur le S&P 500 0,9 % et ceux sur le Dow 0,3 %, selon Yahoo Finance. Micron, qui a élargi mercredi son accord avec Apple, publie ses résultats après la clôture. Les analystes attendent un chiffre d’affaires de 62,28 milliards de dollars, en hausse de 356 %, et les options anticipent un mouvement d’environ 10,5 % de l’action, selon TipRanks.",
+          "resume_en": "On Wednesday, the S&P 500 rose 1.2%, the Nasdaq 1.5% and the Dow 0.4%, according to the Associated Press; Micron jumped 7.9%, AMD 9.2% and Nvidia 3.4%. Early on Thursday, Nasdaq 100 futures were up 1.4%, S&P 500 futures 0.9% and Dow futures 0.3%, according to Yahoo Finance. Micron, which expanded its deal with Apple on Wednesday, reports after the close. Analysts expect revenue of $62.28 billion, up 356%, and options point to a move of about 10.5% in the stock, according to TipRanks.",
+          "sources": [
+            {
+              "nom": "Associated Press (CP24)",
+              "url": "https://www.cp24.com/news/money/2026/12/17/global-shares-advance-and-us-futures-gain-after-wall-street-rallies-to-its-best-day-in-weeks/"
+            },
+            {
+              "nom": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html"
+            },
+            {
+              "nom": "TipRanks",
+              "url": "https://www.tipranks.com/news/4238650-2"
+            }
+          ],
+          "impacts": [
+            {
+              "etf": "XLK",
+              "direction": "hausse",
+              "raison_fr": "Les fabricants de puces, très lourds dans le fonds, poursuivent leur rebond et l’attente des résultats de Micron entretient l’intérêt. Une prise de bénéfices avant la publication, comme mardi, renverserait la prévision.",
+              "raison_en": "Chipmakers, which weigh heavily in the fund, are extending their rebound and the wait for Micron’s results keeps interest high. Profit-taking before the release, as on Tuesday, would reverse the call."
+            },
+            {
+              "etf": "XLP",
+              "direction": "baisse",
+              "raison_fr": "Quand les investisseurs achètent la technologie, ils délaissent souvent l’alimentation et les produits ménagers, jugés refuges. Les résultats de General Mills, attendus aujourd’hui, pourraient changer la donne pour le secteur.",
+              "raison_en": "When investors buy technology, they often leave food and household goods, seen as safe havens. General Mills’ results, due today, could change the picture for the sector."
+            }
+          ]
+        },
+        {
+          "titre_fr": "Le pétrole grimpe de nouveau après des attaques de tankers dans le Golfe et près de Bassora",
+          "titre_en": "Oil climbs again after attacks on tankers in the Gulf and near Basra",
+          "resume_fr": "Vers 10 h 58 GMT, le Brent gagnait 1,6 % à 87,55 dollars le baril et le WTI américain 1,9 % à 79,83 dollars, après environ 3 % de hausse mercredi, selon Reuters. Des drones ont frappé trois pétroliers près de Fujaïrah, aux Émirats, et deux tankers près du port irakien de Bassora ; un troisième navire chargé de brut irakien a été attaqué plus au large. Les Gardiens de la révolution iraniens affirment que quatre pétroliers sont en feu dans le détroit d’Ormuz, ce que Reuters n’a pas pu vérifier. Les stocks de brut américains ont par ailleurs baissé de 2,1 millions de barils, alors que les analystes attendaient une hausse, selon l’agence américaine de l’énergie (EIA).",
+          "resume_en": "Around 10:58 GMT, Brent was up 1.6% at $87.55 a barrel and US WTI 1.9% at $79.83, after gaining about 3% on Wednesday, according to Reuters. Drones struck three tankers near Fujairah, in the UAE, and two tankers near Iraq’s Basra port; a third ship carrying Iraqi crude was attacked further out at sea. Iran’s Revolutionary Guards say four tankers are on fire in the Strait of Hormuz, which Reuters could not verify. US crude stocks also fell 2.1 million barrels, while analysts expected a rise, according to the US Energy Information Administration (EIA).",
+          "sources": [
+            {
+              "nom": "Reuters (Investing.com)",
+              "url": "https://www.investing.com/news/commodities-news/oil-prices-rise-as-middle-east-tanker-attacks-revive-supply-concerns-5091414"
+            },
+            {
+              "nom": "Reuters (Yahoo Finance)",
+              "url": "https://finance.yahoo.com/energy/articles/oil-prices-rise-middle-east-012801310.html"
+            }
+          ],
+          "impacts": [
+            {
+              "etf": "XLE",
+              "direction": "hausse",
+              "raison_fr": "Des attaques répétées sur les routes du pétrole et des stocks américains en baisse soutiennent le prix du baril, donc les producteurs. Un signe d’apaisement dans le Golfe ferait vite retomber cette prime de risque.",
+              "raison_en": "Repeated attacks on oil shipping routes and falling US inventories support crude prices, and therefore producers. A sign of calm in the Gulf would quickly erase this risk premium."
+            },
+            {
+              "etf": "XLY",
+              "direction": "baisse",
+              "raison_fr": "Un carburant plus cher pèse sur le budget des ménages et sur les dépenses non essentielles. Si le baril se replie en cours de séance, l’effet disparaîtrait.",
+              "raison_en": "Pricier fuel weighs on household budgets and non-essential spending. If oil retreats during the session, the effect would vanish."
+            }
+          ]
+        },
+        {
+          "titre_fr": "Puces Nvidia en Chine : le secrétaire au Commerce Howard Lutnick devant le Sénat",
+          "titre_en": "Nvidia chips in China: Commerce Secretary Howard Lutnick before the Senate",
+          "resume_fr": "Howard Lutnick est interrogé jeudi par la commission bancaire du Sénat, selon Reuters et Yahoo Finance. Les sénateurs des deux partis veulent savoir si son ministère a ignoré des alertes sur le contournement des contrôles d’exportation de puces. Les autorités américaines et singapouriennes enquêtent sur Megaspeed, une société de cloud de Singapour et ancienne cliente de Nvidia, soupçonnée d’avoir fait passer des puces avancées en Chine ; il s’agit d’une enquête, pas d’une conclusion. Le sénateur John Kennedy a évoqué un transfert du contrôle des exportations vers le Trésor ou le département d’État. Nvidia n’a pas commenté, et la Maison-Blanche dit garder « toute sa confiance » à Lutnick.",
+          "resume_en": "Howard Lutnick is questioned on Thursday by the Senate Banking Committee, according to Reuters and Yahoo Finance. Senators from both parties want to know whether his department ignored warnings that chip export controls were being circumvented. US and Singaporean authorities are investigating Megaspeed, a Singapore cloud company and former Nvidia customer, suspected of moving advanced chips to China; this is an investigation, not a finding. Senator John Kennedy raised the idea of moving export-control oversight to the Treasury or the State Department. Nvidia declined to comment, and the White House says it has “complete confidence” in Lutnick.",
+          "sources": [
+            {
+              "nom": "Reuters (Yahoo)",
+              "url": "https://www.yahoo.com/news/politics/articles/analysis-lutnick-blames-biden-us-110818660.html"
+            },
+            {
+              "nom": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html"
+            }
+          ],
+          "impacts": [
+            {
+              "etf": "XLK",
+              "direction": "incertain",
+              "raison_fr": "L’audition peut raviver la crainte de contrôles d’exportation plus stricts pour Nvidia, poids lourd du fonds, mais l’élan des puces et l’attente de Micron jouent en sens inverse. Des annonces de nouvelles restrictions feraient pencher vers la baisse.",
+              "raison_en": "The hearing could revive fears of stricter export controls for Nvidia, a heavyweight in the fund, but chip momentum and the wait for Micron pull the other way. Announcements of new restrictions would tip the balance downward."
+            }
+          ]
+        },
+        {
+          "titre_fr": "Journée des banques centrales : la Banque d’Angleterre et la BCE devraient relever leurs taux",
+          "titre_en": "Central bank day: the Bank of England and the ECB expected to raise rates",
+          "resume_fr": "La Banque d’Angleterre annonce sa décision à 7 h (heure de New York) : son taux est de 4,00 % et la plupart des analystes attendent 4,25 %, une hausse que les marchés jugent probable à environ 75 %, selon Forex.com. La BCE suit à 8 h 15 : tous les économistes interrogés par Reuters attendent une hausse du taux de dépôt de 2,50 % à 2,75 %. Ces décisions arrivent une semaine après une hausse de taux de la Fed, selon l’Associated Press. Le rendement américain à 10 ans montait vers 4,90 %, selon Yahoo Finance.",
+          "resume_en": "The Bank of England announces its decision at 7 a.m. New York time: its rate is 4.00% and most analysts expect 4.25%, a hike markets see as about 75% likely, according to Forex.com. The ECB follows at 8:15 a.m.: all economists polled by Reuters expect a rise in the deposit rate from 2.50% to 2.75%. The decisions come a week after a Fed rate hike, according to the Associated Press. The US 10-year yield was rising toward 4.90%, according to Yahoo Finance.",
+          "sources": [
+            {
+              "nom": "Forex.com",
+              "url": "https://www.forex.com/ie/news-and-analysis/stock-market-today-17-december-2026-chips-rebound-rate-day/"
+            },
+            {
+              "nom": "Associated Press (CP24)",
+              "url": "https://www.cp24.com/news/money/2026/12/17/global-shares-advance-and-us-futures-gain-after-wall-street-rallies-to-its-best-day-in-weeks/"
+            },
+            {
+              "nom": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html"
+            }
+          ],
+          "impacts": [
+            {
+              "etf": "XLRE",
+              "direction": "baisse",
+              "raison_fr": "Des taux qui montent partout renchérissent le crédit des sociétés immobilières et rendent leurs dividendes moins attractifs que les obligations. Une pause surprise de la Banque d’Angleterre ferait reculer les rendements et aiderait le secteur.",
+              "raison_en": "Rates rising everywhere make borrowing costlier for real estate companies and their dividends less attractive than bonds. A surprise pause by the Bank of England would pull yields down and help the sector."
+            },
+            {
+              "etf": "XLU",
+              "direction": "baisse",
+              "raison_fr": "Les services publics, endettés et achetés pour leurs dividendes, souffrent quand les rendements montent, et un marché attiré par la technologie les délaisse. Un repli net du taux à 10 ans renverserait la prévision.",
+              "raison_en": "Utilities, which carry debt and are bought for their dividends, suffer when yields rise, and a market drawn to technology tends to neglect them. A clear drop in the 10-year yield would reverse the call."
+            },
+            {
+              "etf": "XLF",
+              "direction": "hausse",
+              "raison_fr": "Des taux longs plus élevés permettent aux banques de mieux rémunérer leurs prêts par rapport aux dépôts. Si la hausse des taux ravive la peur d’un ralentissement économique, cet avantage s’effacerait.",
+              "raison_en": "Higher long-term rates let banks earn more on loans relative to deposits. If rising rates revive fears of an economic slowdown, this advantage would fade."
+            }
+          ]
+        },
+        {
+          "titre_fr": "Ventes au détail de novembre stables, mais +0,7 % hors automobiles et essence",
+          "titre_en": "November retail sales flat, but up 0.7% excluding autos and gasoline",
+          "resume_fr": "Les ventes au détail de novembre, publiées mercredi, sont restées à peu près stables à environ 748,7 milliards de dollars, conformément aux attentes, selon Yahoo Finance. La baisse des prix de l’essence a pesé sur le total, mais hors automobiles et essence, les ventes ont progressé de 0,7 %, leur plus forte hausse depuis début 2023, selon Bloomberg cité par Yahoo Finance. Les articles de sport, les librairies et les loisirs ont gagné 1,9 % sur un mois, et les restaurants et bars 0,8 %. Adobe a mesuré des achats en ligne record du jeudi de Thanksgiving au Cyber Monday, en hausse de près de 10 % sur un an.",
+          "resume_en": "November retail sales, released on Wednesday, were roughly flat at about $748.7 billion, in line with expectations, according to Yahoo Finance. Lower gasoline prices weighed on the total, but excluding autos and gasoline, sales rose 0.7%, the biggest gain since early 2023, according to Bloomberg as cited by Yahoo Finance. Sporting goods, bookstores and hobby stores gained 1.9% on the month, and restaurants and bars 0.8%. Adobe measured record online spending from Thanksgiving to Cyber Monday, up nearly 10% from a year earlier.",
+          "sources": [
+            {
+              "nom": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/economy/article/retail-sales-were-flat-in-november-but-not-for-holiday-shoppers-152307551.html"
+            }
+          ],
+          "impacts": [
+            {
+              "etf": "XLC",
+              "direction": "hausse",
+              "raison_fr": "Des ménages qui dépensent davantage pour les loisirs et en ligne soutiennent les recettes publicitaires des plateformes du fonds, qui profitent aussi de l’appétit pour la technologie. Une amende ou une mauvaise nouvelle réglementaire pour un géant du numérique renverserait la prévision.",
+              "raison_en": "Households spending more on leisure and online support advertising revenue for the fund’s platforms, which also benefit from appetite for technology. A fine or bad regulatory news for a tech giant would reverse the call."
+            }
+          ]
+        }
+      ],
+      "a_surveiller_fr": [
+        "7 h : décision de la Banque d’Angleterre, une hausse à 4,25 % est attendue, selon Forex.com.",
+        "8 h 15 : décision de la BCE, une hausse du taux de dépôt à 2,75 % est attendue, selon Reuters cité par Forex.com.",
+        "Dans la matinée : inscriptions au chômage, mises en chantier de logements et indice d’activité de la Fed de Philadelphie, selon Yahoo Finance.",
+        "Dans la journée : audition de Howard Lutnick devant la commission bancaire du Sénat, selon Reuters.",
+        "Après la clôture : résultats de Micron et de Nike, selon Forex.com.",
+        "Dans la journée : résultats d’Accenture, General Mills, Cintas et CarMax, selon Yahoo Finance."
+      ],
+      "a_surveiller_en": [
+        "7 a.m.: Bank of England decision, a hike to 4.25% is expected, according to Forex.com.",
+        "8:15 a.m.: ECB decision, a rise in the deposit rate to 2.75% is expected, according to Reuters as cited by Forex.com.",
+        "In the morning: jobless claims, housing starts and the Philadelphia Fed business index, according to Yahoo Finance.",
+        "During the day: Howard Lutnick’s hearing before the Senate Banking Committee, according to Reuters.",
+        "After the close: results from Micron and Nike, according to Forex.com.",
+        "During the day: results from Accenture, General Mills, Cintas and CarMax, according to Yahoo Finance."
+      ]
+    },
+    {
       "date": "2026-12-16",
       "horizon": {
         "du": "2026-12-16",
