@@ -657,3 +657,49 @@ button.mm-leg-item:hover,.mm-leg-item.on{border-color:var(--rule);background:var
   .mm-vue{font-size:14.5px}
   .mm-liste td:nth-child(2){white-space:normal}
 }
+
+/* ------------------------- état macro du Canada ------------------------- */
+/* Prochaines prévisions (cartes), relevé noté, leçons, règles. */
+.cm .narrow > h2{margin-top:56px}
+.cm .narrow > h2:nth-of-type(-n+2){margin-top:0}
+.cm-carte{border-top:1px solid var(--rule);padding:22px 0 10px;margin-top:14px}
+.cm-quand{font-family:var(--mono);font-size:12.5px;letter-spacing:.03em;color:var(--muted)}
+.cm-carte h3{margin-top:6px;font-family:var(--serif);font-weight:400;font-size:1.6rem;line-height:1.15;letter-spacing:-.005em}
+.cm-ref{color:var(--muted)}
+.cm-question{margin-top:4px;color:var(--muted);font-size:15px}
+.cm-resume{margin-top:12px;font-size:16px;max-width:62ch}
+.cm-defile{overflow-x:auto;margin-top:14px}
+.cm-table{width:100%;border-collapse:collapse;font-size:14.5px}
+.cm-table th,.cm-table td{padding:8px 14px 8px 0;border-bottom:1px solid var(--rule);text-align:left;white-space:nowrap}
+.cm-table thead th{font-family:var(--mono);font-size:12px;font-weight:400;letter-spacing:.04em;color:var(--muted)}
+.cm-table tbody th{font-weight:450}
+.cm-num{text-align:right !important;font-family:var(--mono);font-variant-numeric:tabular-nums}
+.cm-fort{color:var(--navy);font-weight:600}
+.cm-table thead th.cm-sorti{color:var(--ink);font-weight:600;text-decoration:underline;text-underline-offset:4px}
+.cm-horodatage,.cm-note{margin-top:8px;font-size:13px;color:var(--muted)}
+.cm-plus{margin-top:12px}
+.cm-plus summary{cursor:pointer;color:var(--navy);font-size:14.5px}
+.cm-plus ul{margin:8px 0 0 18px;font-size:14.5px}
+.cm-plus li+li{margin-top:4px}
+.cm-plus h4{margin-top:12px;font-size:14px;font-weight:600}
+.cm-plus p{font-size:14.5px;margin-top:4px;max-width:68ch}
+.cm-vide{color:var(--muted);margin-top:12px}
+.cm-sous{margin-top:28px;font-size:1rem}
+.cm-calendrier{list-style:none;margin-top:8px;border-top:1px solid var(--rule)}
+.cm-calendrier li{display:grid;grid-template-columns:210px 1fr;gap:12px;padding:9px 0;border-bottom:1px solid var(--rule);font-size:15px}
+.cm-calendrier li > span:first-child{font-family:var(--mono);font-size:13.5px;color:var(--muted)}
+.cm-synthese{margin-top:6px}
+.cm-resultat{margin-top:8px}
+.cm-lecon{border-top:1px solid var(--rule);padding:18px 0 14px;margin-top:12px}
+.cm-lecon-texte{margin-top:6px;font-family:var(--serif);font-size:1.3rem;line-height:1.3;max-width:40ch}
+.cm-bilan{margin-top:12px;display:grid;gap:6px}
+.cm-bilan div{display:grid;grid-template-columns:90px 1fr;gap:10px;font-size:14.5px}
+.cm-bilan dt{color:var(--muted)}
+.cm-badge{display:inline-block;margin-left:8px;padding:1px 8px;border:1px solid var(--navy);border-radius:999px;color:var(--navy);font-size:11.5px}
+.cm-regles p{margin-top:12px;max-width:68ch}
+.cm .narrow > h3{margin-top:30px}
+@media (max-width:700px){
+  .cm-calendrier li{grid-template-columns:1fr;gap:2px}
+  .cm-bilan div{grid-template-columns:1fr;gap:0}
+  .cm-carte h3{font-size:1.4rem}
+}
