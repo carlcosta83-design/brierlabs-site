@@ -1,6 +1,164 @@
 {
   "editions": [
     {
+      "date": "2026-12-18",
+      "horizon": {
+        "du": "2026-12-18",
+        "au": "2026-12-18"
+      },
+      "redige_par": "Claude (Anthropic)",
+      "titre_fr": "Micron freine les puces après leur envolée, le pétrole reste près de 89 dollars un jour d’échéances d’options",
+      "titre_en": "Micron cools chipmakers after their surge, oil holds near $89 on a big options expiry day",
+      "intro_fr": "Quatre nouvelles pour la séance de ce vendredi 18 décembre, après un bond de 3,19 % du S&P 500 jeudi, porté par les valeurs de l’intelligence artificielle. Les contrats à terme reculent, Micron perdant environ 5 % malgré des résultats records, et le baril reste haut après une journée record d’attaques de pétroliers. C’est aussi un jour d’échéance trimestrielle des options, qui peut amplifier les mouvements.",
+      "intro_en": "Four stories for the session of Friday 18 December, after a 3.19% jump in the S&P 500 on Thursday, driven by artificial intelligence stocks. Futures are slipping, with Micron down about 5% despite record results, and crude stays high after a record day of tanker attacks. It is also a quarterly options expiry day, which can amplify moves.",
+      "nouvelles": [
+        {
+          "titre_fr": "Micron recule d’environ 5 % malgré des résultats records, les contrats sur le Nasdaq baissent après l’envolée des puces",
+          "titre_en": "Micron drops about 5% despite record results, Nasdaq futures fall after the chip surge",
+          "resume_fr": "Jeudi, le S&P 500 a gagné 3,19 %, le Nasdaq 4,14 % et le Dow Jones 2,21 %, selon l’Associated Press ; Nvidia a pris 11,8 % après des informations selon lesquelles Anthropic cherchait à emprunter 17 milliards de dollars pour acheter ses puces, selon Saxo. Micron a publié un chiffre d’affaires record de 63,61 milliards de dollars et prévoit 68 milliards au trimestre suivant, plus ou moins 1,5 milliard. L’action perdait pourtant environ 5 % avant l’ouverture : les investisseurs craignent des marges au sommet et la faiblesse des ventes aux PC et téléphones, selon Newsquawk. Vers 5 h 30 (heure de New York), les contrats sur le Nasdaq 100 cédaient 0,52 % et Intel, AMD et Nvidia plus de 2 %, selon TipRanks.",
+          "resume_en": "On Thursday, the S&P 500 rose 3.19%, the Nasdaq 4.14% and the Dow 2.21%, according to the Associated Press; Nvidia gained 11.8% after reports that Anthropic was seeking to borrow $17 billion to buy its chips, according to Saxo. Micron reported record revenue of $63.61 billion and forecasts $68 billion next quarter, plus or minus $1.5 billion. Yet the stock was down about 5% before the open: investors worry that margins have peaked and about weak sales to PC and phone makers, according to Newsquawk. Around 5:30 a.m. New York time, Nasdaq 100 futures were down 0.52% and Intel, AMD and Nvidia more than 2%, according to TipRanks.",
+          "sources": [
+            {
+              "nom": "Micron (GlobeNewswire)",
+              "url": "https://www.globenewswire.com/news-release/2026/12/17/3424043/14450/en/micron-technology-inc-reports-record-results-for-the-first-quarter-of-fiscal-2027.html"
+            },
+            {
+              "nom": "Associated Press (Yahoo Finance)",
+              "url": "https://finance.yahoo.com/markets/stocks/articles/major-us-stock-indexes-fared-214033744.html"
+            },
+            {
+              "nom": "TipRanks",
+              "url": "https://www.tipranks.com/news/stock-market-today-dec-18-micron-mu-slides-despite-q1-earnings-beat-weighing-on-futures-after-tech-rally"
+            },
+            {
+              "nom": "Newsquawk",
+              "url": "https://www.newsquawk.com/headlines/daily-us-opening-news---18th-december-2026"
+            },
+            {
+              "nom": "Saxo",
+              "url": "https://home.saxo/en-gb/content/articles/macro/market-quick-take---huge-options-expiry-day-ahead-after-massive-tech-rally---18-december-2026-18122026"
+            }
+          ],
+          "impacts": [
+            {
+              "etf": "XLK",
+              "direction": "baisse",
+              "raison_fr": "Après la plus forte hausse des semi-conducteurs depuis 2002, la déception sur Micron invite à encaisser des gains sur les puces, très lourdes dans le fonds. Si les acheteurs reviennent dès l’ouverture, comme souvent cette année, la prévision tomberait.",
+              "raison_en": "After the biggest chip rally since 2002, the Micron disappointment invites profit-taking in chipmakers, which weigh heavily in the fund. If buyers return right at the open, as often this year, the call would fail."
+            },
+            {
+              "etf": "XLP",
+              "direction": "hausse",
+              "raison_fr": "Quand la technologie recule, une partie de l’argent se replie vers l’alimentation et les produits ménagers, jugés plus sûrs. Un rebond rapide des puces ramènerait les investisseurs vers la croissance et laisserait ce secteur derrière.",
+              "raison_en": "When technology falls, some money moves to food and household goods, seen as safer. A quick rebound in chips would draw investors back to growth and leave this sector behind."
+            }
+          ]
+        },
+        {
+          "titre_fr": "Le pétrole se maintient près de 89 dollars après une journée record d’attaques de pétroliers",
+          "titre_en": "Oil holds near $89 after a record day of tanker attacks",
+          "resume_fr": "L’Iran a frappé au moins huit pétroliers au Moyen-Orient jeudi, le plus grand nombre en une journée depuis le début de la guerre entre les États-Unis, Israël et l’Iran en février, selon des sources de sécurité maritime citées par Reuters. Deux tankers ont été touchés près du port irakien de Bassora, dont un a pris feu. Le Brent a terminé jeudi en hausse de 4,0 % à 89,66 dollars, selon Saxo, et vers 4 h 20 GMT vendredi il cédait 0,19 % à 89,49 dollars, le WTI américain 0,26 % à 81,30 dollars, selon Reuters. Les deux références se dirigent vers une hausse de plus de 5 % sur la semaine. Un analyste cité par Reuters juge que ces attaques ajoutent une prime de risque sans perturber vraiment le trafic dans le détroit d’Ormuz.",
+          "resume_en": "Iran hit at least eight oil tankers across the Middle East on Thursday, the most in a single day since the US-Israeli war with Iran began in February, according to maritime security sources cited by Reuters. Two tankers were struck near Iraq’s Basra port, one of which caught fire. Brent settled up 4.0% at $89.66 on Thursday, according to Saxo, and around 04:20 GMT on Friday it was down 0.19% at $89.49, with US WTI down 0.26% at $81.30, according to Reuters. Both benchmarks are heading for a weekly gain of more than 5%. An analyst quoted by Reuters says the attacks add a risk premium without really disrupting traffic in the Strait of Hormuz.",
+          "sources": [
+            {
+              "nom": "Reuters (Business Recorder)",
+              "url": "https://www.brecorder.com/news/40454232/oil-heads-for-5-weekly-gain-as-middle-east-tanker-attacks-reboot-risk-premium"
+            },
+            {
+              "nom": "Saxo",
+              "url": "https://home.saxo/en-gb/content/articles/macro/market-quick-take---huge-options-expiry-day-ahead-after-massive-tech-rally---18-december-2026-18122026"
+            }
+          ],
+          "impacts": [
+            {
+              "etf": "XLE",
+              "direction": "hausse",
+              "raison_fr": "Un baril proche de 89 dollars soutient les profits des producteurs, et le secteur profite d’un marché qui délaisse la technologie. Un apaisement dans le Golfe ou une prise de bénéfices sur le pétrole après deux jours de forte hausse renverserait la prévision.",
+              "raison_en": "Crude near $89 supports producers’ profits, and the sector benefits from a market stepping away from technology. Calm in the Gulf or profit-taking in oil after two strong days would reverse the call."
+            },
+            {
+              "etf": "XLI",
+              "direction": "baisse",
+              "raison_fr": "Un carburant cher pèse sur les compagnies aériennes et les transporteurs présents dans le fonds. Si le baril recule nettement en séance, cette pression s’effacerait.",
+              "raison_en": "Expensive fuel weighs on the airlines and freight carriers in the fund. If crude falls sharply during the session, this pressure would fade."
+            }
+          ]
+        },
+        {
+          "titre_fr": "La Banque du Japon relève son taux à 1,5 %, plus haut depuis 1995, et le taux américain à 10 ans approche 5 %",
+          "titre_en": "The Bank of Japan raises its rate to 1.5%, highest since 1995, and the US 10-year yield nears 5%",
+          "resume_fr": "La Banque du Japon a relevé son taux de 0,25 point à 1,5 %, son plus haut niveau depuis 1995, par 7 voix contre 2, selon Saxo et Newsquawk. Jeudi, la BCE a porté son taux de dépôt à 2,75 %, tandis que la Banque d’Angleterre a maintenu le sien à 4 % par 5 voix contre 4, alors que la plupart des analystes attendaient une hausse, selon Saxo. Goldman Sachs prévoit désormais une hausse britannique en février, selon Newsquawk. Le rendement américain à 10 ans atteignait 4,97 %, en hausse de 7 centièmes de point, selon Yahoo Finance.",
+          "resume_en": "The Bank of Japan raised its rate by 0.25 point to 1.5%, its highest level since 1995, in a 7-2 vote, according to Saxo and Newsquawk. On Thursday, the ECB lifted its deposit rate to 2.75%, while the Bank of England held at 4% in a 5-4 vote, although most analysts had expected a hike, according to Saxo. Goldman Sachs now expects a UK hike in February, according to Newsquawk. The US 10-year yield reached 4.97%, up 7 basis points (0.07 point), according to Yahoo Finance.",
+          "sources": [
+            {
+              "nom": "Saxo",
+              "url": "https://home.saxo/en-gb/content/articles/macro/market-quick-take---huge-options-expiry-day-ahead-after-massive-tech-rally---18-december-2026-18122026"
+            },
+            {
+              "nom": "Newsquawk",
+              "url": "https://www.newsquawk.com/headlines/daily-us-opening-news---18th-december-2026"
+            },
+            {
+              "nom": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-18-dow-sp-500-nasdaq-091524896.html"
+            }
+          ],
+          "impacts": [
+            {
+              "etf": "XLRE",
+              "direction": "baisse",
+              "raison_fr": "Un taux à 10 ans proche de 5 % renchérit le crédit des sociétés immobilières et rend leurs loyers distribués moins attractifs que les obligations. Un repli des rendements dans la journée aiderait au contraire le secteur.",
+              "raison_en": "A 10-year yield near 5% makes borrowing costlier for real estate companies and their payouts less attractive than bonds. A drop in yields during the day would help the sector instead."
+            },
+            {
+              "etf": "XLU",
+              "direction": "baisse",
+              "raison_fr": "Les services publics, endettés et achetés pour leurs dividendes, souffrent quand les rendements montent. Un fort mouvement de prudence lié au recul de la technologie pourrait toutefois les soutenir.",
+              "raison_en": "Utilities, which carry debt and are bought for their dividends, suffer when yields rise. A strong flight to safety tied to the tech pullback could still support them."
+            },
+            {
+              "etf": "XLF",
+              "direction": "hausse",
+              "raison_fr": "Des taux longs plus élevés permettent aux banques de mieux rémunérer leurs prêts par rapport aux dépôts. Si la hausse des taux mondiaux ravive la crainte d’un ralentissement, cet avantage disparaîtrait.",
+              "raison_en": "Higher long-term rates let banks earn more on loans relative to deposits. If rising global rates revive slowdown fears, this advantage would vanish."
+            }
+          ]
+        },
+        {
+          "titre_fr": "Nike manque les attentes : ventes en baisse de 11 % au deuxième trimestre",
+          "titre_en": "Nike misses expectations: sales down 11% in the second quarter",
+          "resume_fr": "Nike a publié jeudi soir un bénéfice par action de 0,37 dollar, contre 0,39 dollar attendu, et un chiffre d’affaires de 11,0 milliards de dollars, contre 11,15 milliards attendus, en baisse de 11 % sur un an, selon Investing.com. Les ventes ont reculé en Chine, en Amérique du Nord et dans la zone Europe, Moyen-Orient et Afrique. Le groupe maintient ses prévisions pour l’exercice 2027 : une baisse des ventes d’un peu moins de 10 % et un bénéfice ajusté par action de 1,15 à 1,35 dollar. L’action perdait plus de 2 % avant l’ouverture.",
+          "resume_en": "Nike reported Thursday evening earnings per share of $0.37, versus $0.39 expected, and revenue of $11.0 billion, versus $11.15 billion expected, down 11% from a year earlier, according to Investing.com. Sales fell in Greater China, North America and the Europe, Middle East and Africa region. The company kept its fiscal 2027 outlook: a high-single-digit drop in sales and adjusted earnings per share of $1.15 to $1.35. The stock was down more than 2% before the open.",
+          "sources": [
+            {
+              "nom": "Investing.com",
+              "url": "https://www.investing.com/news/stock-market-news/nike-shares-fall-after-q2-miss-and-weak-fiscal-2027-outlook-5093615"
+            }
+          ],
+          "impacts": [
+            {
+              "etf": "XLY",
+              "direction": "baisse",
+              "raison_fr": "Le recul de Nike rappelle la faiblesse de certaines dépenses des ménages, et les géants du fonds comme Amazon et Tesla souffrent souvent quand la technologie recule. De bons résultats de Carnival ou de Darden avant l’ouverture pourraient compenser.",
+              "raison_en": "Nike’s decline is a reminder that some household spending is weak, and the fund’s giants such as Amazon and Tesla often suffer when technology falls. Good results from Carnival or Darden before the open could offset this."
+            }
+          ]
+        }
+      ],
+      "a_surveiller_fr": [
+        "Toute la journée : échéance trimestrielle des contrats à terme et options sur indices et des options sur actions, avec des volumes élevés possibles, selon Saxo et Newsquawk.",
+        "10 h : indice final de confiance des consommateurs de l’Université du Michigan pour décembre, selon Saxo.",
+        "11 h : intervention de Michelle Bowman, responsable de la Fed, selon Saxo.",
+        "Avant l’ouverture : résultats de Carnival ; dans la journée : Darden Restaurants et Winnebago, selon Saxo et Yahoo Finance."
+      ],
+      "a_surveiller_en": [
+        "All day: quarterly expiry of index futures and options and of stock options, with possible heavy volume, according to Saxo and Newsquawk.",
+        "10 a.m.: final University of Michigan consumer sentiment index for December, according to Saxo.",
+        "11 a.m.: remarks by Fed official Michelle Bowman, according to Saxo.",
+        "Before the open: Carnival results; during the day: Darden Restaurants and Winnebago, according to Saxo and Yahoo Finance."
+      ]
+    },
+    {
       "date": "2026-12-17",
       "horizon": {
         "du": "2026-12-17",
