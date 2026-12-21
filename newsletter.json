@@ -1,6 +1,184 @@
 {
   "editions": [
     {
+      "date": "2026-12-21",
+      "horizon": {
+        "du": "2026-12-21",
+        "au": "2026-12-21"
+      },
+      "redige_par": "Claude (Anthropic)",
+      "titre_fr": "Les puces montent malgré un vote sur les exportations vers la Chine, le pétrole se stabilise près de 90 dollars",
+      "titre_en": "Chipmakers rise despite a vote on exports to China, oil steadies near $90",
+      "intro_fr": "Cinq nouvelles pour la séance de ce lundi 21 décembre, qui ouvre une semaine raccourcie par Noël. Le S&P 500 a gagné 1,46 % vendredi, et les contrats à terme montent encore un peu, portés par Nvidia et Alphabet. Le Congrès américain, le pétrole et les taux proches de 5 % restent les principaux risques, avec moins d’échanges que d’habitude.",
+      "intro_en": "Five stories for the session of Monday 21 December, which opens a week shortened by Christmas. The S&P 500 gained 1.46% on Friday, and futures are edging up again, led by Nvidia and Alphabet. The US Congress, oil and yields near 5% remain the main risks, with thinner trading than usual.",
+      "nouvelles": [
+        {
+          "titre_fr": "Le Sénat durcit les exportations de puces vers la Chine, la Chambre doit voter aujourd’hui, mais Nvidia monte avant l’ouverture",
+          "titre_en": "The Senate tightens chip exports to China and the House is due to vote today, yet Nvidia rises before the open",
+          "resume_fr": "Le Sénat américain a adopté dimanche, par consentement unanime, un ensemble de textes limitant l’accès de la Chine aux puces d’intelligence artificielle avancées et aux machines qui les fabriquent. Certaines puces exportées devraient notamment comporter un système de vérification de leur emplacement, selon Newsweek. La Chambre doit examiner ces mesures aujourd’hui, avec une majorité des deux tiers requise, selon investingLive. Malgré cela, à 5 h 20 (heure de New York), Nvidia gagnait 3,1 % et Micron 1,4 % avant l’ouverture, et les contrats sur le Nasdaq 100 prenaient 0,65 %, contre 0,41 % pour ceux du S&P 500, selon Reuters.",
+          "resume_en": "On Sunday the US Senate passed, by unanimous consent, a package limiting China’s access to advanced artificial intelligence chips and to the machines that make them. Among other things, certain exported chips would need a system to verify their location, according to Newsweek. The House is due to take up the measures today, with a two-thirds majority required, according to investingLive. Even so, at 5:20 a.m. New York time, Nvidia was up 3.1% and Micron 1.4% before the open, and Nasdaq 100 futures were up 0.65%, versus 0.41% for the S&P 500, according to Reuters.",
+          "sources": [
+            {
+              "nom": "Reuters (MWC)",
+              "url": "https://d2233.cms.socastsrm.com/2026/12/21/wall-st-futures-edge-up-as-chips-megacaps-fuel-year-end-rally-hopes/"
+            },
+            {
+              "nom": "investingLive",
+              "url": "https://investinglive.com/news/us-senate-clears-china-chip-curbs-package-house-faces-two-thirds-vote-monday/"
+            },
+            {
+              "nom": "Newsweek (Yahoo News)",
+              "url": "https://www.yahoo.com/news/politics/articles/senate-passes-sweeping-ai-chip-190319363.html"
+            }
+          ],
+          "impacts": [
+            {
+              "etf": "XLK",
+              "direction": "hausse",
+              "raison_fr": "Les acheteurs semblent pour l’instant ignorer le vote, et l’élan des puces, très lourdes dans le fonds, dure depuis trois séances. Un vote net de la Chambre, ou des ventes pour encaisser les gains récents, pourrait renverser la prévision.",
+              "raison_en": "Buyers seem to be ignoring the vote for now, and momentum in chipmakers, which weigh heavily in the fund, has lasted three sessions. A decisive House vote, or selling to lock in recent gains, could reverse the call."
+            }
+          ]
+        },
+        {
+          "titre_fr": "Alphabet gagne plus de 3 % avant l’ouverture après le lancement de Gemini Helium, Meta et Tesla suivent",
+          "titre_en": "Alphabet gains more than 3% before the open after launching Gemini Helium, with Meta and Tesla following",
+          "resume_fr": "Google a lancé vendredi Gemini Helium, un modèle d’intelligence artificielle qui réduirait de 20 % à 30 % le coût estimé de tâches de programmation, d’après ses propres tests, selon StockAnalysis. Lundi à 5 h 20 (heure de New York), Alphabet, sa maison mère, gagnait 3,6 %, Meta 1,9 % et Tesla 2,1 % avant l’ouverture, selon Reuters. Vendredi, la communication, l’énergie et la consommation discrétionnaire avaient été les secteurs les plus forts du S&P 500, selon Benzinga. Anthropic, qui entre aujourd’hui dans l’indice Nasdaq 100, reculait de 1,8 %.",
+          "resume_en": "On Friday Google launched Gemini Helium, an artificial intelligence model that it says cuts the estimated cost of coding tasks by 20% to 30% in its own tests, according to StockAnalysis. On Monday at 5:20 a.m. New York time, its parent Alphabet was up 3.6%, Meta 1.9% and Tesla 2.1% before the open, according to Reuters. On Friday, communication services, energy and consumer discretionary were the strongest S&P 500 sectors, according to Benzinga. Anthropic, which joins the Nasdaq 100 index today, was down 1.8%.",
+          "sources": [
+            {
+              "nom": "Reuters (MWC)",
+              "url": "https://d2233.cms.socastsrm.com/2026/12/21/wall-st-futures-edge-up-as-chips-megacaps-fuel-year-end-rally-hopes/"
+            },
+            {
+              "nom": "StockAnalysis",
+              "url": "https://stockanalysis.com/news/google-gemini-helium-model-coding-costs/"
+            },
+            {
+              "nom": "Benzinga",
+              "url": "https://www.benzinga.com/markets/equities/26/12/64329494/stock-market-today-dow-jones-sp-500-futures-rise-after-trump-calls-for-3-point-fed-rate-cut-nvda-ant-spcx-in-focus"
+            }
+          ],
+          "impacts": [
+            {
+              "etf": "XLC",
+              "direction": "hausse",
+              "raison_fr": "Alphabet et Meta pèsent très lourd dans ce fonds, et leur avance avant l’ouverture dépasse nettement celle du marché. Si ces gains fondent dès les premières heures, comme cela arrive après une forte ouverture, la prévision tomberait.",
+              "raison_en": "Alphabet and Meta weigh very heavily in this fund, and their gains before the open are well ahead of the market. If those gains melt away in the first hours, as can happen after a strong open, the call would fail."
+            },
+            {
+              "etf": "XLY",
+              "direction": "hausse",
+              "raison_fr": "Tesla, l’une des plus grosses positions du fonds, monte plus que le marché, et le secteur était déjà parmi les meilleurs vendredi. Un recul d’Amazon ou des distributeurs après trois jours de hausse suffirait à renverser la prévision.",
+              "raison_en": "Tesla, one of the fund’s largest holdings, is rising more than the market, and the sector was already among the best on Friday. A pullback in Amazon or in retailers after three days of gains would be enough to reverse the call."
+            },
+            {
+              "etf": "XLP",
+              "direction": "baisse",
+              "raison_fr": "Quand les géants de la technologie mènent la hausse, l’alimentation et les produits ménagers restent souvent derrière. Un retournement du marché en séance rendrait au contraire ces valeurs prudentes plus attirantes.",
+              "raison_en": "When technology giants lead a rally, food and household goods often lag. A market reversal during the session would instead make these cautious stocks more attractive."
+            }
+          ]
+        },
+        {
+          "titre_fr": "Le pétrole se stabilise près de 90 dollars après une hausse de 6 % en une semaine",
+          "titre_en": "Oil steadies near $90 after a 6% weekly gain",
+          "resume_fr": "Le Brent a pris 6 % la semaine dernière, sa première hausse hebdomadaire en trois semaines, après des attaques de l’Iran contre des pétroliers et des Houthis du Yémen contre des installations saoudiennes, selon Reuters. Il est monté à 90,53 dollars dans la nuit, puis cédait 24 cents à 89,78 dollars à 9 h 39 GMT, selon un article publié par Yahoo Finance. La raffinerie saoudienne de Jazan, d’une capacité de 400 000 barils par jour, fait partie des sites visés. Goldman Sachs prévoit toutefois un Brent un peu sous 80 dollars à la fin de 2027, tout en voyant un risque de prix plus élevés au premier semestre.",
+          "resume_en": "Brent rose 6% last week, its first weekly gain in three weeks, after attacks by Iran on tankers and by Yemen’s Houthis on Saudi facilities, according to Reuters. It climbed to $90.53 overnight, then was down 24 cents at $89.78 at 09:39 GMT, according to an article published by Yahoo Finance. Saudi Arabia’s Jazan refinery, with a capacity of 400,000 barrels a day, is among the sites targeted. Goldman Sachs nonetheless expects Brent in the high $70s by the end of 2027, while seeing a risk of higher prices in the first half.",
+          "sources": [
+            {
+              "nom": "Reuters (Business Recorder)",
+              "url": "https://www.brecorder.com/news/40454580/oil-prices-up-as-middle-east-attacks-stoke-supply-uncertainty"
+            },
+            {
+              "nom": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/energy/articles/oil-prices-remain-broadly-stable-102355613.html"
+            }
+          ],
+          "impacts": [
+            {
+              "etf": "XLE",
+              "direction": "baisse",
+              "raison_fr": "Le secteur a déjà beaucoup monté vendredi, et un baril qui ne progresse plus lui donne peu d’élan face à un marché mené par la technologie. Une nouvelle attaque dans le Golfe ou en mer Rouge ferait vite remonter le pétrole et renverserait la prévision.",
+              "raison_en": "The sector already rose strongly on Friday, and crude that has stopped climbing gives it little push in a market led by technology. A new attack in the Gulf or the Red Sea would quickly lift oil and reverse the call."
+            }
+          ]
+        },
+        {
+          "titre_fr": "Le taux américain à 10 ans reste proche de 5 %, une hausse de la Fed en janvier est jugée probable à près de 83 %",
+          "titre_en": "The US 10-year yield stays near 5%, with a January Fed hike seen as nearly 83% likely",
+          "resume_fr": "Le rendement américain à 10 ans a terminé vendredi à 4,979 % et celui à 2 ans à 4,815 %, selon Reuters. Les marchés estiment à près de 83 % la probabilité d’une hausse de 0,25 point du taux de la Fed en janvier, selon l’outil FedWatch de CME. Beth Hammack, présidente de la Fed de Cleveland, a écrit qu’il faudrait relever les taux « quelques fois de plus en 2027 », selon 24/7 Wall St. De son côté, le président Trump a affirmé qu’une baisse de trois points rapporterait 20 000 milliards de dollars au pays en dix ans, sans expliquer son calcul, selon Benzinga. Le prochain grand chiffre d’inflation, l’indice PCE de novembre, sort mercredi.",
+          "resume_en": "The US 10-year yield ended Friday at 4.979% and the 2-year at 4.815%, according to Reuters. Markets put the probability of a 0.25-point Fed hike in January at nearly 83%, according to CME’s FedWatch tool. Beth Hammack, president of the Cleveland Fed, wrote that rates will need to rise “a few more times in 2027”, according to 24/7 Wall St. For his part, President Trump said a three-point cut would bring the country $20 trillion over ten years, without explaining the calculation, according to Benzinga. The next major inflation figure, the November PCE index, is due on Wednesday.",
+          "sources": [
+            {
+              "nom": "Reuters (Business Recorder)",
+              "url": "https://www.brecorder.com/news/40454553/us-yields-edge-up-as-traders-weigh-fed-hike-path-before-holiday-lull"
+            },
+            {
+              "nom": "Reuters (MWC)",
+              "url": "https://d2233.cms.socastsrm.com/2026/12/21/wall-st-futures-edge-up-as-chips-megacaps-fuel-year-end-rally-hopes/"
+            },
+            {
+              "nom": "24/7 Wall St.",
+              "url": "https://247wallst.com/investing/2026/12/18/the-feds-hammack-sees-a-few-more-rate-hikes-in-2027/"
+            },
+            {
+              "nom": "Benzinga",
+              "url": "https://www.benzinga.com/markets/equities/26/12/64329494/stock-market-today-dow-jones-sp-500-futures-rise-after-trump-calls-for-3-point-fed-rate-cut-nvda-ant-spcx-in-focus"
+            }
+          ],
+          "impacts": [
+            {
+              "etf": "XLRE",
+              "direction": "baisse",
+              "raison_fr": "Des taux proches de 5 % renchérissent le crédit des sociétés immobilières et rendent les obligations plus attirantes que leurs dividendes. Un repli des rendements dans un marché peu actif aiderait au contraire le secteur.",
+              "raison_en": "Yields near 5% make borrowing costlier for real estate companies and make bonds more attractive than their dividends. A drop in yields in thin trading would help the sector instead."
+            },
+            {
+              "etf": "XLU",
+              "direction": "baisse",
+              "raison_fr": "Les services publics, endettés et achetés pour leurs dividendes, souffrent de taux élevés et attirent peu quand la technologie monte. L’enthousiasme pour l’électricité destinée aux centres de données pourrait toutefois les soutenir.",
+              "raison_en": "Utilities, which carry debt and are bought for their dividends, suffer from high yields and draw little interest when technology rises. Enthusiasm for the electricity needed by data centers could still support them."
+            }
+          ]
+        },
+        {
+          "titre_fr": "Le Congrès adopte une réforme de la santé : prix plus transparents et règles plus strictes pour les intermédiaires du médicament",
+          "titre_en": "Congress passes a health care reform: clearer prices and stricter rules for drug middlemen",
+          "resume_fr": "Le Sénat a adopté dimanche, par un vote oral, un texte de santé déjà voté par la Chambre à 358 voix contre 6. Il interdit aux gestionnaires de médicaments, intermédiaires entre assureurs et pharmacies, de facturer au programme Medicaid plus que ce qu’ils paient aux pharmacies. Les hôpitaux devront afficher leurs prix à partir de 2028, et certains assureurs devront traiter par voie électronique les demandes d’autorisation de soins à partir de 2029. Le président Trump n’avait pas encore signé le texte lundi matin, selon StockAnalysis.",
+          "resume_en": "On Sunday the Senate passed by voice vote a health care bill already approved by the House 358 to 6. It bans pharmacy benefit managers, the middlemen between insurers and pharmacies, from charging the Medicaid program more than they pay pharmacies. Hospitals will have to post their prices from 2028, and some insurers will have to handle requests for care approval electronically from 2029. President Trump had not yet signed the bill as of Monday morning, according to StockAnalysis.",
+          "sources": [
+            {
+              "nom": "StockAnalysis",
+              "url": "https://stockanalysis.com/news/congress-passes-health-package-price-transparency/"
+            },
+            {
+              "nom": "Political.org",
+              "url": "https://political.org/2026/12/20/senate-passes-bipartisan-health-package-and-confirms-nicole-saphier-as-surgeon-general-in-early-morning-session/"
+            }
+          ],
+          "impacts": [
+            {
+              "etf": "XLV",
+              "direction": "baisse",
+              "raison_fr": "Des règles plus strictes pèsent un peu sur les assureurs et les gestionnaires de médicaments, et ce secteur prudent suit mal les hausses menées par la technologie. Comme la réforme était attendue et s’applique tard, un simple soulagement pourrait renverser la prévision.",
+              "raison_en": "Stricter rules weigh slightly on insurers and pharmacy benefit managers, and this cautious sector tends to lag rallies led by technology. Since the reform was expected and takes effect late, simple relief could reverse the call."
+            }
+          ]
+        }
+      ],
+      "a_surveiller_fr": [
+        "8 h 30 : indice d’activité nationale de la Fed de Chicago, seule statistique américaine prévue ce lundi, selon EconoTimes.",
+        "Dans la journée : examen par la Chambre des représentants des textes sur les exportations de puces, avec une majorité des deux tiers requise, selon investingLive.",
+        "Toute la journée : entrée d’Anthropic dans l’indice Nasdaq 100, et expiration du contrat de janvier sur le pétrole américain WTI, selon Reuters et Saxo."
+      ],
+      "a_surveiller_en": [
+        "8:30 a.m.: Chicago Fed National Activity Index, the only US economic release scheduled this Monday, according to EconoTimes.",
+        "During the day: the House of Representatives takes up the chip export bills, with a two-thirds majority required, according to investingLive.",
+        "All day: Anthropic joins the Nasdaq 100 index, and the January contract for US WTI crude expires, according to Reuters and Saxo."
+      ]
+    },
+    {
       "date": "2026-12-18",
       "horizon": {
         "du": "2026-12-18",
