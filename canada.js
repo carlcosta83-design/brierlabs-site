@@ -210,22 +210,174 @@
     }).join("");
   }
 
+  /* ------------------------------ bandeau ------------------------------ */
+  /* Une carte par question : la dernière prévision enregistrée (celle du
+     débat, sinon le modèle), notée si le résultat est sorti. Sans prévision
+     encore, la carte dit quand la première sera enregistrée. */
+
+  var MOIS_COURT = {
+    en: ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"],
+    fr: ["janv.", "févr.", "mars", "avr.", "mai", "juin", "juil.", "août", "sept.", "oct.", "nov.", "déc."]
+  };
+  var SUJET = { emploi: ["unemployment", "Chômage"], inflation: ["CPI", "IPC"], pib: ["GDP", "PIB"] };
+  var ETATS = { notee: ["Scored", "Notée"], attente: ["Waiting", "En attente"], avenir: ["Upcoming", "À venir"] };
+
+  function jourCourt(s) {
+    var m = /^(\d{4})-(\d{2})-(\d{2})/.exec(s || "");
+    if (!m) return esc(s);
+    return '<span class="cmh-date">' + b(MOIS_COURT.en[+m[2] - 1] + " " + +m[3], (+m[3] === 1 ? "1er" : +m[3]) + "\u00a0" + MOIS_COURT.fr[+m[2] - 1]) + "</span>";
+  }
+  function veille(s) {
+    var d = new Date(String(s).slice(0, 10) + "T12:00:00Z");
+    d.setUTCDate(d.getUTCDate() - 1);
+    return d.toISOString().slice(0, 10);
+  }
+  function maj(s) { return s.charAt(0).toUpperCase() + s.slice(1); }
+  function probas(l) { return [Number(l.p_haut), Number(l.p_milieu), Number(l.p_bas)]; }
+  function enTete(p) { var t = 0; p.forEach(function (x, i) { if (x > p[t]) t = i; }); return t; }
+  // pourcentages entiers qui font 100 (plus grands restes)
+  function arrondis(p) {
+    var r = p.map(function (x) { return Math.floor(x * 100); });
+    var manque = 100 - r.reduce(function (a, x) { return a + x; }, 0);
+    p.map(function (x, i) { return { i: i, f: x * 100 - r[i] }; })
+      .sort(function (a, c) { return c.f - a.f; })
+      .slice(0, Math.max(0, manque)).forEach(function (o) { r[o.i] += 1; });
+    return r;
+  }
+  function pc(n) { return b(n + "%", n + "\u00a0%"); }
+
+  function objet(q, ref, date) {
+    if (q === "taux") return b("Bank of Canada decision, ", "Décision de la Banque du Canada, ") + jourCourt(date);
+    var m = /^(\d{4})-(\d{2})$/.exec(ref || ""), en = SUJET[q][0], fr = SUJET[q][1];
+    if (m) {
+      var mois = MOIS.fr[+m[2] - 1];
+      en = MOIS.en[+m[2] - 1] + " " + en;
+      fr = fr + (/^[aeiouéè]/.test(mois) ? " d’" : " de ") + mois;
+    }
+    return b(esc(en) + ", out\u00a0", esc(fr) + ", publié le\u00a0") + jourCourt(date);
+  }
+
+  function pastille(etat) {
+    var forme = etat === "notee" ? '<circle cx="5" cy="5" r="4" fill="currentColor"></circle>'
+      : etat === "attente" ? '<circle cx="5" cy="5" r="3.5" fill="none" stroke="currentColor" stroke-width="1.5"></circle>'
+      : '<circle cx="5" cy="5" r="3.5" fill="none" stroke="currentColor" stroke-width="1.2" stroke-dasharray="2 1.6"></circle>';
+    return '<span class="cmh-etat cmh-etat-' + etat + '"><svg aria-hidden="true" width="10" height="10" viewBox="0 0 10 10">' +
+      forme + "</svg>" + bt(ETATS[etat][0], ETATS[etat][1]) + "</span>";
+  }
+
+  function carteBandeau(q, g, notes, prochaine) {
+    var issues = QUESTIONS[q].issues;
+    var etat = !g ? "avenir" : notes ? "notee" : "attente";
+    var html = '<article class="cmh-carte"><div class="cmh-tete"><h2>' + titre(q) + "</h2>" + pastille(etat) + "</div>";
+
+    if (!g) {
+      var quand = prochaine && prochaine.date_publication;
+      html += '<p class="cmh-objet">' + (quand ? objet(q, prochaine.periode_reference, quand) : bt(QUESTIONS[q].qen, QUESTIONS[q].qfr)) + "</p>" +
+        '<p class="cmh-appel-vide">' + b("Not forecast yet", "Pas encore prévue") + "</p>" +
+        '<div class="cmh-repere" aria-hidden="true"></div><div class="cmh-barre-vide" aria-hidden="true"></div>' +
+        '<p class="cmh-statut">' + (quand
+          ? b("To be recorded ", "Sera enregistrée le ") + jourCourt(veille(quand)) +
+            (q === "taux" ? b(" after 5 pm ET, the evening before the decision.", " après 17\u00a0h (HE), la veille de la décision.")
+                          : b(" after 5 pm ET, the evening before the release.", " après 17\u00a0h (HE), la veille de la publication."))
+          : b("To be recorded the evening before the next release.", "Sera enregistrée la veille de la prochaine publication.")) + "</p>";
+      return html + "</article>";
+    }
+
+    var principale = g.lignes.debat || g.lignes.modele;
+    var p = probas(principale), r = arrondis(p), t = enTete(p);
+    var une = notes ? notes[principale.version] || notes[Object.keys(notes)[0]] : null;
+    var sortie = une ? POS[une.position] : -1;
+
+    html += '<p class="cmh-objet">' + objet(q, g.reference, g.date_publication) + "</p>" +
+      '<p class="cmh-appel"><span class="cmh-mot">' + bt(maj(issues[t][0]), maj(issues[t][1])) + '</span><span class="cmh-pct">' + pc(r[t]) + "</span></p>" +
+      '<div class="cmh-repere" aria-hidden="true">' + r.map(function (x, i) {
+        return '<span style="flex:' + Math.max(x, 1) + ' 1 0px">' + (i === sortie ? '<span class="cmh-sortie">' + b("Result", "Résultat") + "</span>" : "") + "</span>";
+      }).join("") + "</div>" +
+      '<div class="cmh-barre" aria-hidden="true">' + r.map(function (x, i) {
+        return '<span' + (i === t ? ' class="cmh-fort"' : "") + ' style="flex:' + Math.max(x, 1) + ' 1 0px"></span>';
+      }).join("") + "</div>" +
+      '<p class="cmh-legende">' + issues.map(function (is, i) {
+        return "<span>" + bt(is[0], is[1]) + " " + r[i] + "</span>";
+      }).join("") + "</p>";
+
+    if (g.lignes.debat && g.lignes.modele) {
+      var pm = probas(g.lignes.modele), rm = arrondis(pm), tm = enTete(pm);
+      html += '<p class="cmh-modele">' + b("Model alone: ", "Modèle seul\u00a0: ") + bt(issues[tm][0], issues[tm][1]) + " " + pc(rm[tm]) + "</p>";
+    } else if (!g.lignes.debat) {
+      html += '<p class="cmh-modele">' + b("No debate for this release: model alone shown.", "Pas de débat pour cette publication\u00a0: modèle seul affiché.") + "</p>";
+    }
+
+    if (une) {
+      html += '<p class="cmh-statut">' + b("Result: ", "Résultat\u00a0: ") + bt(issues[sortie][0], issues[sortie][1]) + "." +
+        (une.brier != null ? " " + b("Brier score ", "Score de Brier ") + nb(une.brier, 2) + "." : "") + "</p>";
+      if (prochaine) {
+        html += '<p class="cmh-suite">' + b("Next forecast ", "Prochaine prévision le ") + jourCourt(veille(prochaine.date_publication)) +
+          b(", evening", ", en soirée") + "</p>";
+      }
+    } else {
+      html += '<p class="cmh-statut">' + b("Out ", "Publication le ") + jourCourt(g.date_publication) +
+        (q === "taux" ? b(" at 9:45 ET, scored the same morning.", " à 9\u00a0h\u00a045 (HE), notée le matin même.")
+                      : b(" at 8:30 ET, scored the same morning.", " à 8\u00a0h\u00a030 (HE), notée le matin même.")) + "</p>";
+    }
+    return html + "</article>";
+  }
+
+  function bandeau(previsions, notees, calendrier) {
+    var zone = document.getElementById("cmh-cartes");
+    if (!zone) return;
+    var notes = {};
+    notees.forEach(function (s) {
+      var k = s.question + "|" + s.reference;
+      (notes[k] = notes[k] || {})[s.version] = s;
+    });
+    zone.innerHTML = ["emploi", "inflation", "pib", "taux"].map(function (q) {
+      var g = grouper(previsions.filter(function (l) { return l.question === q; }))
+        .sort(function (a, c) { return a.date_publication < c.date_publication ? 1 : -1; })[0];
+      var apres = g ? g.date_publication : "";
+      var prochaine = calendrier.filter(function (c) { return c.evenement === q && c.date_publication > apres; })[0];
+      return carteBandeau(q, g, g ? notes[q + "|" + g.reference] : null, prochaine);
+    }).join("");
+  }
+
+  // Le relief s'incline un peu avec la souris ; immobile au doigt et si
+  // l'utilisateur a demandé moins d'animations.
+  function inclinaison() {
+    var zone = document.querySelector(".cmh"), img = document.querySelector(".cmh-relief img");
+    if (!zone || !img || !window.matchMedia || !window.requestAnimationFrame) return;
+    var souris = window.matchMedia("(pointer: fine)"), calme = window.matchMedia("(prefers-reduced-motion: reduce)");
+    var x = 0, y = 0, prevu = false;
+    function poser() {
+      prevu = false;
+      img.style.transform = "rotateX(" + (-y * 3).toFixed(2) + "deg) rotateY(" + (x * 4).toFixed(2) + "deg)";
+    }
+    zone.addEventListener("pointermove", function (e) {
+      if (!souris.matches || calme.matches) return;
+      x = e.clientX / window.innerWidth - 0.5;
+      y = e.clientY / window.innerHeight - 0.5;
+      if (!prevu) { prevu = true; window.requestAnimationFrame(poser); }
+    });
+    zone.addEventListener("pointerleave", function () { img.style.transform = ""; });
+    if (calme.addEventListener) calme.addEventListener("change", function () { if (calme.matches) img.style.transform = ""; });
+  }
+
   function erreur() {
-    ["cm-avenir", "cm-releve", "cm-lecons"].forEach(function (id) {
+    ["cmh-cartes", "cm-avenir", "cm-releve", "cm-lecons"].forEach(function (id) {
       document.getElementById(id).innerHTML = '<p class="cm-vide">' + b("The data could not be loaded. Refresh the page to try again.",
         "Les données n’ont pas pu être chargées. Rechargez la page pour réessayer.") + "</p>";
     });
   }
 
   function demarrer() {
+    inclinaison();
     if (!configOk()) { erreur(); return; }
     var aujourdhui = new Date().toISOString().slice(0, 10);
     Promise.all([
       lire("canada_previsions", "select=question,reference,date_publication,version,p_haut,p_milieu,p_bas,details,enregistre_le&order=date_publication.desc&limit=400"),
       lire("canada_scores", "select=question,reference,date_publication,version,p_haut,p_milieu,p_bas,position,valeur,brier&order=date_publication.desc&limit=1000"),
       lire("canada_lecons", "select=question,reference,juste_en,juste_fr,faux_en,faux_fr,pourquoi_en,pourquoi_fr,lecon_en,lecon_fr,statut,cree_le&statut=neq.rejetee&order=cree_le.desc&limit=24"),
-      lire("canada_calendrier", "select=evenement,date_publication,periode_reference&date_publication=gte." + aujourdhui + "&order=date_publication&limit=12")
+      lire("canada_calendrier", "select=evenement,date_publication,periode_reference&date_publication=gte." + aujourdhui + "&order=date_publication&limit=16")
     ]).then(function (r) {
+      bandeau(r[0], r[1], r[3]);
       aVenir(r[0], r[1], r[3]);
       releve(r[1]);
       lecons(r[2]);
