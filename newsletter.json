@@ -1,6 +1,130 @@
 {
   "editions": [
     {
+      "date": "2026-12-22",
+      "horizon": {
+        "du": "2026-12-22",
+        "au": "2026-12-22"
+      },
+      "redige_par": "Claude (Anthropic)",
+      "titre_fr": "Les puces chutent après le vote du Congrès sur les exportations vers la Chine, le taux à 10 ans repasse 5 %",
+      "titre_en": "Chipmakers slide after Congress votes on exports to China, the 10-year yield tops 5% again",
+      "intro_fr": "Trois nouvelles pour la séance de ce mardi 22 décembre. Après quatre séances de hausse, les contrats sur le Nasdaq 100 reculent d’environ 1 %, plombés par les fabricants de puces, tandis que ceux du Dow Jones montent légèrement. Le pétrole proche de 90 dollars et des taux au-dessus de 5 % complètent le tableau, avant l’indice PCE d’inflation de mercredi.",
+      "intro_en": "Three stories for the session of Tuesday 22 December. After four days of gains, Nasdaq 100 futures are down about 1%, dragged lower by chipmakers, while Dow Jones futures are slightly higher. Oil near $90 and yields above 5% complete the picture, ahead of Wednesday’s PCE inflation index.",
+      "nouvelles": [
+        {
+          "titre_fr": "La Chambre adopte à 331 voix contre 0 la loi sur les exportations de puces, les fabricants reculent de 4 % à 6 % avant l’ouverture",
+          "titre_en": "The House passes the chip export bill 331 to 0, and chipmakers fall 4% to 6% before the open",
+          "resume_fr": "La Chambre des représentants a adopté lundi, par 331 voix contre 0, une loi déjà votée par le Sénat qui donne au Congrès un droit de regard sur les exportations de puces avancées et oblige à suivre les puces vendues pour lutter contre la contrebande, selon Reuters. Elle interdit les licences de vente vers la Chine des puces d’intelligence artificielle les plus puissantes et soumet à licence, normalement refusée, la vente d’outils américains de fabrication de puces, selon StockAnalysis. Vers 5 h 37 (heure de New York), Nvidia perdait 4,7 %, AMD 4,8 %, Lam Research 5,1 % et Applied Materials 4,5 % avant l’ouverture. Selon Reuters, à 4 h 43, les contrats sur le Nasdaq 100 cédaient 1 % et ceux du S&P 500 0,28 %, alors que ceux du Dow Jones gagnaient 0,17 %, et Microsoft et Apple prenaient 0,7 %. La Maison-Blanche n’a pas dit si le président Trump signera le texte.",
+          "resume_en": "On Monday the House of Representatives voted 331 to 0 for a bill already passed by the Senate that gives Congress oversight of advanced chip exports and requires tracking of chips sold to fight smuggling, according to Reuters. It bars licenses to sell the most powerful artificial intelligence chips to China and requires licenses, normally denied, for sales of US chipmaking tools, according to StockAnalysis. Around 5:37 a.m. New York time, Nvidia was down 4.7%, AMD 4.8%, Lam Research 5.1% and Applied Materials 4.5% before the open. According to Reuters, at 4:43 a.m. Nasdaq 100 futures were down 1% and S&P 500 futures 0.28%, while Dow Jones futures were up 0.17%, and Microsoft and Apple were up 0.7%. The White House has not said whether President Trump will sign the bill.",
+          "sources": [
+            {
+              "nom": "Reuters (CP24)",
+              "url": "https://www.cp24.com/news/world/2026/12/21/us-senate-house-approve-chips-export-control-legislation-send-bill-to-trump/"
+            },
+            {
+              "nom": "StockAnalysis",
+              "url": "https://stockanalysis.com/news/chip-stocks-fall-house-export-bill"
+            },
+            {
+              "nom": "Reuters (Yahoo Finance)",
+              "url": "https://finance.yahoo.com/technology/ai/articles/p-500-nasdaq-futures-slip-101249536.html"
+            }
+          ],
+          "impacts": [
+            {
+              "etf": "XLK",
+              "direction": "baisse",
+              "raison_fr": "Nvidia, Broadcom, AMD et les fabricants d’équipements pèsent lourd dans ce fonds et reculent nettement plus que le marché avant l’ouverture. La hausse d’Apple et de Microsoft, aussi très présentes dans le fonds, pourrait toutefois limiter la casse et renverser la prévision.",
+              "raison_en": "Nvidia, Broadcom, AMD and equipment makers weigh heavily in this fund and are falling well more than the market before the open. Gains in Apple and Microsoft, also large holdings, could still limit the damage and reverse the call."
+            },
+            {
+              "etf": "XLI",
+              "direction": "hausse",
+              "raison_fr": "Les contrats du Dow Jones, riche en valeurs industrielles, montent pendant que ceux du Nasdaq baissent, signe que l’argent quitte les puces pour des secteurs plus classiques. Si la baisse des puces entraîne tout le marché, l’industrie pourrait suivre et la prévision tomberait.",
+              "raison_en": "Futures on the Dow Jones, rich in industrial stocks, are rising while Nasdaq futures fall, a sign that money is leaving chips for more traditional sectors. If the chip selloff drags down the whole market, industrials could follow and the call would fail."
+            }
+          ]
+        },
+        {
+          "titre_fr": "Un méthanier touché au large des Émirats, le pétrole reste proche de 90 dollars",
+          "titre_en": "An LNG tanker is hit off the UAE, and oil stays near $90",
+          "resume_fr": "Un méthanier a été touché mardi par un projectile non identifié à environ 7 milles marins au sud-est de Khor Fakkan, aux Émirats arabes unis, selon l’agence maritime britannique UKMTO citée par Reuters. L’incendie a été éteint et tout l’équipage est sain et sauf. Lundi, un vraquier et un pétrolier avaient aussi été touchés dans le détroit d’Ormuz. Le Brent gagnait 12 cents à 90,73 dollars à 1 h GMT, selon Reuters, puis montait de 1,13 % à 91,63 dollars, un plus haut de deux semaines, selon Invezz. La hausse des exportations saoudiennes, à 6,27 millions de barils par jour en octobre, limite toutefois la progression des prix.",
+          "resume_en": "On Tuesday an LNG tanker was hit by an unidentified projectile about 7 nautical miles southeast of Khor Fakkan, in the United Arab Emirates, according to the British maritime agency UKMTO cited by Reuters. The fire was put out and all crew are safe. On Monday, a bulk carrier and a tanker had also been hit in the Strait of Hormuz. Brent was up 12 cents at $90.73 at 01:00 GMT, according to Reuters, then rose 1.13% to $91.63, a two-week high, according to Invezz. Higher Saudi exports, at 6.27 million barrels a day in October, are however capping the price gains.",
+          "sources": [
+            {
+              "nom": "Reuters (Arab News)",
+              "url": "https://www.arabnews.pk/middle-east/lng-tanker-struck-by-unknown-projectile-off-uaes-khor-fakkan-ukmto-says-3010726"
+            },
+            {
+              "nom": "Reuters (Business Recorder)",
+              "url": "https://www.brecorder.com/news/40454754/oil-holds-steady-as-middle-east-risks-offset-rising-supply"
+            },
+            {
+              "nom": "Invezz",
+              "url": "https://invezz.com/news/2026/12/22/nasdaq-100-futures-plunge-290-points-5-things-to-know-before-wall-street-opens/"
+            }
+          ],
+          "impacts": [
+            {
+              "etf": "XLE",
+              "direction": "hausse",
+              "raison_fr": "Un baril qui remonte vers un plus haut de deux semaines aide les producteurs, et le secteur profite des journées où les investisseurs délaissent la technologie. Un apaisement dans le Golfe, ou un recul du Brent sous 90 dollars, renverserait la prévision.",
+              "raison_en": "Crude climbing toward a two-week high helps producers, and the sector benefits on days when investors shun technology. Calm in the Gulf, or Brent falling back below $90, would reverse the call."
+            }
+          ]
+        },
+        {
+          "titre_fr": "Le taux américain à 10 ans repasse au-dessus de 5 %, une adjudication à 20 ans aujourd’hui",
+          "titre_en": "The US 10-year yield is back above 5%, with a 20-year auction today",
+          "resume_fr": "Le rendement des obligations américaines à 10 ans a terminé lundi à 5,016 %, en hausse de plus de 0,03 point, celui à 30 ans à 5,401 % et celui à 2 ans à 4,856 %, selon MLQ.ai. Les marchés estiment à près de 83 % la probabilité d’une hausse de 0,25 point du taux de la Fed en janvier, selon l’outil FedWatch de CME. Le Trésor vend aujourd’hui 13 milliards de dollars d’obligations à 20 ans, dans des échanges réduits par les fêtes, selon Finimize. Mercredi, les économistes attendent une inflation PCE stable à 3,7 % sur un an pour novembre.",
+          "resume_en": "The US 10-year Treasury yield ended Monday at 5.016%, up more than 0.03 point, with the 30-year at 5.401% and the 2-year at 4.856%, according to MLQ.ai. Markets put the probability of a 0.25-point Fed hike in January at nearly 83%, according to CME’s FedWatch tool. The Treasury sells $13 billion of 20-year bonds today, in holiday-thinned trading, according to Finimize. On Wednesday, economists expect November PCE inflation to hold at 3.7% over a year.",
+          "sources": [
+            {
+              "nom": "MLQ.ai",
+              "url": "https://mlq.ai/news/10-year-us-treasury-yield-retakes-5-ahead-of-pce-inflation-report/"
+            },
+            {
+              "nom": "Finimize",
+              "url": "https://finimize.com/content/treasury-yields-hit-5-as-ai-mood-swings-return"
+            }
+          ],
+          "impacts": [
+            {
+              "etf": "XLRE",
+              "direction": "baisse",
+              "raison_fr": "Des taux au-dessus de 5 % renchérissent le crédit des sociétés immobilières et rendent les obligations plus attirantes que leurs loyers. Une adjudication bien accueillie, qui ferait baisser les rendements, aiderait au contraire le secteur.",
+              "raison_en": "Yields above 5% make borrowing costlier for real estate companies and make bonds more attractive than their rental income. A well-received auction that pushes yields down would help the sector instead."
+            },
+            {
+              "etf": "XLU",
+              "direction": "baisse",
+              "raison_fr": "Les services publics, endettés et achetés pour leurs dividendes, souffrent de taux élevés, et ceux liés à l’électricité des centres de données peuvent suivre la baisse des puces. Un repli général du marché pourrait toutefois attirer les investisseurs prudents vers eux.",
+              "raison_en": "Utilities, which carry debt and are bought for their dividends, suffer from high yields, and those tied to data center power can follow chipmakers lower. A broad market pullback could still draw cautious investors to them."
+            },
+            {
+              "etf": "XLF",
+              "direction": "hausse",
+              "raison_fr": "Des taux longs élevés améliorent ce que les banques gagnent entre les prêts et les dépôts, et la finance profite de l’argent qui quitte la technologie. Une adjudication ratée qui inquiéterait sur la dette américaine pourrait peser sur tout le marché, banques comprises.",
+              "raison_en": "High long-term yields improve what banks earn between loans and deposits, and financials benefit from money leaving technology. A weak auction that raised worries about US debt could weigh on the whole market, banks included."
+            }
+          ]
+        }
+      ],
+      "a_surveiller_fr": [
+        "8 h 15 : rapport hebdomadaire d’ADP sur l’emploi privé, selon TipRanks.",
+        "10 h : confiance des consommateurs du Conference Board pour décembre (101,6 attendu contre 103,3 en novembre) et enquêtes de la Fed de Richmond, selon TipRanks.",
+        "13 h : adjudication de 13 milliards de dollars d’obligations à 20 ans, selon TipRanks.",
+        "16 h 30 : stocks de pétrole brut de l’American Petroleum Institute, selon TipRanks."
+      ],
+      "a_surveiller_en": [
+        "8:15 a.m.: ADP weekly private employment report, according to TipRanks.",
+        "10:00 a.m.: Conference Board consumer confidence for December (101.6 expected versus 103.3 in November) and Richmond Fed surveys, according to TipRanks.",
+        "1:00 p.m.: $13 billion 20-year bond auction, according to TipRanks.",
+        "4:30 p.m.: American Petroleum Institute crude oil inventories, according to TipRanks."
+      ]
+    },
+    {
       "date": "2026-12-21",
       "horizon": {
         "du": "2026-12-21",
