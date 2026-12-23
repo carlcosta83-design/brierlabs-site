@@ -66,6 +66,44 @@
   </div></div>
 </section>
 
+<section class="section-tight abo" id="abonnement">
+  <div class="wrap"><div class="narrow">
+    <h2 lang="en">Get it by email</h2>
+    <h2 lang="fr">Recevoir par courriel</h2>
+    <p class="sec-intro" lang="en">Pick what you want to receive. Every email has a link to stop it.</p>
+    <p class="sec-intro" lang="fr">Choisissez ce que vous voulez recevoir. Chaque courriel contient un lien pour l’arrêter.</p>
+    <form class="abo-form" id="abo-form" novalidate>
+      <fieldset class="abo-listes">
+        <legend><span lang="en">What to receive</span><span lang="fr">Que recevoir</span></legend>
+        <label class="abo-choix">
+          <input type="checkbox" name="listes" value="newsletter" checked>
+          <span class="abo-texte"><span class="abo-nom">Newsletter</span>
+            <span class="abo-detail" lang="en">Each trading day, before the open.</span><span class="abo-detail" lang="fr">Chaque jour de bourse, avant l’ouverture.</span></span>
+        </label>
+        <label class="abo-choix">
+          <input type="checkbox" name="listes" value="actions">
+          <span class="abo-texte"><span class="abo-nom"><span lang="en">Stock report</span><span lang="fr">Rapport actions</span></span>
+            <span class="abo-detail" lang="en">Once a week: last week’s 30 stock calls, scored, misses included.</span><span class="abo-detail" lang="fr">Une fois par semaine : les 30 appels de la semaine passée, notés, erreurs comprises.</span></span>
+        </label>
+        <label class="abo-choix">
+          <input type="checkbox" name="listes" value="macro">
+          <span class="abo-texte"><span class="abo-nom"><span lang="en">Canada Macro State</span><span lang="fr">État macro du Canada</span></span>
+            <span class="abo-detail" lang="en">The evening before each release: our forecast, and how the last one did. About four a month.</span><span class="abo-detail" lang="fr">La veille de chaque publication : notre prévision, et le résultat de la précédente. Environ quatre par mois.</span></span>
+        </label>
+      </fieldset>
+      <label class="abo-etiquette" for="abo-courriel"><span lang="en">Email address</span><span lang="fr">Adresse courriel</span></label>
+      <div class="abo-ligne">
+        <input id="abo-courriel" type="email" name="courriel" autocomplete="email" inputmode="email" required>
+        <button type="submit"><span lang="en">Subscribe</span><span lang="fr">S’abonner</span></button>
+      </div>
+      <div class="abo-piege" aria-hidden="true"><label>Website <input type="text" name="site_web" tabindex="-1" autocomplete="off"></label></div>
+      <p class="abo-accord" lang="en">By subscribing, you agree to receive the emails you picked from Brier-Labs (Carl Costa, [MAILING ADDRESS], [CONTACT EMAIL]). We send a confirmation email first, and you can unsubscribe at any time. <a href="privacy.html">How we handle your email</a>.</p>
+      <p class="abo-accord" lang="fr">En vous abonnant, vous acceptez de recevoir les courriels choisis de la part de Brier-Labs (Carl Costa, [ADRESSE POSTALE], [COURRIEL DE CONTACT]). Nous envoyons d’abord un courriel de confirmation, et vous pouvez vous désabonner à tout moment. <a href="privacy.html">Ce que nous faisons de votre courriel</a>.</p>
+      <p class="abo-message" id="abo-message" role="status" aria-live="polite"></p>
+    </form>
+  </div></div>
+</section>
+
 <section class="band">
   <div class="wrap"><div class="narrow">
     <h2 lang="en">How to read it</h2>
@@ -100,5 +138,6 @@
 
 <script src="site.js"></script>
 <script src="newsletter.js"></script>
+<script src="abonnement.js"></script>
 </body>
 </html>
