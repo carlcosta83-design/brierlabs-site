@@ -752,3 +752,8 @@ button.mm-leg-item:hover,.mm-leg-item.on{border-color:var(--rule);background:var
 }
 @media (max-width:640px){.cmh-ligne{grid-template-columns:minmax(0,1fr)}.cmh-sentence{margin-top:0}}
 @media (prefers-reduced-motion:reduce){.cmh-relief img{transform:none !important}}
+
+/* listes dans les mises à jour */
+.maj ul{list-style:disc;padding-left:1.3em;margin:0 0 18px;max-width:68ch}
+.maj li{line-height:1.65}
+.maj li+li{margin-top:6px}
