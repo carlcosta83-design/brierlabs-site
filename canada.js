@@ -220,7 +220,6 @@
     fr: ["janv.", "févr.", "mars", "avr.", "mai", "juin", "juil.", "août", "sept.", "oct.", "nov.", "déc."]
   };
   var SUJET = { emploi: ["unemployment", "Chômage"], inflation: ["CPI", "IPC"], pib: ["GDP", "PIB"] };
-  var ETATS = { notee: ["Scored", "Notée"], attente: ["Waiting", "En attente"], avenir: ["Upcoming", "À venir"] };
 
   function jourCourt(s) {
     var m = /^(\d{4})-(\d{2})-(\d{2})/.exec(s || "");
@@ -257,69 +256,105 @@
     return b(esc(en) + ", out\u00a0", esc(fr) + ", publié le\u00a0") + jourCourt(date);
   }
 
-  function pastille(etat) {
-    var forme = etat === "notee" ? '<circle cx="5" cy="5" r="4" fill="currentColor"></circle>'
-      : etat === "attente" ? '<circle cx="5" cy="5" r="3.5" fill="none" stroke="currentColor" stroke-width="1.5"></circle>'
-      : '<circle cx="5" cy="5" r="3.5" fill="none" stroke="currentColor" stroke-width="1.2" stroke-dasharray="2 1.6"></circle>';
-    return '<span class="cmh-etat cmh-etat-' + etat + '"><svg aria-hidden="true" width="10" height="10" viewBox="0 0 10 10">' +
-      forme + "</svg>" + bt(ETATS[etat][0], ETATS[etat][1]) + "</span>";
+  var SOURCE = {
+    emploi: ["Statistics Canada", "Statistique Canada"], inflation: ["Statistics Canada", "Statistique Canada"],
+    pib: ["Statistics Canada", "Statistique Canada"], taux: ["Bank of Canada", "Banque du Canada"]
+  };
+  var MESURE = {
+    emploi: ["Unemployment rate", "Taux de chômage"], inflation: ["Annual inflation", "Inflation annuelle"],
+    pib: ["Monthly growth", "Croissance mensuelle"], taux: ["Policy rate", "Taux directeur"]
+  };
+  // Badges : le B de Brier-Labs pour nos prévisions, une feuille d'érable pour
+  // la source officielle (pas le mot-symbole « Canada » du gouvernement, qui
+  // lui est réservé et laisserait croire à un aval officiel).
+  var BADGE_NOUS = '<img class="cmh-badge" src="badge-b.png" alt="" width="22" height="22">';
+  var BADGE_OFFICIEL = '<span class="cmh-badge cmh-badge-feuille" aria-hidden="true"><svg viewBox="0 0 100 100" width="15" height="15">' +
+    '<path fill="#fff" d="M50 3 L56 17 L63 13 L60 35 L71 25 L74 31 L84 28 L79 41 L87 45 L69 58 L73 65 L53 62 L54 82 L46 82 L47 62 L27 65 L31 58 L13 45 L21 41 L16 28 L26 31 L29 25 L40 35 L37 13 L44 17 Z"></path></svg></span>';
+  var ICONES = {
+    juste: '<svg aria-hidden="true" width="20" height="20" viewBox="0 0 20 20"><circle cx="10" cy="10" r="10" fill="#5ad19a"></circle><path d="M5.5 10.4l3 3 6-6.4" fill="none" stroke="#031d58" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path></svg>',
+    rate: '<svg aria-hidden="true" width="20" height="20" viewBox="0 0 20 20"><circle cx="10" cy="10" r="10" fill="#ff8f7a"></circle><path d="M6.5 6.5l7 7M13.5 6.5l-7 7" fill="none" stroke="#031d58" stroke-width="2.2" stroke-linecap="round"></path></svg>',
+    attente: '<svg aria-hidden="true" width="20" height="20" viewBox="0 0 20 20"><circle cx="10" cy="10" r="8.5" fill="none" stroke="#f3f6fc" stroke-width="1.6"></circle><path d="M10 5.5V10l3 2" fill="none" stroke="#f3f6fc" stroke-width="1.6" stroke-linecap="round"></path></svg>',
+    avenir: '<svg aria-hidden="true" width="20" height="20" viewBox="0 0 20 20"><circle cx="10" cy="10" r="8.5" fill="none" stroke="#a9b8da" stroke-width="1.4" stroke-dasharray="3 2.4"></circle></svg>'
+  };
+
+  function etiquette(badge, en, fr) { return '<p class="cmh-etiquette">' + badge + bt(en, fr) + "</p>"; }
+  function chiffre(q, v) {
+    if (v == null || isNaN(Number(v))) return "";
+    var n = Number(v), s = n.toFixed(q === "taux" ? 2 : 1);
+    if (q === "pib" && n > 0) s = "+" + s;
+    s = s.replace("-", "\u2212");
+    return b(s + "%", s.replace(".", ",") + "\u00a0%");
   }
+  function heureDe(q) { return q === "taux" ? b("9:45 ET", "9\u00a0h\u00a045 (HE)") : b("8:30 ET", "8\u00a0h\u00a030 (HE)"); }
 
-  function carteBandeau(q, g, notes, prochaine) {
+  function ligneBandeau(q, g, notes, prochaine) {
     var issues = QUESTIONS[q].issues;
-    var etat = !g ? "avenir" : notes ? "notee" : "attente";
-    var html = '<article class="cmh-carte"><div class="cmh-tete"><h2>' + titre(q) + "</h2>" + pastille(etat) + "</div>";
+    var date = g ? g.date_publication : prochaine && prochaine.date_publication;
+    var ref = g ? g.reference : prochaine && prochaine.periode_reference;
+    var principale = g && (g.lignes.debat || g.lignes.modele);
+    var une = g && notes ? notes[principale.version] || notes[Object.keys(notes)[0]] : null;
+    var etat = !g ? "avenir" : une ? "notee" : "attente";
 
+    var html = '<article class="cmh-ligne cmh-ligne-' + etat + '"><div class="cmh-q"><h2>' + titre(q) + "</h2>" +
+      '<p class="cmh-objet">' + (date ? objet(q, ref, date) : bt(QUESTIONS[q].qen, QUESTIONS[q].qfr)) + "</p></div>";
+
+    // notre prévision
+    html += '<div class="cmh-nous">' + etiquette(BADGE_NOUS, "Our forecast", "Notre prévision");
+    var t = -1, sortie = une ? POS[une.position] : -1;
     if (!g) {
-      var quand = prochaine && prochaine.date_publication;
-      html += '<p class="cmh-objet">' + (quand ? objet(q, prochaine.periode_reference, quand) : bt(QUESTIONS[q].qen, QUESTIONS[q].qfr)) + "</p>" +
-        '<p class="cmh-appel-vide">' + b("Not forecast yet", "Pas encore prévue") + "</p>" +
-        '<div class="cmh-repere" aria-hidden="true"></div><div class="cmh-barre-vide" aria-hidden="true"></div>' +
-        '<p class="cmh-statut">' + (quand
-          ? b("To be recorded ", "Sera enregistrée le ") + jourCourt(veille(quand)) +
-            (q === "taux" ? b(" after 5 pm ET, the evening before the decision.", " après 17\u00a0h (HE), la veille de la décision.")
-                          : b(" after 5 pm ET, the evening before the release.", " après 17\u00a0h (HE), la veille de la publication."))
+      html += '<p class="cmh-appel-vide">' + b("Not forecast yet", "Pas encore prévue") + "</p>" +
+        '<p class="cmh-note">' + (date
+          ? b("To be recorded ", "Sera enregistrée le ") + jourCourt(veille(date)) + b(" after 5 pm ET, the evening before.", " après 17\u00a0h (HE), la veille.")
           : b("To be recorded the evening before the next release.", "Sera enregistrée la veille de la prochaine publication.")) + "</p>";
-      return html + "</article>";
-    }
-
-    var principale = g.lignes.debat || g.lignes.modele;
-    var p = probas(principale), r = arrondis(p), t = enTete(p);
-    var une = notes ? notes[principale.version] || notes[Object.keys(notes)[0]] : null;
-    var sortie = une ? POS[une.position] : -1;
-
-    html += '<p class="cmh-objet">' + objet(q, g.reference, g.date_publication) + "</p>" +
-      '<p class="cmh-appel"><span class="cmh-mot">' + bt(maj(issues[t][0]), maj(issues[t][1])) + '</span><span class="cmh-pct">' + pc(r[t]) + "</span></p>" +
-      '<div class="cmh-repere" aria-hidden="true">' + r.map(function (x, i) {
-        return '<span style="flex:' + Math.max(x, 1) + ' 1 0px">' + (i === sortie ? '<span class="cmh-sortie">' + b("Result", "Résultat") + "</span>" : "") + "</span>";
-      }).join("") + "</div>" +
-      '<div class="cmh-barre" aria-hidden="true">' + r.map(function (x, i) {
-        return '<span' + (i === t ? ' class="cmh-fort"' : "") + ' style="flex:' + Math.max(x, 1) + ' 1 0px"></span>';
-      }).join("") + "</div>" +
-      '<p class="cmh-legende">' + issues.map(function (is, i) {
-        return "<span>" + bt(is[0], is[1]) + " " + r[i] + "</span>";
-      }).join("") + "</p>";
-
-    if (g.lignes.debat && g.lignes.modele) {
-      var pm = probas(g.lignes.modele), rm = arrondis(pm), tm = enTete(pm);
-      html += '<p class="cmh-modele">' + b("Model alone: ", "Modèle seul\u00a0: ") + bt(issues[tm][0], issues[tm][1]) + " " + pc(rm[tm]) + "</p>";
-    } else if (!g.lignes.debat) {
-      html += '<p class="cmh-modele">' + b("No debate for this release: model alone shown.", "Pas de débat pour cette publication\u00a0: modèle seul affiché.") + "</p>";
-    }
-
-    if (une) {
-      html += '<p class="cmh-statut">' + b("Result: ", "Résultat\u00a0: ") + bt(issues[sortie][0], issues[sortie][1]) + "." +
-        (une.brier != null ? " " + b("Brier score ", "Score de Brier ") + nb(une.brier, 2) + "." : "") + "</p>";
-      if (prochaine) {
-        html += '<p class="cmh-suite">' + b("Next forecast ", "Prochaine prévision le ") + jourCourt(veille(prochaine.date_publication)) +
-          b(", evening", ", en soirée") + "</p>";
-      }
     } else {
-      html += '<p class="cmh-statut">' + b("Out ", "Publication le ") + jourCourt(g.date_publication) +
-        (q === "taux" ? b(" at 9:45 ET, scored the same morning.", " à 9\u00a0h\u00a045 (HE), notée le matin même.")
-                      : b(" at 8:30 ET, scored the same morning.", " à 8\u00a0h\u00a030 (HE), notée le matin même.")) + "</p>";
+      var p = probas(principale), r = arrondis(p);
+      t = enTete(p);
+      html += '<p class="cmh-appel"><span class="cmh-mot">' + bt(maj(issues[t][0]), maj(issues[t][1])) + '</span><span class="cmh-pct">' + pc(r[t]) + "</span></p>" +
+        '<div class="cmh-barre" aria-hidden="true">' + r.map(function (x, i) {
+          return "<span" + (i === t ? ' class="cmh-fort"' : "") + ' style="flex:' + Math.max(x, 1) + ' 1 0px"></span>';
+        }).join("") + "</div>" +
+        '<p class="cmh-legende">' + issues.map(function (is, i) {
+          return "<span>" + bt(is[0], is[1]) + " " + r[i] + "</span>";
+        }).join("") + "</p>";
+      if (g.lignes.debat && g.lignes.modele) {
+        var pm = probas(g.lignes.modele), rm = arrondis(pm), tm = enTete(pm);
+        html += '<p class="cmh-note">' + b("Model alone: ", "Modèle seul\u00a0: ") + bt(issues[tm][0], issues[tm][1]) + " " + pc(rm[tm]) + "</p>";
+      } else if (!g.lignes.debat) {
+        html += '<p class="cmh-note">' + b("No debate for this release: model alone shown.", "Pas de débat pour cette publication\u00a0: modèle seul affiché.") + "</p>";
+      }
     }
-    return html + "</article>";
+    html += "</div>";
+
+    // le chiffre officiel
+    html += '<div class="cmh-off">' + etiquette(BADGE_OFFICIEL, SOURCE[q][0], SOURCE[q][1]);
+    if (une) {
+      html += '<p class="cmh-appel"><span class="cmh-mot">' + bt(maj(issues[sortie][0]), maj(issues[sortie][1])) + "</span></p>" +
+        (une.valeur != null ? '<p class="cmh-mesure">' + bt(MESURE[q][0], MESURE[q][1]) + b(": ", "\u00a0: ") + chiffre(q, une.valeur) + "</p>" : "") +
+        '<p class="cmh-note">' + b("Published ", "Publié le ") + jourCourt(date) + b(" at ", " à ") + heureDe(q) + "</p>";
+    } else {
+      html += '<p class="cmh-appel-vide">' + b("Not out yet", "Pas encore publié") + "</p>" +
+        (date ? '<p class="cmh-note">' + b("Out ", "Publication le ") + jourCourt(date) + b(" at ", " à ") + heureDe(q) + "</p>" : "");
+    }
+    html += "</div>";
+
+    // le verdict
+    html += '<div class="cmh-verdict">';
+    if (une) {
+      var juste = sortie === t;
+      html += '<p class="cmh-sentence">' + ICONES[juste ? "juste" : "rate"] + (juste ? b("Right call", "Bonne prévision") : b("Missed", "Prévision manquée")) + "</p>" +
+        '<p class="cmh-note">' + (juste
+          ? b("The outcome we rated most likely happened.", "L’issue que nous jugions la plus probable s’est produite.")
+          : b("The outcome we rated most likely did not happen.", "L’issue que nous jugions la plus probable ne s’est pas produite.")) + "</p>" +
+        (une.brier != null ? '<p class="cmh-brier">' + b("Brier score ", "Score de Brier ") + nb(une.brier, 2) + "</p>" +
+          '<p class="cmh-note">' + b("0 is perfect. A third on each outcome would score 0.67.", "0 est parfait. Un tiers sur chaque issue donnerait 0,67.") + "</p>" : "") +
+        (prochaine ? '<p class="cmh-suite">' + b("Next forecast ", "Prochaine prévision le ") + jourCourt(veille(prochaine.date_publication)) + b(", evening", ", en soirée") + "</p>" : "");
+    } else if (g) {
+      html += '<p class="cmh-sentence">' + ICONES.attente + b("Waiting for the release", "En attente de la publication") + "</p>" +
+        '<p class="cmh-note">' + b("Scored the same morning, once the figure is out.", "Notée le matin même, une fois le chiffre publié.") + "</p>";
+    } else {
+      html += '<p class="cmh-sentence cmh-sentence-calme">' + ICONES.avenir + b("Upcoming", "À venir") + "</p>";
+    }
+    return html + "</div></article>";
   }
 
   function bandeau(previsions, notees, calendrier) {
@@ -330,13 +365,16 @@
       var k = s.question + "|" + s.reference;
       (notes[k] = notes[k] || {})[s.version] = s;
     });
+    // de haut en bas, dans l'ordre des dates : résultats d'abord, puis ce qui vient
     zone.innerHTML = ["emploi", "inflation", "pib", "taux"].map(function (q) {
       var g = grouper(previsions.filter(function (l) { return l.question === q; }))
         .sort(function (a, c) { return a.date_publication < c.date_publication ? 1 : -1; })[0];
       var apres = g ? g.date_publication : "";
       var prochaine = calendrier.filter(function (c) { return c.evenement === q && c.date_publication > apres; })[0];
-      return carteBandeau(q, g, g ? notes[q + "|" + g.reference] : null, prochaine);
-    }).join("");
+      return { date: g ? g.date_publication : prochaine ? prochaine.date_publication : "9999",
+               html: ligneBandeau(q, g, g ? notes[q + "|" + g.reference] : null, prochaine) };
+    }).sort(function (a, c) { return a.date < c.date ? -1 : a.date > c.date ? 1 : 0; })
+      .map(function (x) { return x.html; }).join("");
   }
 
   // Le relief s'incline un peu avec la souris ; immobile au doigt et si
