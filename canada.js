@@ -29,7 +29,8 @@
     ["modele", "Model alone", "Modèle seul"],
     ["ia_sans_lecons", "AI without track record", "IA sans bilan"],
     ["ia_avec_lecons", "AI with track record", "IA avec bilan"],
-    ["debat", "Debate", "Débat"]
+    ["debat", "Debate", "Débat"],
+    ["debat_expert", "Expert debate", "Débat expert"]
   ];
   var POS = { haut: 0, milieu: 1, bas: 2 };
 
