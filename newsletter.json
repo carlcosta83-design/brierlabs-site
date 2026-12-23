@@ -1,6 +1,150 @@
 {
   "editions": [
     {
+      "date": "2026-12-23",
+      "horizon": {
+        "du": "2026-12-23",
+        "au": "2026-12-23"
+      },
+      "redige_par": "Claude (Anthropic)",
+      "titre_fr": "Trump hésite sur la loi anti-exportation de puces, la Chine menace sur les terres rares, le pétrole recule avant l’inflation PCE",
+      "titre_en": "Trump hesitates on the chip export bill, China threatens on rare earths, oil slips ahead of PCE inflation",
+      "intro_fr": "Quatre nouvelles pour la séance de ce mercredi 23 décembre. Les contrats sur le Dow Jones gagnent environ 0,3 % et ceux du S&P 500 0,1 %, tandis que ceux du Nasdaq 100 sont stables après la chute des puces mardi. La journée est chargée : inflation PCE, PIB et inscriptions au chômage, à la veille d’une séance écourtée pour Noël.",
+      "intro_en": "Four stories for the session of Wednesday 23 December. Dow Jones futures are up about 0.3% and S&P 500 futures 0.1%, while Nasdaq 100 futures are flat after Tuesday’s chip selloff. It is a busy day: PCE inflation, GDP and jobless claims, the day before a shortened Christmas Eve session.",
+      "nouvelles": [
+        {
+          "titre_fr": "Trump dit qu’il faudrait protéger seulement les puces Blackwell et vendre le reste à la Chine, Nvidia remonte de 0,7 %",
+          "titre_en": "Trump says only Blackwell chips should be protected and the rest sold to China, Nvidia rises 0.7%",
+          "resume_fr": "Interrogé sur la loi votée lundi par la Chambre à 331 voix contre 0, le président Trump a répondu « on verra » et dit qu’il l’examinait, selon Reuters. Dans un message au Wall Street Journal mercredi, il a écrit que les États-Unis devraient « seulement protéger les Blackwell et les futures puces d’élite » et « leur vendre tout le reste », ajoutant que la loi provoquerait « probablement une guerre commerciale à grande échelle ». Mardi, Nvidia avait perdu 4,6 %, AMD 5,8 % et Broadcom 2,7 %. Avant l’ouverture mercredi, Nvidia gagnait 0,7 % après un article du New York Times selon lequel SpaceX est en passe d’acheter pour 250 milliards de dollars de ses puces l’an prochain, et Micron prenait 0,3 %, selon Reuters.",
+          "resume_en": "Asked about the bill passed 331 to 0 by the House on Monday, President Trump said “We’ll see” and that he was looking at it, according to Reuters. In a message to the Wall Street Journal on Wednesday, he wrote that the US “should only be shielding the Blackwell, and future elite chips. Sell them everything else,” adding that the bill would “likely cause a large-scale trade war.” On Tuesday, Nvidia lost 4.6%, AMD 5.8% and Broadcom 2.7%. Before Wednesday’s open, Nvidia was up 0.7% after a New York Times report that SpaceX is on track to buy $250 billion of its chips next year, and Micron was up 0.3%, according to Reuters.",
+          "sources": [
+            {
+              "nom": "Reuters (Free Malaysia Today)",
+              "url": "https://www.freemalaysiatoday.com/category/business/2026/12/23/trump-says-we-ll-see-when-asked-if-he-will-sign-ai-chip-export-control-bill"
+            },
+            {
+              "nom": "Reuters (Yahoo Finance)",
+              "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-steady-inflation-105125903.html"
+            },
+            {
+              "nom": "The Next Web",
+              "url": "https://thenextweb.com/news/trump-chip-bill-blackwell-trade-war-china-rare-earths"
+            }
+          ],
+          "impacts": [
+            {
+              "etf": "XLK",
+              "direction": "hausse",
+              "raison_fr": "Les réticences de Trump rendent moins sûre l’entrée en vigueur de la loi, et la grosse commande attribuée à SpaceX soutient Nvidia, très lourde dans ce fonds, après une forte baisse la veille. Une annonce de signature ou une riposte chinoise confirmée renverserait la prévision.",
+              "raison_en": "Trump’s reluctance makes it less certain the bill becomes law, and the big order attributed to SpaceX supports Nvidia, a very large holding in this fund, after a steep drop the day before. A signing announcement or a confirmed Chinese retaliation would reverse the call."
+            }
+          ]
+        },
+        {
+          "titre_fr": "La Chine envisagerait de nouvelles restrictions sur les terres rares, jusqu’à une interdiction totale, en riposte à la loi sur les puces",
+          "titre_en": "China is said to weigh new rare earth curbs, up to an outright ban, in retaliation for the chip bill",
+          "resume_fr": "Selon deux personnes informées citées par Reuters, Pékin étudie de larges restrictions à l’exportation de terres rares, ces métaux indispensables aux aimants des moteurs et à l’électronique, pouvant aller jusqu’à une interdiction totale. Reuters n’a pas pu confirmer qu’une décision a été prise. La Chine a produit en 2024 91 % des terres rares raffinées utilisées dans les aimants, selon l’Agence internationale de l’énergie, et la suspension de ses règles d’octobre 2025 expire le 10 janvier. Avant l’ouverture, MP Materials gagnait 5,6 %, USA Rare Earth 6,6 % et Critical Metals 11 %, selon Reuters.",
+          "resume_en": "According to two people familiar with the matter cited by Reuters, Beijing is studying broad export restrictions on rare earths, metals essential to motor magnets and electronics, possibly up to an outright ban. Reuters could not confirm that any decision has been made. China produced 91% of the refined rare earths used in magnets in 2024, according to the International Energy Agency, and the suspension of its October 2025 rules expires on January 10. Before the open, MP Materials was up 5.6%, USA Rare Earth 6.6% and Critical Metals 11%, according to Reuters.",
+          "sources": [
+            {
+              "nom": "Reuters (BNN Bloomberg)",
+              "url": "https://www.bnnbloomberg.ca/business/international/2026/12/23/china-weighs-broader-rare-earth-export-curbs-in-showdown-over-us-chip-bill-sources-say-reuters-exclusive/"
+            },
+            {
+              "nom": "Reuters (Yahoo Finance)",
+              "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-steady-inflation-105125903.html"
+            }
+          ],
+          "impacts": [
+            {
+              "etf": "XLI",
+              "direction": "baisse",
+              "raison_fr": "Les industriels, de la défense aux moteurs électriques, dépendent des aimants chinois, et la menace d’une interdiction pèse sur eux. Comme rien n’est décidé, un démenti ou un apaisement entre Washington et Pékin effacerait vite cette crainte.",
+              "raison_en": "Industrial companies, from defense to electric motors, depend on Chinese magnets, and the threat of a ban weighs on them. Since nothing is decided, a denial or easing between Washington and Beijing would quickly erase the worry."
+            },
+            {
+              "etf": "XLB",
+              "direction": "hausse",
+              "raison_fr": "Les producteurs de métaux hors de Chine profitent de la crainte d’une pénurie, comme le montre la hausse des mineurs de terres rares avant l’ouverture. Le fonds contient surtout des chimistes et des producteurs d’emballages peu concernés, ce qui pourrait limiter l’effet.",
+              "raison_en": "Metal producers outside China benefit from fears of a shortage, as the premarket jump in rare earth miners shows. The fund mostly holds chemical and packaging companies with little exposure, which could limit the effect."
+            }
+          ]
+        },
+        {
+          "titre_fr": "Le pétrole recule après que Trump a écarté une action immédiate contre l’Iran",
+          "titre_en": "Oil slips after Trump rules out immediate action against Iran",
+          "resume_fr": "Le Brent perdait 96 cents, soit 1 %, à 92,94 dollars le baril à 5 h 30 GMT, et le pétrole américain WTI 59 cents à 83,75 dollars, après une hausse de plus de 3 % mardi, selon Reuters. Le président Trump a dit mardi que les États-Unis n’avaient pas de « plan immédiat » d’action contre l’Iran, après une rencontre avec le Premier ministre israélien. L’American Petroleum Institute a fait état d’une hausse de 2,48 millions de barils des stocks de brut américains, alors que les analystes attendaient une baisse de 800 000 barils. Le recul s’est accentué ensuite : le Brent cédait 2,6 % à 91,48 dollars à 8 h 53 GMT, selon Invezz. Les attaques contre des pétroliers près du détroit d’Ormuz se poursuivent toutefois.",
+          "resume_en": "Brent was down 96 cents, or 1%, at $92.94 a barrel at 05:30 GMT, and US crude WTI down 59 cents at $83.75, after rising more than 3% on Tuesday, according to Reuters. President Trump said on Tuesday that the US had no “immediate plan” to act against Iran, after meeting the Israeli prime minister. The American Petroleum Institute reported a 2.48 million barrel rise in US crude inventories, while analysts had expected an 800,000 barrel drop. The decline then deepened: Brent was down 2.6% at $91.48 at 08:53 GMT, according to Invezz. Attacks on tankers near the Strait of Hormuz are continuing, however.",
+          "sources": [
+            {
+              "nom": "Reuters (MarketScreener)",
+              "url": "https://www.marketscreener.com/news/oil-prices-fall-after-trump-says-no-immediate-plan-on-iran-ce7959dada8af221"
+            },
+            {
+              "nom": "Invezz",
+              "url": "https://invezz.com/news/2026/12/23/dow-futures-surge-ahead-of-pce-data-5-things-to-know-before-wall-street-opens/"
+            }
+          ],
+          "impacts": [
+            {
+              "etf": "XLE",
+              "direction": "baisse",
+              "raison_fr": "Un baril en baisse et des stocks qui gonflent pèsent sur les producteurs de pétrole. De nouvelles attaques dans le Golfe, ou des stocks officiels en baisse à 10 h 30, pourraient faire remonter les prix et renverser la prévision.",
+              "raison_en": "Falling crude and rising inventories weigh on oil producers. New attacks in the Gulf, or official inventories showing a drop at 10:30 a.m., could lift prices and reverse the call."
+            },
+            {
+              "etf": "XLY",
+              "direction": "hausse",
+              "raison_fr": "Un pétrole moins cher allège le coût de l’essence pour les ménages, ce qui aide les commerçants et les voyagistes. La baisse marquée de la confiance des consommateurs en décembre et les résultats décevants du constructeur KB Home pourraient freiner ce secteur.",
+              "raison_en": "Cheaper oil eases gasoline costs for households, which helps retailers and travel companies. The sharp drop in consumer confidence in December and disappointing results from homebuilder KB Home could hold the sector back."
+            }
+          ]
+        },
+        {
+          "titre_fr": "Inflation PCE, PIB et chômage au programme, le taux à 10 ans reste à 5 %",
+          "titre_en": "PCE inflation, GDP and jobless claims, the 10-year yield holds at 5%",
+          "resume_fr": "L’indice des prix PCE de novembre, la mesure d’inflation préférée de la Fed, paraît à 8 h 30 : les économistes attendent 3,7 % sur un an, contre 3,8 % en octobre, et 3,4 % hors alimentation et énergie, contre 3,3 %, selon Invezz. Le PIB du troisième trimestre devrait confirmer une croissance annualisée de 4,3 %, et les inscriptions hebdomadaires au chômage sont attendues à 190 000. Les marchés estiment à environ 83 % la probabilité d’une hausse de 0,25 point du taux de la Fed en janvier, selon l’outil FedWatch de CME. Le rendement à 10 ans se tenait vers 5,01 %, selon Yahoo Finance, et la confiance des consommateurs du Conference Board est tombée à 92,2 en décembre, contre 102,4 en novembre.",
+          "resume_en": "November’s PCE price index, the Fed’s preferred inflation gauge, is due at 8:30 a.m.: economists expect 3.7% over a year, versus 3.8% in October, and 3.4% excluding food and energy, versus 3.3%, according to Invezz. Third-quarter GDP is expected to confirm 4.3% annualized growth, and weekly jobless claims are forecast at 190,000. Markets put the probability of a 0.25-point Fed rate hike in January at about 83%, according to CME’s FedWatch tool. The 10-year yield was around 5.01%, according to Yahoo Finance, and the Conference Board’s consumer confidence index fell to 92.2 in December from 102.4 in November.",
+          "sources": [
+            {
+              "nom": "Invezz",
+              "url": "https://invezz.com/news/2026/12/23/dow-futures-surge-ahead-of-pce-data-5-things-to-know-before-wall-street-opens/"
+            },
+            {
+              "nom": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html"
+            }
+          ],
+          "impacts": [
+            {
+              "etf": "XLRE",
+              "direction": "baisse",
+              "raison_fr": "Avec un taux à 10 ans à 5 % et une hausse de taux de la Fed jugée probable, l’immobilier, très sensible au coût du crédit, reste sous pression. Une inflation plus faible que prévu ferait baisser les rendements et aiderait au contraire le secteur.",
+              "raison_en": "With the 10-year yield at 5% and a Fed hike seen as likely, real estate, very sensitive to borrowing costs, stays under pressure. Weaker than expected inflation would push yields down and help the sector instead."
+            },
+            {
+              "etf": "XLF",
+              "direction": "hausse",
+              "raison_fr": "Des taux longs élevés améliorent la marge des banques entre prêts et dépôts, et une croissance solide limite la crainte de défauts de paiement. Une inflation très forte qui ferait craindre un ralentissement brutal pourrait peser sur les banques aussi.",
+              "raison_en": "High long-term yields improve banks’ margin between loans and deposits, and solid growth limits worries about defaults. Very hot inflation that raised fears of a sharp slowdown could weigh on banks too."
+            }
+          ]
+        }
+      ],
+      "a_surveiller_fr": [
+        "8 h 30 : indice des prix PCE de novembre (3,7 % sur un an attendu), selon Invezz.",
+        "Également aujourd’hui : PIB du troisième trimestre (4,3 % attendu), commandes de biens durables de novembre et inscriptions hebdomadaires au chômage (190 000 attendues), selon Invezz.",
+        "10 h : ventes de logements neufs de novembre (650 000 attendues contre 701 000), selon Invezz et Yahoo Finance.",
+        "10 h 30 : stocks de pétrole officiels de l’EIA, selon Reuters."
+      ],
+      "a_surveiller_en": [
+        "8:30 a.m.: November PCE price index (3.7% over a year expected), according to Invezz.",
+        "Also today: third-quarter GDP (4.3% expected), November durable goods orders and weekly jobless claims (190,000 expected), according to Invezz.",
+        "10:00 a.m.: November new home sales (650,000 expected versus 701,000), according to Invezz and Yahoo Finance.",
+        "10:30 a.m.: official EIA oil inventories, according to Reuters."
+      ]
+    },
+    {
       "date": "2026-12-22",
       "horizon": {
         "du": "2026-12-22",
