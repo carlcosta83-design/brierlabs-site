@@ -83,6 +83,8 @@ module.exports = async function (req, res) {
   try {
     const ref = await references();
     const ids = listes.map(function (l) { return ref.listes[l + "-" + langue]; });
+    // Sur un aperçu (protégé par Vercel : Carl seulement), on ajoute aussi la liste « test » pour les essais d'envoi.
+    if (process.env.VERCEL_ENV === "preview" && ref.listes.test) ids.push(ref.listes.test);
     const gabarit = ref.gabarits["Brier-Labs confirmation (" + langue + ")"];
     if (ids.some(function (x) { return !x; }) || !gabarit) return res.status(503).json({ ok: false, raison: "configuration" });
     const hote = String(req.headers["x-forwarded-host"] || req.headers.host || "");
