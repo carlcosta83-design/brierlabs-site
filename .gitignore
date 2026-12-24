@@ -1,2 +1,4 @@
 __pycache__/
 *.pyc
+apercu_courriels/
+.pytest_cache/

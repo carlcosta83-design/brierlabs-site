@@ -1,0 +1,86 @@
+name: Courriels (Brevo)
+
+# La newsletter part dès que l'édition du jour arrive dans newsletter.json
+# (poussée vers 6 h 36, heure de Toronto, chaque jour de bourse) : un envoi
+# déclenché par une poussée n'attend pas, contrairement aux tâches programmées.
+# À chaque poussée, les listes et les gabarits de confirmation sont aussi mis à
+# jour chez Brevo (sans rien envoyer).
+#
+# Garde-fous (courriels/brevo.py) : rien ne part aux abonnés tant que
+# courriels.ADRESSE_POSTALE vaut None ; une édition ne part qu'une fois.
+# À la main : essais sur la liste « test » (Carl seulement), par défaut.
+
+on:
+  push:
+    branches: [main]
+    paths: ['newsletter.json', 'courriels/**', '.github/workflows/courriels.yml']
+  workflow_dispatch:
+    inputs:
+      action:
+        description: "Que faire"
+        type: choice
+        options: [newsletter, configurer, credits]
+        default: newsletter
+      test:
+        description: "Liste « test » seulement (Carl)"
+        type: boolean
+        default: true
+      date:
+        description: "Édition à envoyer (AAAA-MM-JJ), vide = aujourd'hui"
+        default: ""
+
+concurrency:
+  group: courriels
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  courriels:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      BREVO_API_KEY: ${{ secrets.BREVO_API_KEY }}
+    steps:
+      - name: Checkout du site
+        uses: actions/checkout@v4
+
+      - name: Installation de Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Tests des gabarits
+        run: |
+          pip install -q pytest
+          python -m pytest -q courriels
+
+      - name: Clé Brevo présente ?
+        id: cle
+        run: |
+          if [ -z "$BREVO_API_KEY" ]; then
+            echo "::notice::Pas de secret BREVO_API_KEY dans ce dépôt : rien n'est fait chez Brevo."
+            echo "ok=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "ok=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Listes et gabarits chez Brevo
+        if: steps.cle.outputs.ok == 'true' && (github.event_name == 'push' || inputs.action == 'configurer')
+        run: python -m courriels.envoyer configurer
+
+      - name: Newsletter du jour
+        if: steps.cle.outputs.ok == 'true' && (github.event_name == 'push' || inputs.action == 'newsletter')
+        env:
+          JOUR: ${{ inputs.date }}
+          ESSAI: ${{ github.event_name == 'workflow_dispatch' && inputs.test }}
+        run: |
+          ARGS=()
+          if [[ "$JOUR" =~ ^[0-9]{4}-[0-9]{2}-[0-9]{2}$ ]]; then ARGS+=(--date "$JOUR"); fi
+          if [ "$ESSAI" = "true" ]; then ARGS+=(--test); fi
+          python -m courriels.envoyer newsletter "${ARGS[@]}"
+
+      - name: Envois restants aujourd'hui
+        if: steps.cle.outputs.ok == 'true'
+        run: python -m courriels.envoyer credits

@@ -1,27 +1,40 @@
 /* Brier-Labs : formulaire d'abonnement par courriel (newsletter, rapport actions,
    État macro du Canada).
 
-   Le service d'envoi n'est pas encore choisi : tant que SERVICE vaut null, le
-   formulaire vérifie la saisie et dit que les abonnements ouvrent bientôt, sans
-   rien envoyer ni enregistrer. Les adresses ne passent jamais par Supabase :
-   elles iront directement au service, qui gère la confirmation (double
-   abonnement), le désabonnement et le pied de page légal. */
+   Le formulaire envoie la saisie à /api/abonnement (fonction Vercel), qui
+   demande à Brevo d'envoyer le courriel de confirmation (double abonnement).
+   Les adresses ne passent jamais par Supabase et ne sont pas gardées sur le site.
+
+   Sur brier-labs.com, les abonnements restent fermés tant que OUVERT vaut false
+   (lancement : adresse postale en place) ; les aperçus Vercel sont ouverts,
+   pour les essais. Avant le lancement, la section reste cachée sur le site
+   public. Au retour du lien de confirmation, la page reçoit
+   ?abonnement=confirme et le dit. */
 (function () {
   "use strict";
 
-  // À remplir quand le service sera choisi, par exemple :
-  // { url: "https://…/subscribe", corps: function (d) { return { email: d.courriel, tags: d.listes, language: d.langue }; } }
-  var SERVICE = null;
+  var OUVERT = false;
+  var SERVICE = "/api/abonnement";
 
   var form = document.getElementById("abo-form");
   if (!form) return;
   var message = document.getElementById("abo-message");
   var bouton = form.querySelector("button[type=submit]");
+  var production = /(^|\.)brier-labs\.com$/.test(location.hostname);
+  var ouvert = OUVERT || !production;
 
   function langue() { return document.documentElement.lang === "fr" ? "fr" : "en"; }
   function dire(en, fr, etat) {
     message.textContent = langue() === "fr" ? fr : en;
     message.className = "abo-message abo-" + etat;
+  }
+
+  var confirme = /[?&]abonnement=confirme\b/.test(location.search);
+  var section = document.getElementById("abonnement");
+  if (section && (ouvert || confirme)) section.hidden = false; // caché en production jusqu'au lancement
+  if (confirme) {
+    dire("Subscription confirmed. The next email you picked will arrive on its usual schedule.",
+      "Abonnement confirmé. Le prochain envoi choisi arrivera à son heure habituelle.", "ok");
   }
 
   form.addEventListener("submit", function (e) {
@@ -39,23 +52,29 @@
       form.courriel.focus();
       return;
     }
-    if (!SERVICE) {
+    if (!ouvert) {
       dire("Subscriptions open soon. Nothing was sent or saved.",
         "Les abonnements ouvrent bientôt. Rien n’a été envoyé ni enregistré.", "info");
       return;
     }
     bouton.disabled = true;
-    fetch(SERVICE.url, {
+    dire("Sending…", "Envoi…", "info");
+    fetch(SERVICE, {
       method: "POST",
       headers: { "Content-Type": "application/json" },
-      body: JSON.stringify(SERVICE.corps({ courriel: courriel, listes: listes, langue: langue() }))
+      body: JSON.stringify({ courriel: courriel, listes: listes, langue: langue(), site_web: form.site_web ? form.site_web.value : "" })
     }).then(function (r) {
+      if (r.status === 429) throw new Error("trop");
       if (!r.ok) throw new Error(String(r.status));
-      dire("Check your inbox: click the link in the confirmation email to finish.",
-        "Vérifiez votre boîte de réception : cliquez sur le lien du courriel de confirmation pour terminer.", "ok");
+      dire("Check your inbox: click the link in the confirmation email to finish. Nothing is sent until you do.",
+        "Vérifiez votre boîte de réception : cliquez sur le lien du courriel de confirmation pour terminer. Rien ne part avant.", "ok");
       form.reset();
-    }).catch(function () {
-      dire("That didn’t work. Try again in a moment.", "Ça n’a pas fonctionné. Réessayez dans un instant.", "erreur");
+    }).catch(function (err) {
+      if (err.message === "trop") {
+        dire("Too many tries from this connection. Wait a few minutes.", "Trop d’essais depuis cette connexion. Attendez quelques minutes.", "erreur");
+      } else {
+        dire("That didn’t work. Try again in a moment.", "Ça n’a pas fonctionné. Réessayez dans un instant.", "erreur");
+      }
     }).then(function () { bouton.disabled = false; });
   });
 })();
