@@ -65,7 +65,11 @@
       body: JSON.stringify({ courriel: courriel, listes: listes, langue: langue(), site_web: form.site_web ? form.site_web.value : "" })
     }).then(function (r) {
       if (r.status === 429) throw new Error("trop");
-      if (!r.ok) throw new Error(String(r.status));
+      if (!r.ok) {
+        return r.json().catch(function () { return {}; }).then(function (b) {
+          throw new Error(r.status + " " + (b.raison || "") + (b.detail ? " : " + b.detail : ""));
+        });
+      }
       dire("Check your inbox: click the link in the confirmation email to finish. Nothing is sent until you do.",
         "Vérifiez votre boîte de réception : cliquez sur le lien du courriel de confirmation pour terminer. Rien ne part avant.", "ok");
       form.reset();
@@ -73,7 +77,8 @@
       if (err.message === "trop") {
         dire("Too many tries from this connection. Wait a few minutes.", "Trop d’essais depuis cette connexion. Attendez quelques minutes.", "erreur");
       } else {
-        dire("That didn’t work. Try again in a moment.", "Ça n’a pas fonctionné. Réessayez dans un instant.", "erreur");
+        var technique = production ? "" : " [" + err.message + "]"; // le détail seulement sur les aperçus
+        dire("That didn’t work. Try again in a moment." + technique, "Ça n’a pas fonctionné. Réessayez dans un instant." + technique, "erreur");
       }
     }).then(function () { bouton.disabled = false; });
   });

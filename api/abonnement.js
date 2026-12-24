@@ -102,6 +102,8 @@ module.exports = async function (req, res) {
     return res.status(200).json({ ok: true });
   } catch (err) {
     console.error("abonnement : " + err.message + " " + (err.detail || ""));
-    return res.status(502).json({ ok: false, raison: "service" });
+    // Sur un aperçu (protégé, Carl seulement), on rend la réponse de Brevo pour diagnostiquer.
+    const detail = process.env.VERCEL_ENV === "preview" ? (err.message + " " + (err.detail || "")) : undefined;
+    return res.status(502).json({ ok: false, raison: "service", detail: detail });
   }
 };
