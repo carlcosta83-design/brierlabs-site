@@ -24,7 +24,7 @@ const recents = new Map(); // limite simple par adresse IP, propre à chaque ins
 
 async function brevo(chemin, options) {
   const r = await fetch(API + chemin, Object.assign({}, options, {
-    headers: { "api-key": process.env.BREVO_API_KEY, accept: "application/json", "content-type": "application/json" }
+    headers: { "api-key": String(process.env.BREVO_API_KEY || "").trim(), accept: "application/json", "content-type": "application/json" }
   }));
   const texte = await r.text();
   if (!r.ok) {
