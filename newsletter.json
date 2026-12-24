@@ -1,6 +1,148 @@
 {
   "editions": [
     {
+      "date": "2026-12-24",
+      "horizon": {
+        "du": "2026-12-24",
+        "au": "2026-12-24"
+      },
+      "redige_par": "Claude (Anthropic)",
+      "titre_fr": "Trêve prolongée entre Washington et Pékin, inflation au plus haut depuis trois ans, pétrole en repli pour une séance écourtée",
+      "titre_en": "Washington and Beijing extend their truce, inflation at a three-year high, oil retreats ahead of a shortened session",
+      "intro_fr": "Quatre nouvelles pour la séance de ce jeudi 24 décembre, veille de Noël, qui fermera plus tôt, à 13 h. Vers 5 h, les contrats sur le Dow Jones gagnaient environ 0,3 %, ceux du S&P 500 0,2 % et ceux du Nasdaq 100 0,3 %, dans des volumes faibles. Mercredi, le S&P 500 avait pris 0,8 % et le Nasdaq 1,1 %.",
+      "intro_en": "Four stories for the session of Thursday 24 December, Christmas Eve, which will close early, at 1 p.m. Around 5 a.m., Dow Jones futures were up about 0.3%, S&P 500 futures 0.2% and Nasdaq 100 futures 0.3%, in thin volumes. On Wednesday, the S&P 500 gained 0.8% and the Nasdaq 1.1%.",
+      "nouvelles": [
+        {
+          "titre_fr": "Les États-Unis et la Chine prolongent leur trêve commerciale de six mois, jusqu’au 10 juillet 2027",
+          "titre_en": "The US and China extend their trade truce by six months, to July 10, 2027",
+          "resume_fr": "Le secrétaire au Trésor Scott Bessent a annoncé mercredi, avec le représentant au Commerce Jamieson Greer, que la trêve conclue à Busan, qui plafonne les droits de douane, est prolongée de six mois jusqu’au 10 juillet 2027 ; elle devait expirer le 10 janvier. Selon Reuters, on ignore encore si la Chine maintient sa dispense de contrôles à l’exportation sur les minerais critiques, alors qu’elle envisage des restrictions sur les terres rares en riposte à la loi américaine sur les puces. Mercredi, Nvidia a gagné 4,4 %, Broadcom 2,8 % et AMD 2,5 %. Avant l’ouverture jeudi, MP Materials perdait 5,2 % et USA Rare Earth 8,4 %, tandis que Nvidia, Micron et Intel reculaient légèrement, selon Reuters.",
+          "resume_en": "Treasury Secretary Scott Bessent announced on Wednesday, with Trade Representative Jamieson Greer, that the truce agreed in Busan, which caps tariffs, is extended by six months to July 10, 2027; it was due to expire on January 10. According to Reuters, it is still unclear whether China keeps its waiver of export controls on critical minerals, while it weighs rare earth restrictions in retaliation for the US chip bill. On Wednesday, Nvidia gained 4.4%, Broadcom 2.8% and AMD 2.5%. Before Thursday’s open, MP Materials was down 5.2% and USA Rare Earth 8.4%, while Nvidia, Micron and Intel were slightly lower, according to Reuters.",
+          "sources": [
+            {
+              "nom": "Reuters (NewsBreak)",
+              "url": "https://www.newsbreak.com/reuters-555486/5088344391164-us-china-trade-truce-lends-christmas-lift-to-stocks"
+            },
+            {
+              "nom": "Reuters (Investing.com)",
+              "url": "https://za.investing.com/news/stock-market-news/us-stock-futures-edge-higher-as-uschina-trade-truce-lifts-sentiment-4643578"
+            },
+            {
+              "nom": "Supply Chain Dive",
+              "url": "https://www.supplychaindive.com/news/us-china-extend-trade-truce-by-six-months-as-talks-continue/886770/"
+            },
+            {
+              "nom": "Dimsum Daily",
+              "url": "https://www.dimsumdaily.hk/us-stock-futures-rise-as-chipmakers-rebound-and-us-china-trade-truce-extension-bolsters-year-end-rally/"
+            }
+          ],
+          "impacts": [
+            {
+              "etf": "XLI",
+              "direction": "hausse",
+              "raison_fr": "Les industriels, qui achètent des pièces et des aimants en Chine et y vendent des machines, profitent le plus de droits de douane plafonnés six mois de plus. Une annonce chinoise de restrictions sur les terres rares renverserait la prévision.",
+              "raison_en": "Industrial companies, which buy parts and magnets from China and sell machinery there, gain the most from tariffs capped for six more months. A Chinese announcement of rare earth restrictions would reverse the call."
+            },
+            {
+              "etf": "XLK",
+              "direction": "incertain",
+              "raison_fr": "La trêve rassure, mais les grands fabricants de puces reculent légèrement avant l’ouverture, et la loi sur les exportations de puces reste en suspens. Une signature de la loi par Trump ferait baisser le secteur, un refus le ferait monter.",
+              "raison_en": "The truce is reassuring, but the big chipmakers are slightly lower before the open, and the chip export bill is still pending. Trump signing the bill would push the sector down, a refusal would lift it."
+            }
+          ]
+        },
+        {
+          "titre_fr": "L’inflation de fond grimpe à 3,4 % sur un an, au plus haut depuis 2023, et une hausse des taux en janvier paraît quasi certaine",
+          "titre_en": "Core inflation climbs to 3.4% over a year, the highest since 2023, and a January rate hike looks almost certain",
+          "resume_fr": "L’indice des prix PCE, la mesure d’inflation préférée de la Réserve fédérale (Fed), a augmenté de 3,8 % sur un an en novembre, contre 3,7 % attendu. Hors alimentation et énergie, il progresse de 3,4 %, contre 3,3 % attendu, son plus haut niveau depuis novembre 2023, selon Yahoo Finance. La croissance du troisième trimestre a été confirmée à 4,3 % en rythme annuel. Les marchés estimaient à 82,7 % la probabilité d’une hausse des taux de la Fed en janvier, selon l’outil FedWatch du CME, et Reuters écrit qu’une hausse d’un quart de point est en grande partie anticipée.",
+          "resume_en": "The PCE price index, the Federal Reserve’s preferred inflation gauge, rose 3.8% over a year in November, against 3.7% expected. Excluding food and energy, it rose 3.4%, against 3.3% expected, its highest level since November 2023, according to Yahoo Finance. Third-quarter growth was confirmed at a 4.3% annual rate. Markets put the probability of a Fed rate hike in January at 82.7%, according to the CME FedWatch tool, and Reuters writes that a quarter-point hike is largely priced in.",
+          "sources": [
+            {
+              "nom": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html"
+            },
+            {
+              "nom": "Reuters (Investing.com)",
+              "url": "https://za.investing.com/news/stock-market-news/us-stock-futures-edge-higher-as-uschina-trade-truce-lifts-sentiment-4643578"
+            }
+          ],
+          "impacts": [
+            {
+              "etf": "XLU",
+              "direction": "baisse",
+              "raison_fr": "Les services publics, achetés pour leurs dividendes réguliers, perdent de leur attrait quand une hausse des taux rend les obligations plus rémunératrices. Un recul net des taux d’intérêt pendant la séance renverserait la prévision.",
+              "raison_en": "Utilities, bought for their steady dividends, lose appeal when a rate hike makes bonds pay more. A clear drop in interest rates during the session would reverse the call."
+            },
+            {
+              "etf": "XLRE",
+              "direction": "baisse",
+              "raison_fr": "L’immobilier coté emprunte beaucoup et souffre de taux plus élevés. Si les investisseurs jugent la hausse de janvier déjà intégrée dans les prix, le secteur pourrait au contraire se stabiliser.",
+              "raison_en": "Listed real estate borrows heavily and suffers from higher rates. If investors see the January hike as already priced in, the sector could instead hold steady."
+            }
+          ]
+        },
+        {
+          "titre_fr": "Les ventes de logements neufs tombent à 562 000 en rythme annuel, au plus bas depuis septembre 2022",
+          "titre_en": "New home sales fall to a 562,000 annual rate, the lowest since September 2022",
+          "resume_fr": "Les ventes de logements neufs de novembre se sont établies à 562 000 en rythme annuel, en baisse de 26 % sur un an et au plus bas depuis septembre 2022, selon Yahoo Finance. Le chiffre d’octobre a été révisé à 632 000. Le prix médian d’un logement neuf a atteint 411 800 dollars, en hausse de 2,3 %. Le recul intervient alors que les taux d’intérêt montent et qu’une hausse des taux de la Fed est attendue en janvier.",
+          "resume_en": "November new home sales came in at a 562,000 annual rate, down 26% over a year and the lowest since September 2022, according to Yahoo Finance. The October figure was revised to 632,000. The median new home price reached $411,800, up 2.3%. The drop comes as interest rates rise and a Fed rate hike is expected in January.",
+          "sources": [
+            {
+              "nom": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html"
+            }
+          ],
+          "impacts": [
+            {
+              "etf": "XLY",
+              "direction": "baisse",
+              "raison_fr": "Les constructeurs de maisons et les enseignes d’équipement de la maison font partie de ce fonds, et un marché du logement en panne pèse sur eux. Comme Amazon et Tesla dominent le fonds, un rebond de ces deux titres suffirait à renverser la prévision.",
+              "raison_en": "Homebuilders and home improvement retailers are part of this fund, and a stalled housing market weighs on them. Since Amazon and Tesla dominate the fund, a rally in those two stocks would be enough to reverse the call."
+            }
+          ]
+        },
+        {
+          "titre_fr": "Le pétrole recule encore après que Trump a écarté une action immédiate contre l’Iran et une hausse inattendue des stocks",
+          "titre_en": "Oil slips further after Trump ruled out immediate action against Iran and an unexpected rise in stockpiles",
+          "resume_fr": "Mercredi, le Brent a perdu 3,46 % à 90,65 dollars le baril et le pétrole américain WTI 3,62 % à 81,29 dollars, après que Trump a dit n’avoir aucun « plan immédiat » d’action contre l’Iran, selon Reuters. Les stocks de brut américains ont augmenté de 828 000 barils, alors qu’une baisse de 764 000 était attendue. Jeudi matin, le Brent cédait encore 0,5 % à 90,2 dollars et le WTI 0,2 % à 81,1 dollars. Les risques restent présents : les Houthis disent avoir attaqué des installations saoudiennes, dont celles d’Aramco à Riyad, et trois pétroliers ont été touchés par des drones près de Bassora mercredi.",
+          "resume_en": "On Wednesday, Brent lost 3.46% to $90.65 a barrel and US crude WTI 3.62% to $81.29, after Trump said he had no “immediate plan” for action against Iran, according to Reuters. US crude stockpiles rose 828,000 barrels, while a drop of 764,000 had been expected. On Thursday morning, Brent was down another 0.5% at $90.2 and WTI 0.2% at $81.1. Risks remain: the Houthis say they attacked Saudi facilities, including Aramco’s in Riyadh, and three tankers were hit by drones near Basra on Wednesday.",
+          "sources": [
+            {
+              "nom": "Reuters (NewsBreak)",
+              "url": "https://www.newsbreak.com/reuters-555486/5086306749470-oil-prices-settle-3-lower-after-trump-rules-out-immediate-military-action-against-iran"
+            },
+            {
+              "nom": "HDFC Sky",
+              "url": "https://hdfcsky.com/news/brent-crude-oil-price-today-december-24-2026-brent-crude-falls-0-5percent-to-90-2-as-concerns-over-iran-conflict-ease"
+            }
+          ],
+          "impacts": [
+            {
+              "etf": "XLE",
+              "direction": "baisse",
+              "raison_fr": "Un baril qui continue de reculer réduit les revenus attendus des producteurs de pétrole. Une nouvelle attaque grave dans le Golfe ou près du détroit d’Ormuz ferait remonter le pétrole et renverserait la prévision.",
+              "raison_en": "A barrel that keeps falling cuts the expected revenue of oil producers. A serious new attack in the Gulf or near the Strait of Hormuz would lift oil and reverse the call."
+            },
+            {
+              "etf": "XLI",
+              "direction": "hausse",
+              "raison_fr": "Les compagnies aériennes et les transporteurs, présents dans ce fonds, paient moins cher leur carburant quand le pétrole baisse. Un rebond du baril pendant la séance annulerait cet avantage.",
+              "raison_en": "Airlines and transport companies, part of this fund, pay less for fuel when oil falls. A rebound in crude during the session would cancel that advantage."
+            }
+          ]
+        }
+      ],
+      "a_surveiller_fr": [
+        "8 h 30 : inscriptions hebdomadaires au chômage, selon Investrade.",
+        "10 h 30 : stocks de gaz naturel de l’EIA, selon Investrade.",
+        "13 h : fermeture anticipée de la Bourse, 14 h pour le marché obligataire ; marchés fermés vendredi pour Noël, selon Investrade et Reuters."
+      ],
+      "a_surveiller_en": [
+        "8:30 a.m.: weekly jobless claims, according to Investrade.",
+        "10:30 a.m.: EIA natural gas inventories, according to Investrade.",
+        "1 p.m.: early stock market close, 2 p.m. for bonds; markets closed Friday for Christmas, according to Investrade and Reuters."
+      ]
+    },
+    {
       "date": "2026-12-23",
       "horizon": {
         "du": "2026-12-23",
