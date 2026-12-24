@@ -1,0 +1,107 @@
+"""Tests des courriels (python -m pytest courriels) : gabarits et garde-fous d'envoi, sans appeler Brevo."""
+
+import pytest
+
+from courriels import brevo
+from courriels import courriels as c
+
+BALISES = (c.DESABONNEMENT, c.CONFIRMATION)
+
+
+def _abonnes():
+    for langue in ("en", "fr"):
+        yield "macro", langue, c.courriel_macro(*c.EXEMPLES["macro"], langue)
+        yield "actions", langue, c.courriel_actions(c.EXEMPLES["actions"], langue)
+        yield "newsletter", langue, c.courriel_newsletter(
+            {"titre_en": "T", "titre_fr": "T", "intro_en": "I", "intro_fr": "I",
+             "nouvelles": [{"titre_en": "A", "titre_fr": "A", "resume_en": "x " * 300, "resume_fr": "x " * 300}]}, langue)
+
+
+def test_pied_de_page_legal_partout():
+    for nom, langue, m in _abonnes():
+        for part in (m["html"], m["texte"]):
+            assert c.DESABONNEMENT in part, (nom, langue)
+            assert c.EXPEDITEUR["adresse"] in part and c.EXPEDITEUR["contact"] in part, (nom, langue)
+        assert m["sujet"] and m["apercu"] and f'lang="{langue}"' in m["html"]
+
+
+def test_confirmation_sans_desabonnement_mais_avec_le_lien():
+    for langue in ("en", "fr"):
+        m = c.courriel_confirmation(langue)
+        assert c.CONFIRMATION in m["html"] and c.DESABONNEMENT not in m["html"]
+        assert c.EXPEDITEUR["contact"] in m["html"]
+
+
+def test_pas_de_champ_oublie():
+    tous = list(_abonnes()) + [("confirmation", g, c.courriel_confirmation(g)) for g in ("en", "fr")]
+    for nom, langue, m in tous:
+        reste = m["html"]
+        for b in BALISES:
+            reste = reste.replace(b, "")
+        assert "{{" not in reste and "}}" not in reste, (nom, langue)
+        assert "[MAILING" not in reste and "[CONTACT" not in reste, (nom, langue)
+
+
+def test_verdict_et_signe():
+    m = c.courriel_macro(*c.EXEMPLES["macro"], "en")
+    assert "Right call" in m["html"] and "(+0.2%)" in m["html"]
+    prev, dernier = c.EXEMPLES["macro"]
+    rate = c.courriel_macro(prev, {**dernier, "position": 2}, "fr")
+    assert "Prévision manquée" in rate["html"]
+
+
+def test_couper_sur_un_mot():
+    assert c.couper("un deux trois quatre", 9) == "un deux…"
+    assert c.couper("court", 10) == "court"
+
+
+# ------------------------------------------------------------------ garde-fous d'envoi (Brevo simulé)
+
+class FauxBrevo:
+    def __init__(self, abonnes=3, campagnes=None):
+        self.abonnes, self.campagnes, self.appels = abonnes, campagnes or [], []
+
+    def __call__(self, methode, chemin, corps=None, essais=3):
+        self.appels.append((methode, chemin.split("?")[0]))
+        if chemin.startswith("/contacts/lists"):
+            return {"lists": [{"id": 7, "name": "newsletter-fr", "uniqueSubscribers": self.abonnes},
+                              {"id": 9, "name": "test", "uniqueSubscribers": 1}]}
+        if chemin.startswith("/emailCampaigns?"):
+            return {"campaigns": self.campagnes}
+        if methode == "POST" and chemin == "/emailCampaigns":
+            return {"id": 42}
+        return {}
+
+
+@pytest.fixture
+def faux(monkeypatch):
+    f = FauxBrevo()
+    monkeypatch.setattr(brevo, "appel", f)
+    return f
+
+
+def test_rien_aux_abonnes_sans_adresse_postale(faux, monkeypatch):
+    monkeypatch.setattr(c, "ADRESSE_POSTALE", None)
+    assert brevo.envoyer("newsletter-fr 2027-01-05", {"sujet": "s", "html": "h"}, "newsletter", "fr", dire=lambda *_: None) == "bloque"
+    assert faux.appels == []
+
+
+def test_la_liste_test_marche_sans_adresse(faux, monkeypatch):
+    monkeypatch.setattr(c, "ADRESSE_POSTALE", None)
+    r = brevo.envoyer("newsletter-fr 2027-01-05", {"sujet": "s", "html": "h"}, "newsletter", "fr", test=True, dire=lambda *_: None)
+    assert r == "envoye" and ("POST", "/emailCampaigns/42/sendNow") in faux.appels
+
+
+def test_pas_de_doublon(monkeypatch):
+    f = FauxBrevo(campagnes=[{"id": 5, "name": "newsletter-fr 2027-01-05", "status": "sent"}])
+    monkeypatch.setattr(brevo, "appel", f)
+    monkeypatch.setattr(c, "ADRESSE_POSTALE", "C.P. 1, Montréal")
+    assert brevo.envoyer("newsletter-fr 2027-01-05", {"sujet": "s", "html": "h"}, "newsletter", "fr", dire=lambda *_: None) == "deja"
+    assert not any(a[0] == "POST" for a in f.appels)
+
+
+def test_liste_vide_sautee(monkeypatch):
+    f = FauxBrevo(abonnes=0)
+    monkeypatch.setattr(brevo, "appel", f)
+    monkeypatch.setattr(c, "ADRESSE_POSTALE", "C.P. 1, Montréal")
+    assert brevo.envoyer("newsletter-fr 2027-01-05", {"sujet": "s", "html": "h"}, "newsletter", "fr", dire=lambda *_: None) == "vide"
