@@ -105,3 +105,21 @@ def test_liste_vide_sautee(monkeypatch):
     monkeypatch.setattr(brevo, "appel", f)
     monkeypatch.setattr(c, "ADRESSE_POSTALE", "C.P. 1, Montréal")
     assert brevo.envoyer("newsletter-fr 2027-01-05", {"sujet": "s", "html": "h"}, "newsletter", "fr", dire=lambda *_: None) == "vide"
+
+
+def test_pas_d_envoi_automatique_l_apres_midi(monkeypatch, tmp_path, capsys):
+    import datetime as dt
+    from courriels import envoyer
+
+    class Tard(dt.datetime):
+        @classmethod
+        def now(cls, tz=None):
+            return dt.datetime(2027, 1, 5, 23, 15, tzinfo=tz)
+
+    monkeypatch.setattr(dt, "datetime", Tard)
+    appels = []
+    monkeypatch.setattr(brevo, "envoyer", lambda *a, **k: appels.append(a))
+    f = tmp_path / "n.json"
+    f.write_text('{"editions": [{"date": "2027-01-05"}]}')
+    assert envoyer.newsletter(None, False, str(f)) == 0
+    assert appels == [] and "trop tard" in capsys.readouterr().out

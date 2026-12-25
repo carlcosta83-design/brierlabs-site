@@ -22,7 +22,16 @@ from . import brevo
 from . import courriels as c
 
 
+HEURE_LIMITE = 12  # après midi (Toronto), la séance est entamée : l'édition du jour ne part plus d'elle-même
+
+
 def newsletter(date: str | None, test: bool, chemin: str = "newsletter.json") -> int:
+    from datetime import datetime
+    from zoneinfo import ZoneInfo
+    maintenant = datetime.now(ZoneInfo("America/Toronto"))
+    if date is None and not test and maintenant.hour >= HEURE_LIMITE:
+        print(f"Il est {maintenant:%H:%M} à Toronto : trop tard pour envoyer l'édition du jour, rien n'est envoyé.")
+        return 0
     jour = date or brevo.quand()
     editions = json.load(open(chemin, encoding="utf-8"))["editions"]
     edition = next((x for x in editions if x.get("date") == jour), None)
