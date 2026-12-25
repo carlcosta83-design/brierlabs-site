@@ -16,7 +16,7 @@
 const API = "https://api.brevo.com/v3";
 const LISTES = ["newsletter", "actions", "macro"];
 const LANGUES = ["fr", "en"];
-const OUVERT = false;
+const OUVERT = true;
 const HOTES = /^(www\.)?brier-labs\.com$|\.vercel\.app$/;
 
 let cache = null; // listes et gabarits de Brevo, gardés 10 minutes

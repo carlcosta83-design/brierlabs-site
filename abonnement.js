@@ -14,7 +14,7 @@
 (function () {
   "use strict";
 
-  var OUVERT = false;
+  var OUVERT = true;
   var SERVICE = "/api/abonnement";
 
   var production = /(^|\.)brier-labs\.com$/.test(location.hostname);
