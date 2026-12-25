@@ -1,5 +1,6 @@
-/* Brier-Labs : formulaire d'abonnement par courriel (newsletter, rapport actions,
-   État macro du Canada).
+/* Brier-Labs : carte d'abonnement par courriel (newsletter, rapport actions,
+   État macro du Canada), sous l'en-tête de la Newsletter, des Résultats
+   quotidiens et de l'État macro du Canada (section [data-abo]).
 
    Le formulaire envoie la saisie à /api/abonnement (fonction Vercel), qui
    demande à Brevo d'envoyer le courriel de confirmation (double abonnement).
@@ -13,68 +14,77 @@
 (function () {
   "use strict";
 
-  var OUVERT = false;
+  var OUVERT = true;
   var SERVICE = "/api/abonnement";
 
-  var form = document.getElementById("abo-form");
-  if (!form) return;
-  var message = document.getElementById("abo-message");
-  var bouton = form.querySelector("button[type=submit]");
   var production = /(^|\.)brier-labs\.com$/.test(location.hostname);
   var ouvert = OUVERT || !production;
-
-  function langue() { return document.documentElement.lang === "fr" ? "fr" : "en"; }
-  function dire(en, fr, etat) {
-    message.textContent = langue() === "fr" ? fr : en;
-    message.className = "abo-message abo-" + etat;
-  }
-
   var confirme = /[?&]abonnement=confirme\b/.test(location.search);
-  var section = document.getElementById("abonnement");
-  if (section && (ouvert || confirme)) section.hidden = false; // caché en production jusqu'au lancement
-  if (confirme) {
-    dire("Subscription confirmed. The next email you picked will arrive on its usual schedule.",
-      "Abonnement confirmé. Le prochain envoi choisi arrivera à son heure habituelle.", "ok");
-  }
+  function langue() { return document.documentElement.lang === "fr" ? "fr" : "en"; }
 
-  form.addEventListener("submit", function (e) {
-    e.preventDefault();
-    if (form.site_web && form.site_web.value) return; // un robot a rempli le champ caché
-    var listes = Array.prototype.filter.call(form.querySelectorAll("input[name=listes]"), function (c) { return c.checked; })
-      .map(function (c) { return c.value; });
-    var courriel = form.courriel.value.trim();
-    if (!listes.length) {
-      dire("Pick at least one email to receive.", "Choisissez au moins un envoi.", "erreur");
-      return;
+  Array.prototype.forEach.call(document.querySelectorAll("[data-abo]"), brancher);
+  if (ouvert) Array.prototype.forEach.call(document.querySelectorAll("[data-abo-lien]"), function (a) { a.hidden = false; });
+
+  function brancher(section) {
+    var form = section.querySelector(".abo-form");
+    if (!form) return;
+    var message = section.querySelector(".abo-message");
+    var bouton = form.querySelector("button[type=submit]");
+    function dire(en, fr, etat) {
+      message.textContent = langue() === "fr" ? fr : en;
+      message.className = "abo-message abo-" + etat;
     }
-    if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(courriel)) {
-      dire("Enter a valid email address.", "Entrez une adresse courriel valide.", "erreur");
-      form.courriel.focus();
-      return;
+
+    if (ouvert || confirme) section.hidden = false; // caché en production jusqu'au lancement
+    if (confirme) {
+      dire("Subscription confirmed. The next email you picked will arrive on its usual schedule.",
+        "Abonnement confirmé. Le prochain envoi choisi arrivera à son heure habituelle.", "ok");
     }
-    if (!ouvert) {
-      dire("Subscriptions open soon. Nothing was sent or saved.",
-        "Les abonnements ouvrent bientôt. Rien n’a été envoyé ni enregistré.", "info");
-      return;
-    }
-    bouton.disabled = true;
-    dire("Sending…", "Envoi…", "info");
-    fetch(SERVICE, {
-      method: "POST",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ courriel: courriel, listes: listes, langue: langue(), site_web: form.site_web ? form.site_web.value : "" })
-    }).then(function (r) {
-      if (r.status === 429) throw new Error("trop");
-      if (!r.ok) throw new Error(String(r.status));
-      dire("Check your inbox: click the link in the confirmation email to finish. Nothing is sent until you do.",
-        "Vérifiez votre boîte de réception : cliquez sur le lien du courriel de confirmation pour terminer. Rien ne part avant.", "ok");
-      form.reset();
-    }).catch(function (err) {
-      if (err.message === "trop") {
-        dire("Too many tries from this connection. Wait a few minutes.", "Trop d’essais depuis cette connexion. Attendez quelques minutes.", "erreur");
-      } else {
-        dire("That didn’t work. Try again in a moment.", "Ça n’a pas fonctionné. Réessayez dans un instant.", "erreur");
+
+    form.addEventListener("submit", function (e) {
+      e.preventDefault();
+      if (form.site_web && form.site_web.value) return; // un robot a rempli le champ caché
+      var listes = Array.prototype.filter.call(form.querySelectorAll("input[name=listes]"), function (c) { return c.checked; })
+        .map(function (c) { return c.value; });
+      var courriel = form.courriel.value.trim();
+      if (!listes.length) {
+        dire("Pick at least one email to receive.", "Choisissez au moins un envoi.", "erreur");
+        return;
       }
-    }).then(function () { bouton.disabled = false; });
-  });
+      if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(courriel)) {
+        dire("Enter a valid email address.", "Entrez une adresse courriel valide.", "erreur");
+        form.courriel.focus();
+        return;
+      }
+      if (!ouvert) {
+        dire("Subscriptions open soon. Nothing was sent or saved.",
+          "Les abonnements ouvrent bientôt. Rien n’a été envoyé ni enregistré.", "info");
+        return;
+      }
+      bouton.disabled = true;
+      dire("Sending…", "Envoi…", "info");
+      fetch(SERVICE, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ courriel: courriel, listes: listes, langue: langue(), site_web: form.site_web ? form.site_web.value : "" })
+      }).then(function (r) {
+        if (r.status === 429) throw new Error("trop");
+        if (!r.ok) {
+          return r.json().catch(function () { return {}; }).then(function (b) {
+            throw new Error(r.status + " " + (b.raison || "") + (b.detail ? " : " + b.detail : ""));
+          });
+        }
+        dire("Check your inbox: click the link in the confirmation email to finish. Nothing is sent until you do.",
+          "Vérifiez votre boîte de réception : cliquez sur le lien du courriel de confirmation pour terminer. Rien ne part avant.", "ok");
+        form.reset();
+      }).catch(function (err) {
+        if (err.message === "trop") {
+          dire("Too many tries from this connection. Wait a few minutes.", "Trop d’essais depuis cette connexion. Attendez quelques minutes.", "erreur");
+        } else {
+          var technique = production ? "" : " [" + err.message + "]"; // le détail seulement sur les aperçus
+          dire("That didn’t work. Try again in a moment." + technique, "Ça n’a pas fonctionné. Réessayez dans un instant." + technique, "erreur");
+        }
+      }).then(function () { bouton.disabled = false; });
+    });
+  }
 })();

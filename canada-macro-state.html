@@ -56,6 +56,7 @@
         <h1 lang="fr">État macro du Canada</h1>
         <p class="cmh-intro" lang="en">Four questions on Canada’s economy, forecast the evening before each release. Each row shows our forecast (the debate’s call), the official figure, and whether we got it right.</p>
         <p class="cmh-intro" lang="fr">Quatre questions sur l’économie canadienne, prévues la veille de chaque publication. Chaque ligne montre notre prévision (l’avis du débat), le chiffre officiel, et si nous avions raison.</p>
+        <a class="abo-lien" href="#abonnement" data-abo-lien hidden><span lang="en">Get each forecast by email</span><span lang="fr">Recevoir chaque prévision par courriel</span></a>
       </div>
       <div class="cmh-relief"><img src="canada-relief.webp" srcset="canada-relief-1300.webp 1300w, canada-relief.webp 2600w" sizes="(max-width: 1000px) 100vw, 64vw" width="2600" height="1500" alt="" fetchpriority="high"></div>
     </div>
@@ -64,6 +65,42 @@
     <p class="cmh-credit" lang="fr">La carte est décorative&nbsp;: chaque prévision porte sur l’ensemble du Canada. Relief&nbsp;: AWS Terrain Tiles, contours&nbsp;: Natural Earth.</p>
   </div>
 </header>
+
+<section class="abo-zone" id="abonnement" data-abo hidden>
+  <div class="wrap">
+    <div class="abo-carte abo-clair">
+      <div class="abo-tete">
+        <h2 lang="en">Get it by email</h2>
+        <h2 lang="fr">Recevez-le par courriel</h2>
+        <p lang="en">Our forecast the evening before each release, and how the last one did. About four a month.</p>
+        <p lang="fr">Notre prévision la veille de chaque publication, et le résultat de la précédente. Environ quatre par mois.</p>
+      </div>
+      <form class="abo-form" novalidate>
+        <fieldset class="abo-listes">
+          <legend><span lang="en">What to receive</span><span lang="fr">Quoi recevoir</span></legend>
+          <label class="abo-choix"><input type="checkbox" name="listes" value="newsletter">
+            <span class="abo-nom">Newsletter</span>
+            <span class="abo-detail" lang="en">Each trading day</span><span class="abo-detail" lang="fr">Chaque jour de bourse</span></label>
+          <label class="abo-choix"><input type="checkbox" name="listes" value="actions">
+            <span class="abo-nom"><span lang="en">Stock report</span><span lang="fr">Rapport actions</span></span>
+            <span class="abo-detail" lang="en">Weekly, from January 14</span><span class="abo-detail" lang="fr">Chaque semaine, dès le 14 janvier</span></label>
+          <label class="abo-choix"><input type="checkbox" name="listes" value="macro" checked>
+            <span class="abo-nom"><span lang="en">Canada Macro State</span><span lang="fr">État macro du Canada</span></span>
+            <span class="abo-detail" lang="en">Evening before each release</span><span class="abo-detail" lang="fr">La veille de chaque publication</span></label>
+        </fieldset>
+        <label class="abo-etiquette" for="abo-courriel"><span lang="en">Email address</span><span lang="fr">Adresse courriel</span></label>
+        <div class="abo-ligne">
+          <input id="abo-courriel" type="email" name="courriel" autocomplete="email" inputmode="email" required>
+          <button type="submit"><span lang="en">Subscribe</span><span lang="fr">S’abonner</span></button>
+        </div>
+        <div class="abo-piege" aria-hidden="true"><label>Website <input type="text" name="site_web" tabindex="-1" autocomplete="off"></label></div>
+        <p class="abo-accord" lang="en">By subscribing, you agree to receive the emails you picked from Brier-Labs (Carl Costa, 3066, avenue Lacombe, Montréal (Québec) H3T 1L4, <a href="mailto:contact@brier-labs.com">contact@brier-labs.com</a>). We send a confirmation email first, and you can unsubscribe at any time. <a href="privacy.html">How we handle your email</a>.</p>
+        <p class="abo-accord" lang="fr">En vous abonnant, vous acceptez de recevoir les courriels choisis de la part de Brier-Labs (Carl Costa, 3066, avenue Lacombe, Montréal (Québec) H3T 1L4, <a href="mailto:contact@brier-labs.com">contact@brier-labs.com</a>). Nous envoyons d’abord un courriel de confirmation, et vous pouvez vous désabonner à tout moment. <a href="privacy.html">Ce que nous faisons de votre courriel</a>.</p>
+        <p class="abo-message" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </div>
+</section>
 
 <section class="section-tight cm">
   <div class="wrap"><div class="narrow">
@@ -145,5 +182,6 @@
 <script src="config.js"></script>
 <script src="canada.js"></script>
 <script src="site.js"></script>
+<script src="abonnement.js"></script>
 </body>
 </html>

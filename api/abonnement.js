@@ -16,7 +16,7 @@
 const API = "https://api.brevo.com/v3";
 const LISTES = ["newsletter", "actions", "macro"];
 const LANGUES = ["fr", "en"];
-const OUVERT = false;
+const OUVERT = true;
 const HOTES = /^(www\.)?brier-labs\.com$|\.vercel\.app$/;
 
 let cache = null; // listes et gabarits de Brevo, gardés 10 minutes
@@ -24,7 +24,7 @@ const recents = new Map(); // limite simple par adresse IP, propre à chaque ins
 
 async function brevo(chemin, options) {
   const r = await fetch(API + chemin, Object.assign({}, options, {
-    headers: { "api-key": process.env.BREVO_API_KEY, accept: "application/json", "content-type": "application/json" }
+    headers: { "api-key": String(process.env.BREVO_API_KEY || "").trim(), accept: "application/json", "content-type": "application/json" }
   }));
   const texte = await r.text();
   if (!r.ok) {
@@ -102,6 +102,8 @@ module.exports = async function (req, res) {
     return res.status(200).json({ ok: true });
   } catch (err) {
     console.error("abonnement : " + err.message + " " + (err.detail || ""));
-    return res.status(502).json({ ok: false, raison: "service" });
+    // Sur un aperçu (protégé, Carl seulement), on rend la réponse de Brevo pour diagnostiquer.
+    const detail = process.env.VERCEL_ENV === "preview" ? (err.message + " " + (err.detail || "")) : undefined;
+    return res.status(502).json({ ok: false, raison: "service", detail: detail });
   }
 };

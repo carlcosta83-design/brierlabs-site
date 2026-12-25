@@ -32,7 +32,7 @@ import sys
 SITE = "https://brier-labs.com"
 # L'adresse postale exigée par la loi anti-pourriel (une case postale suffit).
 # Tant qu'elle vaut None, brevo.py refuse tout envoi aux abonnés.
-ADRESSE_POSTALE: str | None = None
+ADRESSE_POSTALE: str | None = "3066, avenue Lacombe, Montréal (Québec) H3T 1L4"
 EXPEDITEUR = {"nom": "Brier-Labs", "personne": "Carl Costa",
               "adresse": ADRESSE_POSTALE or "[adresse postale à venir]", "contact": "contact@brier-labs.com"}
 DESABONNEMENT = "{{ unsubscribe }}"   # balise de Brevo : le lien propre à chaque abonné

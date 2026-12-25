@@ -165,8 +165,8 @@ def envoyer(nom: str, courriel: dict, liste: str, langue: str, test: bool = Fals
         ident = appel("POST", "/emailCampaigns", {
             "name": nom, "subject": courriel["sujet"], "sender": EXPEDITEUR, "replyTo": EXPEDITEUR["email"],
             "htmlContent": courriel["html"], "previewText": courriel.get("apercu", "")[:150],
-            "recipients": {"listIds": [toutes[cible]["id"]]}, "inlineImageActivation": False,
-            "tag": liste})["id"]
+            "recipients": {"listIds": [toutes[cible]["id"]]}, "inlineImageActivation": False})["id"]
+            # (pas de « tag » : le plan gratuit de Brevo le refuse)
     appel("POST", f"/emailCampaigns/{ident}/sendNow")
     dire(f"{nom} : envoyé à « {cible} » ({toutes[cible]['abonnes']} abonné(s)).")
     return "envoye"
