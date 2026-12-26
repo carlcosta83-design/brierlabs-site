@@ -835,21 +835,3 @@ button.mm-leg-item:hover,.mm-leg-item.on{border-color:var(--rule);background:var
   .abo-ligne button{width:100%}
 }
 
-/* Bandeau de consentement à la mesure d'audience (mesure.js) : en bas, discret, deux choix égaux */
-.mesure-bandeau{
-  position:fixed;left:16px;right:16px;bottom:16px;z-index:60;max-width:760px;margin:0 auto;
-  display:flex;align-items:center;gap:16px;flex-wrap:wrap;
-  padding:14px 16px;border-radius:12px;background:#fff;color:var(--ink);
-  border:1px solid rgba(3,29,88,.16);box-shadow:0 8px 28px rgba(3,29,88,.16);
-}
-.mesure-bandeau p{margin:0;flex:1 1 320px;font-size:.9rem;line-height:1.5;max-width:none}
-.mesure-bandeau a{color:var(--navy)}
-.mesure-boutons{display:flex;gap:8px}
-.mesure-boutons button{
-  min-width:104px;height:40px;padding:0 16px;border-radius:8px;font:inherit;font-weight:600;font-size:.9rem;cursor:pointer;
-  border:1px solid var(--navy);background:#fff;color:var(--navy);
-}
-.mesure-boutons button:focus-visible{outline:2px solid var(--pervenche);outline-offset:2px}
-@media (max-width:520px){.mesure-boutons{width:100%}.mesure-boutons button{flex:1}}
-.mesure-changer{margin-top:4px;height:40px;padding:0 16px;border-radius:8px;border:1px solid var(--navy);background:#fff;color:var(--navy);font:inherit;font-weight:600;cursor:pointer}
-
