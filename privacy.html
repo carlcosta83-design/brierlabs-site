@@ -1,13 +1,8 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <!-- Google tag (GTM-K6XMQ34F) : mesure d'audience, juste après <head> comme le demande Google -->
-  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-K6XMQ34F"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-  </script>
+  <!-- Mesure d'audience (Google tag GTM-K6XMQ34F) : chargée seulement après consentement, voir mesure.js -->
+  <script src="mesure.js" defer></script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Privacy — Brier-Labs</title>
@@ -52,8 +47,8 @@
   <div class="wrap">
     <h1 lang="en">Privacy</h1>
     <h1 lang="fr">Confidentialité</h1>
-    <p class="lede" lang="en">What Brier-Labs does with your email address when you subscribe, in plain words.</p>
-    <p class="lede" lang="fr">Ce que Brier-Labs fait de votre adresse courriel quand vous vous abonnez, en mots simples.</p>
+    <p class="lede" lang="en">What Brier-Labs does with your email address when you subscribe, and how we count visits, in plain words.</p>
+    <p class="lede" lang="fr">Ce que Brier-Labs fait de votre adresse courriel quand vous vous abonnez, et comment nous comptons les visites, en mots simples.</p>
   </div>
 </header>
 
@@ -81,12 +76,20 @@
     <h2 lang="fr">Vos droits</h2>
     <p lang="en">Every email has a link to unsubscribe; it takes effect right away, and always within 10 business days. You can also ask to see, correct or delete what we hold about you by writing to <a href="mailto:contact@brier-labs.com">contact@brier-labs.com</a>.</p>
     <p lang="fr">Chaque courriel contient un lien de désabonnement ; il prend effet tout de suite, et toujours en moins de 10 jours ouvrables. Vous pouvez aussi demander à voir, corriger ou supprimer ce que nous détenons à votre sujet en écrivant à <a href="mailto:contact@brier-labs.com">contact@brier-labs.com</a>.</p>
+    <h2 lang="en" id="mesure">Counting visits</h2>
+    <h2 lang="fr">Le compte des visites</h2>
+    <p lang="en">If you accept, Google Analytics (Google LLC, United States) counts visits to this site: pages seen, rough location, device type. It sets cookies to do so. If you refuse, or until you choose, nothing is loaded and nothing is measured. We use these numbers only in total, to see which pages are read. Your choice is kept in your browser.</p>
+    <p lang="fr">Si vous acceptez, Google Analytics (Google LLC, États-Unis) compte les visites du site : pages vues, région approximative, type d’appareil. Il dépose des témoins pour le faire. Si vous refusez, ou tant que vous n’avez pas choisi, rien n’est chargé et rien n’est mesuré. Nous ne regardons ces chiffres qu’en total, pour voir quelles pages sont lues. Votre choix est gardé dans votre navigateur.</p>
+    <p><button type="button" class="mesure-changer" id="mesure-changer"><span lang="en">Change my choice</span><span lang="fr">Changer mon choix</span></button></p>
+    <p class="note" lang="en">Changing your choice stops future measurement. To remove cookies already set, clear this site’s cookies in your browser.</p>
+    <p class="note" lang="fr">Changer d’avis arrête la mesure à venir. Pour effacer les témoins déjà déposés, effacez ceux de ce site dans votre navigateur.</p>
+
     <h2 lang="en">Who is responsible</h2>
     <h2 lang="fr">Qui en est responsable</h2>
     <p lang="en">Carl Costa, founder of Brier-Labs, is the person in charge of the protection of personal information. Contact: <a href="mailto:contact@brier-labs.com">contact@brier-labs.com</a>, 3066, avenue Lacombe, Montréal (Québec) H3T 1L4.</p>
     <p lang="fr">Carl Costa, fondateur de Brier-Labs, est le responsable de la protection des renseignements personnels. Contact : <a href="mailto:contact@brier-labs.com">contact@brier-labs.com</a>, 3066, avenue Lacombe, Montréal (Québec) H3T 1L4.</p>
-    <p class="note" lang="en">In force since December 25, 2026. Last updated: December 25, 2026.</p>
-    <p class="note" lang="fr">En vigueur depuis le 25 décembre 2026. Dernière mise à jour : 25 décembre 2026.</p>
+    <p class="note" lang="en">In force since December 25, 2026. Last updated: December 26, 2026.</p>
+    <p class="note" lang="fr">En vigueur depuis le 25 décembre 2026. Dernière mise à jour : 26 décembre 2026.</p>
   </div></div>
 </section>
 
