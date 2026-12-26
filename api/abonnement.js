@@ -17,7 +17,7 @@ const API = "https://api.brevo.com/v3";
 const LISTES = ["newsletter", "actions", "macro"];
 const LANGUES = ["fr", "en"];
 const OUVERT = true;
-const HOTES = /^(www\.)?brier-labs\.com$|\.vercel\.app$/;
+const HOTES = /^(www\.)?brier-labs\.com$|^brierlabs-site-[a-z0-9-]+-brier-labs\.vercel\.app$/; // le site et ses aperçus
 
 let cache = null; // listes et gabarits de Brevo, gardés 10 minutes
 const recents = new Map(); // limite simple par adresse IP, propre à chaque instance
@@ -65,6 +65,9 @@ module.exports = async function (req, res) {
   }
   if (!(OUVERT || process.env.VERCEL_ENV === "preview")) return res.status(403).json({ ok: false, raison: "ferme" });
   if (!process.env.BREVO_API_KEY) return res.status(503).json({ ok: false, raison: "configuration" });
+  // Seulement depuis le formulaire du site : un navigateur envoie toujours l'origine avec un POST.
+  const origine = String(req.headers.origin || "").replace(/^https:\/\//, "");
+  if (!HOTES.test(origine)) return res.status(403).json({ ok: false, raison: "origine" });
 
   let d = req.body;
   if (typeof d === "string") { try { d = JSON.parse(d); } catch (e) { d = null; } }
