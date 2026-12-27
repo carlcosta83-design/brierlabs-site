@@ -23,6 +23,21 @@
   function langue() { return document.documentElement.lang === "fr" ? "fr" : "en"; }
 
   Array.prototype.forEach.call(document.querySelectorAll("[data-abo]"), brancher);
+
+  // Au retour du lien de confirmation : demander le courriel « votre abonnement est actif » (une seule fois),
+  // puis retirer le jeton de l'adresse affichée.
+  function bienvenue() {
+    if (bienvenue.fait) return;
+    bienvenue.fait = true;
+    var m = /[?&]jeton=([^&#]+)/.exec(location.search);
+    if (!m) return;
+    fetch("/api/bienvenue", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ jeton: decodeURIComponent(m[1]) })
+    }).catch(function () { /* le courriel de bienvenue est un plus : on ne dérange pas le visiteur */ });
+    try { history.replaceState(null, "", location.pathname + "?abonnement=confirme" + location.hash); } catch (e) { /* rien */ }
+  }
   if (ouvert) Array.prototype.forEach.call(document.querySelectorAll("[data-abo-lien]"), function (a) { a.hidden = false; });
 
   function brancher(section) {
@@ -37,8 +52,9 @@
 
     if (ouvert || confirme) section.hidden = false; // caché en production jusqu'au lancement
     if (confirme) {
-      dire("Subscription confirmed. The next email you picked will arrive on its usual schedule.",
-        "Abonnement confirmé. Le prochain envoi choisi arrivera à son heure habituelle.", "ok");
+      dire("Subscription confirmed. A welcome email is on its way, and the next email you picked will arrive on its usual schedule.",
+        "Abonnement confirmé. Un courriel de bienvenue est en route, et le prochain envoi choisi arrivera à son heure habituelle.", "ok");
+      bienvenue();
     }
 
     form.addEventListener("submit", function (e) {
