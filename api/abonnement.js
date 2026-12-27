@@ -12,6 +12,7 @@
    Fermé en production tant que OUVERT vaut false (lancement : adresse postale
    en place) ; ouvert sur les aperçus Vercel, pour les essais. */
 "use strict";
+const { signer } = require("./_jeton");
 
 const API = "https://api.brevo.com/v3";
 const LISTES = ["newsletter", "actions", "macro"];
@@ -98,7 +99,8 @@ module.exports = async function (req, res) {
         email: courriel,
         includeListIds: ids,
         templateId: gabarit,
-        redirectionUrl: site + "/newsletter.html?abonnement=confirme#abonnement",
+        // Au retour du clic, la page envoie ce jeton à /api/bienvenue : « votre abonnement est actif ».
+        redirectionUrl: site + "/newsletter.html?abonnement=confirme&jeton=" + encodeURIComponent(signer(courriel, langue)) + "#abonnement",
         attributes: { LANGUE: langue, CONSENTEMENT: "formulaire v1 (" + langue + ") " + new Date().toISOString().slice(0, 10) }
       })
     });

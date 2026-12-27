@@ -5,7 +5,7 @@ import pytest
 from courriels import brevo
 from courriels import courriels as c
 
-BALISES = (c.DESABONNEMENT, c.CONFIRMATION)
+BALISES = (c.DESABONNEMENT, c.CONFIRMATION, c.ENVOIS)
 
 
 def _abonnes():
@@ -33,7 +33,8 @@ def test_confirmation_sans_desabonnement_mais_avec_le_lien():
 
 
 def test_pas_de_champ_oublie():
-    tous = list(_abonnes()) + [("confirmation", g, c.courriel_confirmation(g)) for g in ("en", "fr")]
+    tous = list(_abonnes()) + [("confirmation", g, c.courriel_confirmation(g)) for g in ("en", "fr")] \
+        + [("bienvenue", g, c.courriel_bienvenue(g)) for g in ("en", "fr")]
     for nom, langue, m in tous:
         reste = m["html"]
         for b in BALISES:
@@ -123,3 +124,10 @@ def test_pas_d_envoi_automatique_l_apres_midi(monkeypatch, tmp_path, capsys):
     f.write_text('{"editions": [{"date": "2027-01-05"}]}')
     assert envoyer.newsletter(None, False, str(f)) == 0
     assert appels == [] and "trop tard" in capsys.readouterr().out
+
+
+def test_bienvenue_sans_desabonnement_mais_avec_les_envois():
+    for langue in ("en", "fr"):
+        m = c.courriel_bienvenue(langue)
+        assert c.ENVOIS in m["html"] and c.DESABONNEMENT not in m["html"]
+        assert c.EXPEDITEUR["adresse"] in m["html"] and c.EXPEDITEUR["contact"] in m["html"]

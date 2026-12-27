@@ -37,6 +37,7 @@ EXPEDITEUR = {"nom": "Brier-Labs", "personne": "Carl Costa",
               "adresse": ADRESSE_POSTALE or "[adresse postale à venir]", "contact": "contact@brier-labs.com"}
 DESABONNEMENT = "{{ unsubscribe }}"   # balise de Brevo : le lien propre à chaque abonné
 CONFIRMATION = "{{ doubleoptin }}"    # balise de Brevo : le lien de confirmation du double abonnement
+ENVOIS = "{{ params.ENVOIS }}"        # paramètre du courriel de bienvenue : les envois choisis, en toutes lettres
 
 
 def pret() -> bool:
@@ -97,6 +98,11 @@ def nombre(x: float, dec: int, langue: str) -> str:
 
 def pourquoi(langue: str, liste: str | None) -> str:
     """La raison de l'envoi, en tête du pied de page (liste None : courriel de confirmation)."""
+    if liste == "bienvenue":
+        return {"en": "You receive this because you confirmed your subscription on brier-labs.com. Every email we send "
+                      "has a link to unsubscribe, and you can also reply to this one.",
+                "fr": "Vous recevez ce courriel parce que vous avez confirmé votre abonnement sur brier-labs.com. Chaque "
+                      "courriel que nous envoyons a un lien pour vous désabonner, et vous pouvez aussi répondre à celui-ci."}[langue]
     if liste is None:
         return {"en": "You receive this because this address was entered on brier-labs.com. If it was not you, "
                       "ignore this email and nothing more will be sent.",
@@ -109,7 +115,7 @@ def pourquoi(langue: str, liste: str | None) -> str:
 def page(langue: str, liste: str | None, titre: str, apercu: str, blocs: list[str], avertissement: str | None = None) -> str:
     """Le courriel entier : bandeau, blocs, pied de page légal (sans lien de désabonnement pour la confirmation)."""
     t = {"pourquoi": pourquoi(langue, liste), "stop": {"en": "Unsubscribe", "fr": "Se désabonner"}[langue]}
-    stop = ("" if liste is None else
+    stop = ("" if liste in (None, "bienvenue") else
             f'<p style="margin:0 0 10px;font-family:{SANS};font-size:12px;line-height:1.5;color:{GRIS}">'
             f'<a href="{DESABONNEMENT}" style="color:{NAVY}">{e(t["stop"])}</a></p>\n')
     corps = "".join(f'<tr><td style="padding:0 32px 24px">{b}</td></tr>' for b in blocs)
@@ -174,7 +180,7 @@ def barres(issues: list[str], p: list[float], langue: str) -> str:
 
 def texte_brut(lignes: list[str], langue: str, liste: str | None) -> str:
     pied = [pourquoi(langue, liste)]
-    if liste is not None:
+    if liste not in (None, "bienvenue"):
         pied.append({"en": "Unsubscribe: ", "fr": "Se désabonner : "}[langue] + DESABONNEMENT)
     return "\n".join(lignes + ["", "--"] + pied +
                      [f"{EXPEDITEUR['nom']}, {EXPEDITEUR['personne']}, {EXPEDITEUR['adresse']}. {EXPEDITEUR['contact']}"])
@@ -368,6 +374,34 @@ def courriel_confirmation(langue: str) -> dict:
             "texte": texte_brut([titre, "", intro, "", CONFIRMATION], langue, None)}
 
 
+# ------------------------------------------------------------------ bienvenue (après la confirmation)
+
+def courriel_bienvenue(langue: str) -> dict:
+    """Le gabarit « votre abonnement est actif », gardé chez Brevo et envoyé par api/bienvenue.js juste après le clic
+    de confirmation. {{ params.ENVOIS }} devient les envois choisis (« la newsletter et l’État macro du Canada »)."""
+    if langue == "en":
+        sujet = "Your Brier-Labs subscription is active"
+        titre = "You’re subscribed"
+        intro = f"Your subscription is now active. You will receive {ENVOIS}."
+        quand = ("The newsletter arrives each trading day before the market opens. The Canada Macro State arrives the "
+                 "evening before each release, about four a month. The stock report comes once a week, starting after "
+                 "our January 14 review.")
+        fin = "Every call we make is scored in public, misses included. You can follow the record on the site."
+        b = "See the record"
+    else:
+        sujet = "Votre abonnement à Brier-Labs est actif"
+        titre = "Vous êtes abonné"
+        intro = f"Votre abonnement est maintenant actif. Vous recevrez {ENVOIS}."
+        quand = ("La newsletter arrive chaque jour de bourse, avant l’ouverture. L’État macro du Canada arrive la veille "
+                 "de chaque publication, environ quatre fois par mois. Le rapport actions viendra une fois par semaine, "
+                 "à partir du bilan du 14 janvier.")
+        fin = "Chacune de nos prévisions est notée en public, erreurs comprises. Vous pouvez suivre le relevé sur le site."
+        b = "Voir le relevé"
+    blocs = [para(e(intro), 17, ENCRE, "0 0 14px", True), para(e(quand)), para(e(fin)), bouton(b, SITE)]
+    return {"sujet": sujet, "html": page(langue, "bienvenue", titre, intro[:140], blocs),
+            "texte": texte_brut([titre, "", intro, "", quand, "", fin, "", SITE], langue, "bienvenue"), "apercu": intro}
+
+
 # ------------------------------------------------------------------ aperçus
 
 EXEMPLES = {
@@ -392,7 +426,7 @@ def apercus(dossier: str = "apercu_courriels") -> list[str]:
     faits = []
     for langue in ("en", "fr"):
         lots = {"macro": courriel_macro(*EXEMPLES["macro"], langue), "actions": courriel_actions(EXEMPLES["actions"], langue),
-                "confirmation": courriel_confirmation(langue)}
+                "confirmation": courriel_confirmation(langue), "bienvenue": courriel_bienvenue(langue)}
         if edition:
             lots["newsletter"] = courriel_newsletter(edition, langue)
         for nom, c in lots.items():

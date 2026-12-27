@@ -32,7 +32,7 @@ DOSSIER = "Brier-Labs"
 LISTES = ("newsletter", "actions", "macro")
 LANGUES = ("fr", "en")
 TEST = "test"
-ATTRIBUTS = ("LANGUE", "CONSENTEMENT")
+ATTRIBUTS = ("LANGUE", "CONSENTEMENT", "BIENVENUE")
 EXPEDITEUR = {"name": "Brier-Labs", "email": "contact@brier-labs.com"}
 PARTIES = {"sent", "queued", "in_process", "inProcess"}
 
@@ -47,6 +47,10 @@ def nom_liste(liste: str, langue: str) -> str:
 
 def nom_gabarit(langue: str) -> str:
     return f"Brier-Labs confirmation ({langue})"
+
+
+def nom_bienvenue(langue: str) -> str:
+    return f"Brier-Labs bienvenue ({langue})"
 
 
 def appel(methode: str, chemin: str, corps: dict | None = None, essais: int = 3) -> dict:
@@ -119,15 +123,16 @@ def configurer(dire=print) -> dict:
             dire(f"attribut {a} créé")
     modeles = gabarits()
     for langue in LANGUES:
-        m = c.courriel_confirmation(langue)
-        corps = {"templateName": nom_gabarit(langue), "subject": m["sujet"], "htmlContent": m["html"],
-                 "sender": EXPEDITEUR, "replyTo": EXPEDITEUR["email"], "isActive": True, "tag": "optin"}
-        if nom_gabarit(langue) in modeles:
-            appel("PUT", f"/smtp/templates/{modeles[nom_gabarit(langue)]}", corps)
-            dire(f"gabarit « {nom_gabarit(langue)} » mis à jour")
-        else:
-            modeles[nom_gabarit(langue)] = appel("POST", "/smtp/templates", corps)["id"]
-            dire(f"gabarit « {nom_gabarit(langue)} » créé")
+        for nom, m, tag in ((nom_gabarit(langue), c.courriel_confirmation(langue), "optin"),
+                            (nom_bienvenue(langue), c.courriel_bienvenue(langue), "bienvenue")):
+            corps = {"templateName": nom, "subject": m["sujet"], "htmlContent": m["html"],
+                     "sender": EXPEDITEUR, "replyTo": EXPEDITEUR["email"], "isActive": True, "tag": tag}
+            if nom in modeles:
+                appel("PUT", f"/smtp/templates/{modeles[nom]}", corps)
+                dire(f"gabarit « {nom} » mis à jour")
+            else:
+                modeles[nom] = appel("POST", "/smtp/templates", corps)["id"]
+                dire(f"gabarit « {nom} » créé")
     return {"listes": {k: v["id"] for k, v in deja.items()}, "gabarits": modeles}
 
 
