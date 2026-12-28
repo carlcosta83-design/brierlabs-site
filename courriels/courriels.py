@@ -339,17 +339,21 @@ def courriel_newsletter(edition: dict, langue: str) -> dict:
     titre = edition[f"titre_{langue}"]
     intro = edition[f"intro_{langue}"]
     sujet = titre
+    # Le courriel reste court : le titre et le « pourquoi ça compte » de chaque nouvelle (format 2), ou le début du
+    # résumé (éditions plus anciennes) ; l'histoire du jour, les images et les graphiques sont sur le site.
     histoires = "".join(
         f'<tr><td style="padding:12px 0;border-top:1px solid {FILET}">'
         + para(e(n[f"titre_{langue}"]), 16, ENCRE, "0 0 4px", True)
-        + para(e(couper(n.get(f"resume_{langue}", ""), 320)), 14, GRIS, "0")
+        + para(e(couper(n.get(f"pourquoi_{langue}") or n.get(f"resume_{langue}", ""), 260)), 14, GRIS, "0")
         + "</td></tr>" for n in edition.get("nouvelles", [])[:6])
-    lien = {"en": "Read the full newsletter, with sectors and sources", "fr": "Lire la newsletter complète, avec les secteurs et les sources"}[langue]
+    lien = {"en": "Read the full edition: the story, charts and sector calls",
+            "fr": "Lire l’édition complète : l’histoire, les graphiques et les prévisions"}[langue]
+    adresse = f"{SITE}/newsletter.html?edition={edition.get('date', '')}"
     avert = {"en": "Written by an AI from the news it cites. Hypotheses for research, not investment advice.",
              "fr": "Rédigée par une IA à partir des nouvelles qu’elle cite. Hypothèses de recherche, pas des conseils d’investissement."}[langue]
     blocs = [para(e(intro)), f'<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">{histoires}</table>',
-             bouton(lien, f"{SITE}/newsletter.html")]
-    texte = [titre, "", intro, ""] + [f"- {n[f'titre_{langue}']}" for n in edition.get("nouvelles", [])[:6]] + ["", f"{SITE}/newsletter.html", "", avert]
+             bouton(lien, adresse)]
+    texte = [titre, "", intro, ""] + [f"- {n[f'titre_{langue}']}" for n in edition.get("nouvelles", [])[:6]] + ["", adresse, "", avert]
     return {"sujet": sujet, "html": page(langue, "newsletter", titre, intro[:140], blocs, avert),
             "texte": texte_brut(texte, langue, "newsletter"), "apercu": intro[:140]}
 

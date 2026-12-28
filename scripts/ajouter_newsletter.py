@@ -48,11 +48,32 @@ def pourquoi_pas_une_seance(j):
     return None
 
 CLES_EDITION = {"date", "horizon", "titre_fr", "titre_en", "intro_fr", "intro_en",
-                "nouvelles", "a_surveiller_fr", "a_surveiller_en", "redige_par", "pilote"}
-CLES_NOUVELLE = {"titre_fr", "titre_en", "resume_fr", "resume_en", "sources", "impacts"}
+                "nouvelles", "a_surveiller_fr", "a_surveiller_en", "redige_par", "pilote", "format"}
+CLES_NOUVELLE = {"titre_fr", "titre_en", "resume_fr", "resume_en", "sources", "impacts",
+                 "pourquoi_fr", "pourquoi_en", "contexte_fr", "contexte_en", "image", "graphique"}
 CLES_IMPACT = {"etf", "direction", "raison_fr", "raison_en"}
+CLES_IMAGE = {"url", "page", "auteur", "licence", "alt_fr", "alt_en"}
+CLES_GRAPHIQUE = {"serie", "jours", "titre_fr", "titre_en", "note_fr", "note_en"}
 
-LONGUEURS = {"titre": 140, "intro": 600, "resume": 900, "raison": 400, "surveiller": 220}
+LONGUEURS = {"titre": 140, "intro": 600, "resume": 900, "raison": 400, "surveiller": 220,
+             "pourquoi": 450, "contexte": 2600, "alt": 200, "graphique": 90, "note": 220}
+
+# Format 2 (déc. 2026) : chaque nouvelle a son « pourquoi ça compte », la première
+# (l'histoire du jour) a aussi son contexte ; images et graphiques facultatifs.
+# Les éditions plus anciennes (sans « format ») restent valides telles quelles.
+FORMAT_ACTUEL = 2
+
+# Images sous licence libre seulement, servies par ces hôtes (aussi autorisés
+# dans vercel.json). Jamais de photo d'agence de presse, jamais de personne.
+HOTES_IMAGES = {"upload.wikimedia.org", "images.unsplash.com", "images.pexels.com"}
+LICENCES = {"CC0", "CC BY 2.0", "CC BY 3.0", "CC BY 4.0", "CC BY-SA 2.0", "CC BY-SA 3.0", "CC BY-SA 4.0",
+            "Domaine public", "Licence Unsplash", "Licence Pexels"}
+
+# Séries de marché tirées de FRED par le pipeline (marches.py) : le graphique
+# dessine les vraies données, jamais des chiffres recopiés.
+SERIES = {"DCOILWTICO", "DCOILBRENTEU", "DHHNGSP", "DGS10", "DGS2", "DFF",
+          "SP500", "NASDAQCOM", "VIXCLS", "DTWEXBGS", "DEXCAUS"}
+DUREES = {30, 90, 180, 365}
 
 
 class Erreurs(list):
@@ -81,6 +102,8 @@ def texte(err, ou, obj, champ, limite):
 def verifier_style(err, lieu, v, limite):
     if len(v) > limite:
         err.ajouter(lieu, f"trop long ({len(v)} caractères, maximum {limite})")
+    if "\n" in v and not lieu.split(".")[-1].startswith("contexte_"):
+        err.ajouter(lieu, "contient un retour à la ligne : seul le contexte peut avoir des paragraphes")
     if "—" in v:
         err.ajouter(lieu, "contient un tiret long « — » : le site n'en utilise pas, "
                           "remplace-le par une virgule, deux-points ou un point")
@@ -128,6 +151,9 @@ def valider_edition(e, ou="edition"):
         err.ajouter(f"{ou}.redige_par", "manquant (ex. « Claude (Anthropic) »)")
     if "pilote" in e and not isinstance(e["pilote"], bool):
         err.ajouter(f"{ou}.pilote", "doit valoir true ou false")
+    fmt = e.get("format", 1)
+    if fmt not in (1, FORMAT_ACTUEL):
+        err.ajouter(f"{ou}.format", f"attendu : {FORMAT_ACTUEL}")
 
     sf, se = e.get("a_surveiller_fr", []), e.get("a_surveiller_en", [])
     if not isinstance(sf, list) or not isinstance(se, list):
@@ -157,6 +183,14 @@ def valider_edition(e, ou="edition"):
             err.ajouter(lieu, f"clé inconnue « {k} »")
         texte(err, lieu, n, "titre", LONGUEURS["titre"])
         texte(err, lieu, n, "resume", LONGUEURS["resume"])
+        if fmt >= 2 or "pourquoi_fr" in n or "pourquoi_en" in n:
+            texte(err, lieu, n, "pourquoi", LONGUEURS["pourquoi"])
+        if (fmt >= 2 and i == 0) or "contexte_fr" in n or "contexte_en" in n:
+            texte(err, lieu, n, "contexte", LONGUEURS["contexte"])
+        if "image" in n:
+            valider_image(err, f"{lieu}.image", n["image"])
+        if "graphique" in n:
+            valider_graphique(err, f"{lieu}.graphique", n["graphique"])
 
         src = n.get("sources")
         if not isinstance(src, list) or not (1 <= len(src) <= 5):
@@ -193,6 +227,40 @@ def valider_edition(e, ou="edition"):
                 err.ajouter(f"{ml}.direction", "attendu : hausse, baisse ou incertain")
             texte(err, ml, m, "raison", LONGUEURS["raison"])
     return err
+
+
+def valider_image(err, ou, im):
+    if not isinstance(im, dict):
+        err.ajouter(ou, "doit être un objet")
+        return
+    for k in set(im) - CLES_IMAGE:
+        err.ajouter(ou, f"clé inconnue « {k} »")
+    url = im.get("url")
+    hote = re.match(r"https://([^/\s\"<>]+)/[^\s\"<>]+$", url) if isinstance(url, str) else None
+    if not hote or hote.group(1) not in HOTES_IMAGES:
+        err.ajouter(f"{ou}.url", f"une image en https:// sur {', '.join(sorted(HOTES_IMAGES))} (licence libre seulement)")
+    if not isinstance(im.get("page"), str) or not re.fullmatch(r"https://[^\s\"<>]+", im["page"]):
+        err.ajouter(f"{ou}.page", "la page de l'image (où se lisent l'auteur et la licence), en https://")
+    if im.get("licence") not in LICENCES:
+        err.ajouter(f"{ou}.licence", f"attendu l'une de : {', '.join(sorted(LICENCES))}")
+    if not isinstance(im.get("auteur"), str) or not im["auteur"].strip() or len(im["auteur"]) > 120:
+        err.ajouter(f"{ou}.auteur", "le nom de l'auteur, tel que la page le donne (120 caractères au plus)")
+    texte(err, ou, im, "alt", LONGUEURS["alt"])
+
+
+def valider_graphique(err, ou, g):
+    if not isinstance(g, dict):
+        err.ajouter(ou, "doit être un objet")
+        return
+    for k in set(g) - CLES_GRAPHIQUE:
+        err.ajouter(ou, f"clé inconnue « {k} »")
+    if g.get("serie") not in SERIES:
+        err.ajouter(f"{ou}.serie", f"attendu l'une de : {', '.join(sorted(SERIES))}")
+    if g.get("jours") not in DUREES:
+        err.ajouter(f"{ou}.jours", f"attendu l'une de : {', '.join(map(str, sorted(DUREES)))}")
+    texte(err, ou, g, "titre", LONGUEURS["graphique"])
+    if "note_fr" in g or "note_en" in g:
+        texte(err, ou, g, "note", LONGUEURS["note"])
 
 
 def lire_fichier():
