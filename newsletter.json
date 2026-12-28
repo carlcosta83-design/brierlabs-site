@@ -1,6 +1,154 @@
 {
   "editions": [
     {
+      "date": "2026-12-28",
+      "horizon": {
+        "du": "2026-12-28",
+        "au": "2026-12-28"
+      },
+      "redige_par": "Claude (Anthropic)",
+      "titre_fr": "Loi sur les puces sans signature de Trump, frappe américaine sur Cuba, pétrole tiraillé pour la dernière semaine de 2026",
+      "titre_en": "Chip bill to become law without Trump’s signature, US strike on Cuba, oil pulled both ways in the last week of 2026",
+      "intro_fr": "Quatre nouvelles pour la séance de ce lundi 28 décembre, la première de la dernière semaine de l’année, dans des volumes faibles. Vers 5 h 20, les contrats sur le S&P 500 perdaient environ 0,45 %, ceux du Nasdaq 100 0,9 % et ceux du Dow Jones 0,3 %. Jeudi, le S&P 500 avait pris 0,71 % à 7 430,93 points.",
+      "intro_en": "Four stories for the session of Monday 28 December, the first of the last week of the year, in thin volumes. Around 5:20 a.m., S&P 500 futures were down about 0.45%, Nasdaq 100 futures 0.9% and Dow Jones futures 0.3%. On Thursday, the S&P 500 gained 0.71% to 7,430.93.",
+      "nouvelles": [
+        {
+          "titre_fr": "Trump laissera la loi qui durcit l’accès de la Chine aux puces d’IA entrer en vigueur sans la signer",
+          "titre_en": "Trump will let the bill tightening China’s access to AI chips become law without signing it",
+          "resume_fr": "Dimanche, Donald Trump a annoncé qu’il laisserait entrer en vigueur sans sa signature la loi votée sans opposition par le Congrès la semaine dernière, alors qu’il avait promis trois jours plus tôt de la signer, selon Reuters. Le texte renforce les contrôles à l’exportation des puces avancées et des machines qui servent à les fabriquer, et oblige les entreprises à suivre leurs puces pour empêcher la contrebande. Trump l’a qualifié d’« inutile » et nuisible aux relations avec la Chine, qui promet des « contre-mesures résolues ». Avant l’ouverture, Micron perdait 3,4 %, Intel 2,8 % et Nvidia 2,7 %.",
+          "resume_en": "On Sunday, Donald Trump said he would let the bill passed without opposition by Congress last week become law without his signature, after pledging three days earlier to sign it, according to Reuters. The bill strengthens export controls on advanced chips and on the machines used to make them, and requires companies to track their chips to prevent smuggling. Trump called it “unnecessary” and harmful to ties with China, which vows “resolute countermeasures”. Before the open, Micron was down 3.4%, Intel 2.8% and Nvidia 2.7%.",
+          "sources": [
+            {
+              "nom": "Reuters (Yahoo Finance)",
+              "url": "https://ca.finance.yahoo.com/news/trump-wont-sign-china-ai-230140585.html"
+            },
+            {
+              "nom": "Goodreturns",
+              "url": "https://www.goodreturns.in/news/us-stock-market-weekly-outlook-dec-28-jan-1-dow-jones-nasdaq-sp-500-futures-fall-chips-wall-street-1556697.html"
+            },
+            {
+              "nom": "PiQ Markets",
+              "url": "https://piqmarkets.com/story/us-stock-futures-fall-as-cuba-strikes-and-chip-curbs-weigh"
+            }
+          ],
+          "impacts": [
+            {
+              "etf": "XLK",
+              "direction": "baisse",
+              "raison_fr": "Les fabricants de puces, très présents dans ce fonds, risquent de perdre des ventes en Chine et reculent déjà avant l’ouverture. Un rebond des valeurs de l’intelligence artificielle, achetées à bon prix, renverserait la prévision.",
+              "raison_en": "Chipmakers, heavily weighted in this fund, risk losing sales in China and are already lower before the open. A rebound in AI stocks, bought on the dip, would reverse the call."
+            },
+            {
+              "etf": "XLC",
+              "direction": "baisse",
+              "raison_fr": "Alphabet et Meta, les poids lourds de ce fonds, reculaient avant l’ouverture avec les autres valeurs de l’intelligence artificielle. Si la baisse reste limitée aux fabricants de puces, le secteur pourrait faire comme le marché.",
+              "raison_en": "Alphabet and Meta, the heavyweights of this fund, were lower before the open along with other AI stocks. If the drop stays confined to chipmakers, the sector could track the market."
+            },
+            {
+              "etf": "XLP",
+              "direction": "hausse",
+              "raison_fr": "Quand la technologie recule, les investisseurs se tournent souvent vers les entreprises d’alimentation et de produits ménagers, jugées plus sûres. Un retour rapide vers les valeurs technologiques annulerait cet effet.",
+              "raison_en": "When tech falls, investors often turn to food and household goods companies, seen as safer. A quick return to tech stocks would cancel that effect."
+            }
+          ]
+        },
+        {
+          "titre_fr": "Les États-Unis frappent un site militaire et un chantier naval à La Havane",
+          "titre_en": "The US strikes a military site and a naval shipyard in Havana",
+          "resume_fr": "Donald Trump a annoncé une « frappe de précision » contre Cuba, qui a détruit une installation militaire et un chantier naval à La Havane, selon Al Jazeera. L’opération, menée par des avions F-35 à partir de 2 h (heure de l’Est) selon CBS, visait d’après Trump le programme de drones et de missiles cubain. Deux responsables américains ont dit à CBS que l’opération était limitée et qu’aucune autre frappe n’était prévue. Cuba dénonce une violation du droit international et promet de prendre des mesures en réponse.",
+          "resume_en": "Donald Trump announced a “precision strike” against Cuba that destroyed a military facility and a naval shipyard in Havana, according to Al Jazeera. The operation, carried out by F-35 jets starting at 2 a.m. Eastern time according to CBS, targeted Cuba’s drone and missile program, according to Trump. Two US officials told CBS the operation was limited and no further strikes were planned. Cuba calls it a violation of international law and vows to take measures in response.",
+          "sources": [
+            {
+              "nom": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/28/trump-says-us-launched-strike-against-cuba"
+            },
+            {
+              "nom": "PiQ Markets",
+              "url": "https://piqmarkets.com/story/us-stock-futures-fall-as-cuba-strikes-and-chip-curbs-weigh"
+            }
+          ],
+          "impacts": [
+            {
+              "etf": "XLI",
+              "direction": "hausse",
+              "raison_fr": "Les fabricants d’armement, comme Lockheed Martin qui produit le F-35, font partie de ce fonds et profitent souvent des tensions militaires. Une crainte de représailles chinoises sur les terres rares, utiles aux industriels, pourrait renverser la prévision.",
+              "raison_en": "Defense makers, such as Lockheed Martin, which builds the F-35, are part of this fund and often benefit from military tensions. Fears of Chinese retaliation on rare earths, which industrial firms need, could reverse the call."
+            },
+            {
+              "etf": "XLU",
+              "direction": "hausse",
+              "raison_fr": "Les services publics, aux revenus stables, attirent les investisseurs prudents quand les tensions montent. Si l’opération reste ponctuelle comme l’annoncent les responsables américains, cet effet refuge pourrait vite s’effacer.",
+              "raison_en": "Utilities, with steady revenue, attract cautious investors when tensions rise. If the operation stays a one-off, as US officials say, that safe-haven effect could fade quickly."
+            }
+          ]
+        },
+        {
+          "titre_fr": "Le pétrole remonte légèrement, entre proposition de négociations avec l’Iran et attaques de pétroliers",
+          "titre_en": "Oil edges higher, between a proposal for talks with Iran and attacks on tankers",
+          "resume_fr": "Lundi matin, le Brent gagnait 0,3 % à 91,1 dollars le baril et le pétrole américain WTI 0,3 % à 81,2 dollars, après avoir reculé plus tôt, selon HDFC Sky qui cite Reuters et Oilprice.com. Le vice-président JD Vance a proposé des négociations directes avec Téhéran, qui n’a pas répondu. Des attaques contre des pétroliers près d’Oman ce week-end et les tensions entre l’Arabie saoudite et les Houthis entretiennent les craintes sur l’offre. L’Iran dit ne pas lever ses restrictions dans le détroit d’Ormuz tant que plusieurs conditions ne sont pas remplies.",
+          "resume_en": "On Monday morning, Brent was up 0.3% at $91.1 a barrel and US crude WTI 0.3% at $81.2, after dipping earlier, according to HDFC Sky, citing Reuters and Oilprice.com. Vice President JD Vance proposed direct talks with Tehran, which has not responded. Attacks on tankers near Oman over the weekend and tensions between Saudi Arabia and the Houthis keep supply worries alive. Iran says it will not lift its restrictions in the Strait of Hormuz until several conditions are met.",
+          "sources": [
+            {
+              "nom": "HDFC Sky",
+              "url": "https://hdfcsky.com/news/brent-crude-oil-price-today-december-28-2026-brent-crude-rises-0-3percent-to-91-1-as-middle-east-supply-risks-persist-despite-us-iran-diplomatic-push"
+            },
+            {
+              "nom": "AP (ClickOnDetroit)",
+              "url": "https://www.clickondetroit.com/business/2026/12/28/asian-shares-and-us-futures-slip-while-oil-prices-rise-as-a-tumultuous-year-winds-down/"
+            }
+          ],
+          "impacts": [
+            {
+              "etf": "XLE",
+              "direction": "hausse",
+              "raison_fr": "Un baril qui remonte, sur fond d’attaques de pétroliers et de frappe sur Cuba, soutient les producteurs de pétrole, peu exposés aux puces. Une réponse positive de l’Iran à l’offre de négociations ferait baisser le pétrole et renverserait la prévision.",
+              "raison_en": "A rising barrel, amid tanker attacks and the strike on Cuba, supports oil producers, who have little exposure to chips. A positive Iranian answer to the offer of talks would push oil down and reverse the call."
+            }
+          ]
+        },
+        {
+          "titre_fr": "Taux : le Trésor emprunte 139 milliards de dollars, avant le compte rendu de la Fed mercredi",
+          "titre_en": "Rates: the Treasury borrows $139 billion, ahead of the Fed minutes on Wednesday",
+          "resume_fr": "Le Trésor américain met aux enchères lundi 69 milliards de dollars d’obligations à 2 ans et 70 milliards à 5 ans, selon Investrade. La Réserve fédérale (Fed) a relevé ses taux d’un quart de point en décembre, à 4 à 4,25 %, sa deuxième hausse de 2026, et les investisseurs parient sur une nouvelle hausse le mois prochain, selon Goodreturns. Le compte rendu de la réunion de décembre sera publié mercredi 30 décembre. L’inflation préférée de la Fed atteint 3,4 %, loin de l’objectif de 2 %.",
+          "resume_en": "The US Treasury auctions $69 billion of 2-year notes and $70 billion of 5-year notes on Monday, according to Investrade. The Federal Reserve raised rates by a quarter point in December, to 4% to 4.25%, its second hike of 2026, and investors are betting on another hike next month, according to Goodreturns. The minutes of the December meeting will be released on Wednesday, December 30. The Fed’s preferred inflation gauge stands at 3.4%, far above the 2% target.",
+          "sources": [
+            {
+              "nom": "Investrade",
+              "url": "https://investrade.com/weekly-event-calendar-12-27-2026-12-31-2026/"
+            },
+            {
+              "nom": "Goodreturns",
+              "url": "https://www.goodreturns.in/news/us-stock-market-weekly-outlook-dec-28-jan-1-dow-jones-nasdaq-sp-500-futures-fall-chips-wall-street-1556697.html"
+            }
+          ],
+          "impacts": [
+            {
+              "etf": "XLRE",
+              "direction": "baisse",
+              "raison_fr": "L’immobilier coté emprunte beaucoup, et de grosses enchères peuvent pousser les taux à la hausse si la demande est faible. Une forte demande aux enchères de 13 h ferait baisser les taux et aiderait le secteur.",
+              "raison_en": "Listed real estate borrows heavily, and large auctions can push rates higher if demand is weak. Strong demand at the 1 p.m. auctions would lower rates and help the sector."
+            },
+            {
+              "etf": "XLF",
+              "direction": "incertain",
+              "raison_fr": "Des taux élevés améliorent les marges de prêt des banques, mais la hausse des tensions géopolitiques pèse souvent sur elles. Les deux effets s’équilibrent ; une forte hausse des taux longs ferait pencher vers la hausse.",
+              "raison_en": "High rates improve banks’ lending margins, but rising geopolitical tensions often weigh on them. The two effects balance out; a sharp rise in long-term rates would tilt it upward."
+            }
+          ]
+        }
+      ],
+      "a_surveiller_fr": [
+        "8 h 30 : balance commerciale des biens de novembre (estimation), selon Investrade.",
+        "10 h 30 : indice manufacturier de la Fed de Dallas pour décembre, selon Investrade.",
+        "13 h : enchères du Trésor de 69 milliards de dollars à 2 ans et 70 milliards à 5 ans, selon Investrade."
+      ],
+      "a_surveiller_en": [
+        "8:30 a.m.: advance goods trade balance for November, according to Investrade.",
+        "10:30 a.m.: Dallas Fed manufacturing index for December, according to Investrade.",
+        "1 p.m.: Treasury auctions of $69 billion in 2-year notes and $70 billion in 5-year notes, according to Investrade."
+      ]
+    },
+    {
       "date": "2026-12-24",
       "horizon": {
         "du": "2026-12-24",
