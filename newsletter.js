@@ -188,18 +188,22 @@
                       : " · from " + dateLisible(h.du, "en") + " to " + dateLisible(h.au, "en");
   }
 
-  function edition(e) {
+  /* Chaque édition a sa propre page : /newsletter/AAAA-MM-JJ (servie par api/edition.js). */
+  function pageDe(e) { return "/newsletter/" + encodeURIComponent(e.date); }
+
+  function edition(e, lienPage, sansTete) {
     var entete = bilingue(
       dateLisible(e.date, "en") + horizonTexte(e.horizon, "en"),
       dateLisible(e.date, "fr") + horizonTexte(e.horizon, "fr"));
     var v2 = (e.format || 1) >= 2;
     return '<article class="lettre" id="edition-' + echapper(e.date) + '">' +
       '<div class="record-meta">' + entete + (e.pilote ? bilingue(" · pilot issue", " · édition pilote") : "") + "</div>" +
-      '<h2 class="lettre-titre">' + texte(e, "titre") + "</h2>" +
-      (e.intro_en || e.intro_fr ? '<p class="sec-intro' + (v2 ? " nl-essentiel" : "") + '">' + texte(e, "intro") + "</p>" : "") +
+      (sansTete ? "" : '<h2 class="lettre-titre">' + texte(e, "titre") + "</h2>" +
+        (e.intro_en || e.intro_fr ? '<p class="sec-intro' + (v2 ? " nl-essentiel" : "") + '">' + texte(e, "intro") + "</p>" : "")) +
       (e.nouvelles || []).map(function (n, i) { return nouvelle(n, i, v2 && i === 0); }).join("") +
       aSurveiller(e) +
-      '<p class="lettre-sig">' + bilingue("Written by ", "Rédigée par ") + echapper(e.redige_par || "Claude (Anthropic)") + "</p>" +
+      '<p class="lettre-sig">' + bilingue("Written by ", "Rédigée par ") + echapper(e.redige_par || "Claude (Anthropic)") +
+        (lienPage ? '. <a href="' + pageDe(e) + '">' + bilingue("Link to this issue", "Lien vers cette édition") + "</a>" : "") + "</p>" +
       "</article>";
   }
 
@@ -228,14 +232,14 @@
       if (k > 0) liste.unshift(liste.splice(k, 1)[0]);
     }
 
-    var html = edition(liste[0]);
+    var html = edition(liste[0], true);
     if (liste.length > 1) {
       var anciennes = liste.slice(1, 1 + ANCIENNES_AFFICHEES);
       html += '<h3 class="corr-h">' + bilingue("Previous issues", "Éditions précédentes") + "</h3>" +
         anciennes.map(function (e) {
           return '<details class="lettre-ancienne"><summary>' +
             bilingue(dateLisible(e.date, "en"), dateLisible(e.date, "fr")) + " · " + texte(e, "titre") +
-            "</summary>" + edition(e) + "</details>";
+            "</summary>" + edition(e, true) + "</details>";
         }).join("") +
         (liste.length - 1 > ANCIENNES_AFFICHEES
           ? '<p class="corr-n">' + bilingue(
@@ -361,6 +365,11 @@
   function demarrer() {
     var zone = document.getElementById("newsletter");
     if (!zone) return;
+    if (zone.hasAttribute("data-edition")) {   // page d'une édition : le texte est déjà là
+      altLangue();
+      dessinerTout(zone);
+      return;
+    }
     /* no-cache : l'édition du matin doit apparaître dès sa publication. */
     fetch("newsletter.json", { cache: "no-cache" })
       .then(function (r) {
@@ -373,6 +382,12 @@
         message(zone, "The newsletter could not be loaded right now. Please try again in a moment.",
                       "La newsletter n’a pas pu être chargée pour l’instant. Réessaie dans un moment.");
       });
+  }
+
+  /* Sur le serveur (api/edition.js), pas de page : on prête seulement le rendu des éditions. */
+  if (typeof document === "undefined") {
+    if (typeof module !== "undefined") module.exports = { edition: edition, texte: texte, bilingue: bilingue, echapper: echapper, dateLisible: dateLisible, pageDe: pageDe };
+    return;
   }
 
   /* Changement de langue : textes de remplacement et graphiques redessinés dans la nouvelle langue. */

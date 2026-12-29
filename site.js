@@ -3,6 +3,8 @@
    1. bascule de langue FR / EN
    2. affichage de la liste des rapports (lue dans reports.js)
    3. menus déroulants (« Résultats » et ses sous-pages)
+   4. menu du téléphone, ouvert par un bouton
+   5. bandeau d'annonce : la dernière entrée de la page Mises à jour
    Tu n'as normalement jamais besoin de toucher à ce fichier.
    ========================================================================== */
 
@@ -142,9 +144,69 @@
     });
   }
 
+  /* --------------------------- menu du téléphone ------------------------- */
+  /* Sur un petit écran, la barre ne garde que le logo et un bouton « Menu » ;
+     les rubriques s'ouvrent en dessous. Sans JavaScript, elles restent
+     affichées telles quelles (la classe nav-js n'est jamais posée). */
+  function menuTelephone() {
+    var nav = document.querySelector(".nav"), menu = nav && nav.querySelector(".nav-menu");
+    if (!menu) return;
+    menu.id = menu.id || "menu-principal";
+    var bouton = document.createElement("button");
+    bouton.type = "button";
+    bouton.className = "nav-bouton";
+    bouton.setAttribute("aria-expanded", "false");
+    bouton.setAttribute("aria-controls", menu.id);
+    bouton.innerHTML = '<span class="nav-traits" aria-hidden="true"></span><span lang="en">Menu</span><span lang="fr">Menu</span>';
+    menu.parentNode.insertBefore(bouton, menu);
+    nav.classList.add("nav-js");
+    function fermer() { nav.classList.remove("ouvert"); bouton.setAttribute("aria-expanded", "false"); }
+    bouton.addEventListener("click", function (e) {
+      e.stopPropagation();
+      var ouvert = nav.classList.toggle("ouvert");
+      bouton.setAttribute("aria-expanded", ouvert ? "true" : "false");
+    });
+    document.addEventListener("click", function (e) { if (!nav.contains(e.target)) fermer(); });
+    document.addEventListener("keydown", function (e) {
+      if (e.key === "Escape" && nav.classList.contains("ouvert")) { fermer(); bouton.focus(); }
+    });
+  }
+
+  /* ----------------------------- bandeau --------------------------------- */
+  /* Le bandeau reprend la plus récente entrée de la page Mises à jour (son
+     titre et sa date), et disparaît quand elle a plus de 45 jours. Le texte
+     écrit dans la page ne sert que si cette lecture échoue. */
+  var BANDEAU_JOURS = 45;
+  function bandeau() {
+    var zone = document.querySelector(".annonce[data-auto]");
+    if (!zone || !window.fetch || !window.DOMParser) return;
+    fetch("/updates.html").then(function (r) {
+      if (!r.ok) throw new Error("HTTP " + r.status);
+      return r.text();
+    }).then(function (html) {
+      var doc = new DOMParser().parseFromString(html, "text/html");
+      var maj = doc.querySelector("article.maj[id]");
+      if (!maj) return;
+      var date = (/^\d{4}-\d{2}-\d{2}/.exec(maj.id) || [])[0];
+      if (!date) return;
+      var age = (Date.now() - Date.parse(date + "T12:00:00Z")) / 864e5;
+      if (age > BANDEAU_JOURS) { zone.hidden = true; return; }
+      function titre(l) { var h = maj.querySelector('h2[lang="' + l + '"]'); return h ? h.textContent.trim() : ""; }
+      var en = titre("en"), fr = titre("fr");
+      if (!en && !fr) return;
+      zone.querySelector("a").href = "/updates.html#" + encodeURIComponent(maj.id);
+      zone.querySelector("a").innerHTML =
+        '<span lang="en">' + echapper(dateLisible(date, "en")) + ". " + echapper(en || fr) + ". Read the update →</span>" +
+        '<span lang="fr">' + echapper(dateLisible(date, "fr")) + ". " + echapper(fr || en) + ". Lire la mise à jour →</span>";
+      zone.hidden = false;
+    }).catch(function () { /* on garde le texte écrit dans la page */ });
+  }
+
   /* ---------------------------- démarrage -------------------------------- */
   function init() {
+    menuTelephone();
     menusDeroulants();
+    bandeau();
     appliquer(langueChoisie());
     var btn = document.querySelector(".lang");
     if (btn) {

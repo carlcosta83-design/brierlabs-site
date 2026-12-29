@@ -29,5 +29,23 @@
         }
       ]
     }
-  ]
+  ],
+  "rewrites": [
+    {
+      "source": "/newsletter/:date(\\d{4}-\\d{2}-\\d{2})",
+      "destination": "/api/edition?date=:date"
+    },
+    {
+      "source": "/sitemap.xml",
+      "destination": "/api/sitemap"
+    }
+  ],
+  "functions": {
+    "api/edition.js": {
+      "includeFiles": "{newsletter.json,newsletter.html,newsletter.js}"
+    },
+    "api/sitemap.js": {
+      "includeFiles": "{newsletter.json,newsletter.html,newsletter.js}"
+    }
+  }
 }

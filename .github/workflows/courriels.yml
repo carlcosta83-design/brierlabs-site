@@ -70,6 +70,21 @@ jobs:
         if: steps.cle.outputs.ok == 'true' && (github.event_name == 'push' || inputs.action == 'configurer')
         run: python -m courriels.envoyer configurer
 
+      # Le courriel renvoie vers la page de l'édition (/newsletter/AAAA-MM-JJ) :
+      # on laisse à Vercel le temps de la mettre en ligne (4 minutes au plus).
+      - name: Attendre la page de l'édition sur le site
+        if: steps.cle.outputs.ok == 'true' && github.event_name == 'push'
+        run: |
+          JOUR=$(TZ=America/Toronto date +%F)
+          if ! grep -q "\"date\": \"$JOUR\"" newsletter.json; then echo "Pas d'édition du $JOUR : rien à attendre."; exit 0; fi
+          URL="https://brier-labs.com/newsletter/$JOUR"
+          for i in $(seq 1 24); do
+            CODE=$(curl -s -o /dev/null -w '%{http_code}' "$URL" || true)
+            if [ "$CODE" = "200" ]; then echo "En ligne : $URL"; exit 0; fi
+            sleep 10
+          done
+          echo "::notice::$URL ne répond pas encore (dernier code : $CODE) ; l'envoi continue (sans édition du jour, rien ne part)."
+
       - name: Newsletter du jour
         if: steps.cle.outputs.ok == 'true' && (github.event_name == 'push' || inputs.action == 'newsletter')
         env:

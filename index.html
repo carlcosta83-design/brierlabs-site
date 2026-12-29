@@ -53,9 +53,10 @@
   </div>
 </nav>
 
-<div class="annonce">
+<!-- Bandeau : site.js y met la plus récente entrée de updates.html (titre et date). -->
+<div class="annonce" data-auto>
   <div class="wrap">
-    <a href="updates.html#2026-11-17"><span lang="en">17 November 2026: a new version of the model, then no changes until the January review. Read the update →</span><span lang="fr">17 novembre 2026 : une nouvelle version du modèle, puis aucun changement avant le bilan de janvier. Lire la mise à jour →</span></a>
+    <a href="updates.html#2026-12-23-expert"><span lang="en">December 23, 2026. Canada Macro State: a fifth version, the expert debate. Read the update →</span><span lang="fr">23 décembre 2026. État macro du Canada : une cinquième version, le débat expert. Lire la mise à jour →</span></a>
   </div>
 </div>
 
@@ -68,6 +69,35 @@
     <p class="lede" lang="fr">Brier-Labs tient son nom du score de Brier, la mesure standard de la justesse d’une prévision. Chaque système que nous construisons est confronté à ce qui s’est réellement passé, et à l’option la plus simple : ne rien faire. Le relevé est public, y compris quand il est mauvais.</p>
   </div>
 </header>
+
+<!-- Ce qui vient de paraître : accueil.js remplace ces textes par la dernière
+     édition, la prochaine prévision et les derniers appels. Sans lecture
+     possible, ils décrivent chaque système, sans chiffre. -->
+<section class="paru" aria-labelledby="paru-titre">
+  <div class="wrap">
+    <h2 id="paru-titre"><span lang="en">Three systems, published in the open</span><span lang="fr">Trois systèmes, publiés au grand jour</span></h2>
+    <div class="paru-grille">
+      <article class="dp" data-paru="newsletter">
+        <p class="dp-k">Newsletter</p>
+        <h3 class="dp-t"><a href="newsletter.html"><span lang="en">The news that moves US sectors, every trading morning</span><span lang="fr">Les nouvelles qui font bouger les secteurs américains, chaque matin de bourse</span></a></h3>
+        <p class="dp-n"><span lang="en">Each story comes with the sectors it should move, checked against the close.</span><span lang="fr">Chaque nouvelle vient avec les secteurs qu’elle devrait faire bouger, vérifiés à la clôture.</span></p>
+        <a class="dp-l" href="newsletter.html"><span lang="en">Read the newsletter →</span><span lang="fr">Lire la newsletter →</span></a>
+      </article>
+      <article class="dp" data-paru="canada">
+        <p class="dp-k"><span lang="en">Canada Macro State</span><span lang="fr">État macro du Canada</span></p>
+        <h3 class="dp-t"><a href="canada-macro-state.html"><span lang="en">Growth, jobs, inflation and rates, forecast before each official release</span><span lang="fr">Croissance, emploi, inflation et taux, prévus avant chaque publication officielle</span></a></h3>
+        <p class="dp-n"><span lang="en">Five versions compete, and each is scored with the Brier score.</span><span lang="fr">Cinq versions s’affrontent, chacune notée avec le score de Brier.</span></p>
+        <a class="dp-l" href="canada-macro-state.html"><span lang="en">See the forecasts →</span><span lang="fr">Voir les prévisions →</span></a>
+      </article>
+      <article class="dp" data-paru="actions">
+        <p class="dp-k"><span lang="en">Daily results</span><span lang="fr">Résultats quotidiens</span></p>
+        <h3 class="dp-t"><a href="results.html"><span lang="en">30 stocks, one call each on four horizons</span><span lang="fr">30 actions, un verdict chacune sur quatre horizons</span></a></h3>
+        <p class="dp-n"><span lang="en">Made before the open and scored at the close. The record so far is just below.</span><span lang="fr">Faits avant l’ouverture et notés à la clôture. Le relevé jusqu’ici est juste en dessous.</span></p>
+        <a class="dp-l" href="results.html"><span lang="en">See today’s calls →</span><span lang="fr">Voir les appels du jour →</span></a>
+      </article>
+    </div>
+  </div>
+</section>
 
 <section class="dark">
   <div class="wrap">
@@ -220,5 +250,6 @@
 <script src="config.js"></script>
 <script src="site.js"></script>
 <script src="data.js"></script>
+<script src="accueil.js"></script>
 </body>
 </html>

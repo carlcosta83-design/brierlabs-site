@@ -348,7 +348,7 @@ def courriel_newsletter(edition: dict, langue: str) -> dict:
         + "</td></tr>" for n in edition.get("nouvelles", [])[:6])
     lien = {"en": "Read the full edition: the story, charts and sector calls",
             "fr": "Lire l’édition complète : l’histoire, les graphiques et les prévisions"}[langue]
-    adresse = f"{SITE}/newsletter.html?edition={edition.get('date', '')}"
+    adresse = f"{SITE}/newsletter/{edition.get('date', '')}"  # la page de l’édition (api/edition.js)
     avert = {"en": "Written by an AI from the news it cites. Hypotheses for research, not investment advice.",
              "fr": "Rédigée par une IA à partir des nouvelles qu’elle cite. Hypothèses de recherche, pas des conseils d’investissement."}[langue]
     blocs = [para(e(intro)), f'<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">{histoires}</table>',
