@@ -1,6 +1,167 @@
 {
   "editions": [
     {
+      "date": "2026-12-29",
+      "horizon": {
+        "du": "2026-12-29",
+        "au": "2026-12-29"
+      },
+      "redige_par": "Claude (Anthropic)",
+      "format": 2,
+      "titre_fr": "Deux pétroliers touchés près d’Ormuz font remonter le pétrole : l’énergie devrait mener une séance calme de fin d’année",
+      "titre_en": "Two tankers hit near Hormuz lift oil: energy should lead a quiet year-end session",
+      "intro_fr": "Le pétrole remonte après deux nouvelles attaques de pétroliers près d’Oman : le Brent gagnait 0,5 % à 90,56 dollars dans la nuit. Les contrats à terme sur les indices américains, qui annoncent l’ouverture, bougeaient peu. Lundi, le S&P 500 a cédé 0,16 % à 7 418,97 points, freiné par les puces et la frappe sur Cuba.",
+      "intro_en": "Oil is climbing after two more tanker attacks near Oman: Brent was up 0.5% at $90.56 overnight. US index futures, which signal the open, were little changed. On Monday, the S&P 500 slipped 0.16% to 7,418.97, held back by chipmakers and the strike on Cuba.",
+      "nouvelles": [
+        {
+          "titre_fr": "Deux pétroliers touchés près d’Oman : le Brent repasse au-dessus de 90 dollars, un appui pour les producteurs",
+          "titre_en": "Two tankers hit near Oman: Brent climbs back above $90, a boost for producers",
+          "resume_fr": "Lundi, deux pétroliers ont été touchés par des projectiles non identifiés près d’Oman, en traversant le détroit d’Ormuz, selon l’agence britannique UKMTO. Un marin a été blessé et les deux navires ont pu continuer leur route. Mardi à 1 h 05 GMT, le Brent gagnait 41 cents (0,5 %) à 90,56 dollars le baril, et le pétrole américain WTI 44 cents (0,6 %) à 80,33 dollars. Lundi, le Brent avait clôturé en baisse de 0,7 %, à 90,15 dollars. Il a pris plus de 48 % depuis le début de l’année. L’Iran refuse de négocier avec Washington tant que les sanctions et le blocus naval américain ne sont pas levés.",
+          "resume_en": "On Monday, two tankers were struck by unidentified projectiles near Oman while crossing the Strait of Hormuz, according to the UK agency UKMTO. One crew member was injured and both ships could continue. At 01:05 GMT on Tuesday, Brent was up 41 cents (0.5%) at $90.56 a barrel, and US crude WTI up 44 cents (0.6%) at $80.33. On Monday, Brent had settled down 0.7% at $90.15. It is up more than 48% this year. Iran refuses to negotiate with Washington until sanctions and the US naval blockade are lifted.",
+          "pourquoi_fr": "Un baril plus cher gonfle les revenus des producteurs de pétrole et pèse sur les entreprises qui achètent du carburant ou vendent aux ménages. Pendant la séance, il faut surveiller toute nouvelle attaque dans le détroit.",
+          "pourquoi_en": "A pricier barrel lifts oil producers’ revenue and weighs on companies that buy fuel or sell to households. During the session, watch for any new attack in the strait.",
+          "contexte_fr": "La guerre avec l’Iran a commencé le 28 février 2026. Fin mars, le détroit d’Ormuz, par où passe d’habitude environ 20 % du pétrole et du gaz naturel liquéfié mondiaux, était en pratique fermé. Le Brent et le pétrole américain avaient alors pris environ 60 % depuis le début du conflit, et l’Agence internationale de l’énergie avait annoncé la mise sur le marché record d’environ 400 millions de barils de stocks d’urgence.\n\nMi-décembre, le Brent était tombé à son plus bas niveau en quatre mois. Le 16 décembre, il a rebondi d’environ 3 % quand les Gardiens de la révolution iraniens ont affirmé que quatre pétroliers brûlaient dans le détroit et annoncé une « nouvelle phase » de contrôle de la voie maritime, ce que Reuters n’a pas pu vérifier.\n\nCe qui change aujourd’hui : les attaques continuent alors que le coussin américain s’amincit. La réserve stratégique de pétrole des États-Unis est descendue à 255,7 millions de barils, son plus bas niveau depuis le début des relevés en 1982, selon le département de l’Énergie. Et l’Iran pose désormais la levée des sanctions et du blocus comme conditions à toute négociation.",
+          "contexte_en": "The war with Iran began on February 28, 2026. By late March, the Strait of Hormuz, which usually carries about 20% of the world’s oil and liquefied natural gas, was effectively closed. Brent and US crude had then gained about 60% since the conflict began, and the International Energy Agency had announced a record release of about 400 million barrels of emergency stocks.\n\nIn mid-December, Brent fell to a four-month low. On December 16, it rebounded about 3% when Iran’s Revolutionary Guards said four tankers were on fire in the strait and declared a “new phase” of managing the waterway, which Reuters could not verify.\n\nWhat is different today: the attacks continue while the US cushion is getting thinner. The US Strategic Petroleum Reserve has fallen to 255.7 million barrels, its lowest level since records began in 1982, according to the Department of Energy. And Iran now sets the lifting of sanctions and of the blockade as conditions for any talks.",
+          "graphique": {
+            "serie": "DCOILBRENTEU",
+            "jours": 365,
+            "titre_fr": "Prix du Brent sur un an, en dollars le baril",
+            "titre_en": "Brent price over one year, in dollars a barrel",
+            "note_fr": "Mardi à 1 h 05 GMT, le Brent valait 90,56 dollars, selon Reuters.",
+            "note_en": "At 01:05 GMT on Tuesday, Brent stood at $90.56, according to Reuters."
+          },
+          "sources": [
+            {
+              "nom": "Reuters (Yahoo Finance)",
+              "url": "https://finance.yahoo.com/energy/articles/oil-edges-hormuz-attacks-stoke-014404443.html"
+            },
+            {
+              "nom": "Reuters (MarineLink)",
+              "url": "https://www.marinelink.com/news/two-tankers-hit-strait-hormuz-one-crew-545379?_fcb=1798543723"
+            },
+            {
+              "nom": "Reuters (Yahoo Finance), 31 mars 2026",
+              "url": "https://uk.finance.yahoo.com/news/iran-war-shock-drives-steepest-124200066.html"
+            },
+            {
+              "nom": "Reuters (Yahoo Finance), 17 décembre 2026",
+              "url": "https://finance.yahoo.com/energy/articles/oil-prices-rise-middle-east-012801310.html"
+            },
+            {
+              "nom": "AP (ClickOnDetroit)",
+              "url": "https://www.clickondetroit.com/business/2026/12/29/asian-shares-advance-despite-losses-in-us-technology-stocks-after-strikes-on-cuba/"
+            }
+          ],
+          "impacts": [
+            {
+              "etf": "XLE",
+              "direction": "hausse",
+              "raison_fr": "Un Brent au-dessus de 90 dollars augmente les revenus d’Exxon, Chevron et des autres producteurs de ce fonds. Un retour au calme dans le détroit ou un signe d’ouverture de l’Iran ferait retomber le pétrole et renverserait la prévision.",
+              "raison_en": "Brent above $90 lifts revenue for Exxon, Chevron and the other producers in this fund. Calm returning to the strait or a sign of openness from Iran would send oil lower and reverse the call."
+            },
+            {
+              "etf": "XLY",
+              "direction": "baisse",
+              "raison_fr": "Un carburant plus cher réduit le budget des ménages et alourdit les coûts des croisiéristes, déjà touchés par la frappe sur Cuba. Un rebond des grandes valeurs comme Amazon et Tesla pourrait masquer cet effet.",
+              "raison_en": "Pricier fuel squeezes household budgets and raises costs for cruise lines, already hit by the strike on Cuba. A rebound in heavyweights such as Amazon and Tesla could mask that effect."
+            }
+          ]
+        },
+        {
+          "titre_fr": "La loi sur les puces entre en vigueur vendredi, mais les fabricants asiatiques rebondissent mardi",
+          "titre_en": "The chip law takes effect Friday, but Asian chipmakers rebound on Tuesday",
+          "resume_fr": "La loi qui durcit l’accès de la Chine aux puces avancées et aux machines qui les fabriquent entre en vigueur vendredi, avec ou sans la signature de Donald Trump. Lundi, le Nasdaq a fini en baisse de 0,4 %, après avoir perdu 1,2 % en début de séance. Micron a cédé 1,8 % et Oracle 1,9 %, mais Nvidia a terminé stable et AMD a gagné 0,6 %. Mardi en Asie, SK Hynix montait de 2,7 %, Tokyo Electron de 1,5 % et MediaTek de 4,5 %. Le 23 décembre, deux sources ont dit à Reuters que Pékin envisageait de restreindre davantage ses exportations de terres rares, voire de les interdire.",
+          "resume_en": "The law tightening China’s access to advanced chips and the machines that make them takes effect on Friday, with or without Donald Trump’s signature. On Monday, the Nasdaq closed down 0.4%, after losing 1.2% early in the session. Micron fell 1.8% and Oracle 1.9%, but Nvidia finished flat and AMD gained 0.6%. On Tuesday in Asia, SK Hynix rose 2.7%, Tokyo Electron 1.5% and MediaTek 4.5%. On December 23, two sources told Reuters that Beijing was considering broader curbs on its rare earth exports, possibly a ban.",
+          "pourquoi_fr": "La chute des puces s’est réduite au fil de la journée de lundi, et le rebond en Asie suggère que le pire de la réaction est passé. Le risque reste une réponse chinoise sur les terres rares, que la trêve commerciale suspend jusqu’au 10 janvier.",
+          "pourquoi_en": "The chip selloff narrowed through Monday, and the rebound in Asia suggests the worst of the reaction has passed. The risk remains a Chinese response on rare earths, which the trade truce holds back until January 10.",
+          "sources": [
+            {
+              "nom": "AP (ClickOnDetroit)",
+              "url": "https://www.clickondetroit.com/business/2026/12/29/asian-shares-advance-despite-losses-in-us-technology-stocks-after-strikes-on-cuba/"
+            },
+            {
+              "nom": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-cuba-strike-143308358.html"
+            },
+            {
+              "nom": "Reuters (BNN Bloomberg)",
+              "url": "https://www.bnnbloomberg.ca/business/international/2026/12/23/china-weighs-broader-rare-earth-export-curbs-in-showdown-over-us-chip-bill-sources-say-reuters-exclusive/"
+            }
+          ],
+          "impacts": [
+            {
+              "etf": "XLK",
+              "direction": "hausse",
+              "raison_fr": "Les fabricants de puces ont effacé une bonne part de leur baisse lundi, et leurs homologues asiatiques montent mardi : un rattrapage est possible. Une annonce chinoise sur les terres rares relancerait la vente et renverserait la prévision.",
+              "raison_en": "Chipmakers erased much of their drop on Monday, and their Asian peers are rising on Tuesday: a catch-up is possible. A Chinese announcement on rare earths would revive selling and reverse the call."
+            }
+          ]
+        },
+        {
+          "titre_fr": "Cuba rompt ses relations diplomatiques avec Washington après la frappe sur La Havane, les croisiéristes exposés",
+          "titre_en": "Cuba breaks off diplomatic ties with Washington after the Havana strike, cruise lines exposed",
+          "resume_fr": "Lundi, le ministre cubain des Affaires étrangères a annoncé une « rupture » des relations diplomatiques avec les États-Unis et ordonné aux diplomates américains de quitter La Havane. Le président Miguel Díaz-Canel dit vouloir éviter l’escalade, mais promet de « répondre avec force » à toute attaque. Donald Trump a menacé d’une attaque « beaucoup plus puissante » en cas de représailles. L’agence américaine de l’aviation a fermé l’espace aérien cubain aux compagnies américaines jusqu’à lundi après-midi. Lundi, Royal Caribbean a perdu près de 4 % et les compagnies aériennes plus de 2 % en début de séance.",
+          "resume_en": "On Monday, Cuba’s foreign minister announced a “rupture” in diplomatic relations with the United States and ordered US diplomats to leave Havana. President Miguel Díaz-Canel says he wants to avoid escalation, but vows to “respond forcefully” to any attack. Donald Trump warned of a “much more powerful” attack in case of retaliation. The US aviation agency closed Cuban airspace to US airlines until Monday afternoon. On Monday, Royal Caribbean lost nearly 4% and airlines more than 2% early in the session.",
+          "pourquoi_fr": "Les croisiéristes, qui naviguent dans les Caraïbes, sont les plus exposés à une montée des tensions. Un retour au calme ou une nouvelle frappe décidera de la suite pendant la séance.",
+          "pourquoi_en": "Cruise lines, which sail the Caribbean, are the most exposed to rising tensions. A return to calm or a new strike will decide what comes next during the session.",
+          "sources": [
+            {
+              "nom": "AP (KSTP)",
+              "url": "https://kstp.com/kstp-news/top-news/cuba-orders-us-diplomats-out-of-havana-after-early-morning-attack/"
+            },
+            {
+              "nom": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-cuba-strike-143308358.html"
+            }
+          ],
+          "impacts": [
+            {
+              "etf": "XLY",
+              "direction": "baisse",
+              "raison_fr": "Carnival, Royal Caribbean et Norwegian, présents dans ce fonds, restent sous pression tant que la crise dure. Une désescalade rapide permettrait à ces valeurs de rebondir.",
+              "raison_en": "Carnival, Royal Caribbean and Norwegian, part of this fund, stay under pressure while the crisis lasts. A quick de-escalation would let these stocks rebound."
+            },
+            {
+              "etf": "XLI",
+              "direction": "incertain",
+              "raison_fr": "Les fabricants d’armement de ce fonds profitent des tensions, mais les compagnies aériennes souffrent de la fermeture de l’espace aérien et du pétrole plus cher. Les deux effets s’équilibrent.",
+              "raison_en": "Defense makers in this fund benefit from tensions, but airlines suffer from the airspace closure and pricier oil. The two effects balance out."
+            }
+          ]
+        },
+        {
+          "titre_fr": "Le taux à 10 ans reste au-dessus de 5 % à la veille du compte rendu de la Fed, ce qui pèse sur l’immobilier",
+          "titre_en": "The 10-year yield stays above 5% on the eve of the Fed minutes, weighing on real estate",
+          "resume_fr": "Le rendement de l’obligation américaine à 10 ans était de 5,03 % mardi matin, contre 5,04 % jeudi soir. La Réserve fédérale (Fed) a relevé ses taux en décembre et signalé d’autres hausses possibles l’an prochain. Wall Street attend une nouvelle hausse en janvier. Le compte rendu de la réunion de décembre paraît mercredi. Les employeurs ont supprimé 6 000 emplois en novembre.",
+          "resume_en": "The yield on the 10-year US Treasury was 5.03% on Tuesday morning, down from 5.04% late Thursday. The Federal Reserve raised rates in December and signaled more hikes are possible next year. Wall Street expects another hike in January. The minutes of the December meeting come out on Wednesday. Employers cut 6,000 jobs in November.",
+          "pourquoi_fr": "Des taux au-dessus de 5 % rendent l’emprunt plus cher pour les sociétés immobilières et les services publics, et rendent leurs dividendes moins attrayants. Les investisseurs devraient rester prudents avant le compte rendu de mercredi.",
+          "pourquoi_en": "Yields above 5% make borrowing costlier for real estate companies and utilities, and make their dividends less attractive. Investors should stay cautious ahead of Wednesday’s minutes.",
+          "sources": [
+            {
+              "nom": "AP (ClickOnDetroit)",
+              "url": "https://www.clickondetroit.com/business/2026/12/29/asian-shares-advance-despite-losses-in-us-technology-stocks-after-strikes-on-cuba/"
+            }
+          ],
+          "impacts": [
+            {
+              "etf": "XLRE",
+              "direction": "baisse",
+              "raison_fr": "Les sociétés immobilières empruntent beaucoup et souffrent quand le taux à 10 ans reste au-dessus de 5 %. Une baisse nette des taux pendant la séance renverserait la prévision.",
+              "raison_en": "Real estate companies borrow heavily and suffer when the 10-year yield stays above 5%. A clear drop in yields during the session would reverse the call."
+            },
+            {
+              "etf": "XLU",
+              "direction": "baisse",
+              "raison_fr": "Les services publics, achetés pour leurs dividendes, perdent de l’attrait face à des obligations qui rapportent plus de 5 %. Une fuite vers la sécurité en cas d’escalade avec Cuba pourrait les soutenir.",
+              "raison_en": "Utilities, bought for their dividends, lose appeal against bonds yielding more than 5%. A flight to safety if tensions with Cuba escalate could support them."
+            }
+          ]
+        }
+      ],
+      "a_surveiller_fr": [],
+      "a_surveiller_en": []
+    },
+    {
       "date": "2026-12-28",
       "horizon": {
         "du": "2026-12-28",
