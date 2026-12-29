@@ -140,7 +140,7 @@ def test_newsletter_courte_avec_lien_vers_l_edition():
                              {"titre_fr": "N2", "titre_en": "N2", "resume_fr": "Ancien format.", "resume_en": "Old format."}]}
     for langue in ("fr", "en"):
         m = c.courriel_newsletter(edition, langue)
-        assert "newsletter.html?edition=2026-12-28" in m["html"] and "newsletter.html?edition=2026-12-28" in m["texte"]
+        assert "/newsletter/2026-12-28" in m["html"] and "/newsletter/2026-12-28" in m["texte"]
         assert ("Ce qui compte." if langue == "fr" else "What matters.") in m["html"]
         assert ("Ancien format." if langue == "fr" else "Old format.") in m["html"]  # sans « pourquoi », le résumé
         assert ("Long résumé" if langue == "fr" else "Long summary") not in m["html"]
