@@ -66,6 +66,54 @@
 <section class="section-tight">
   <div class="wrap"><div class="narrow">
 
+    <article class="maj" id="2026-12-30-modele-11">
+      <div class="record-meta"><span lang="en">30 December 2026</span><span lang="fr">30 décembre 2026</span></div>
+      <h2 lang="en">Canada Macro State: a version 1.1 of the model, tested in the background until June</h2>
+      <h2 lang="fr">État macro du Canada : une version 1.1 du modèle, en essai jusqu’en juin</h2>
+      <p lang="en">Version 1.0 of the econometric model, frozen on 17 December, stays the “model alone” shown on this site. From the next release, a version 1.1 also records its forecast the evening before, scored the same way. It is not shown on the Canada page, and the AI versions do not see it.</p>
+      <p lang="fr">La version 1.0 du modèle économétrique, figée le 17 décembre, reste le « modèle seul » affiché sur le site. Dès la prochaine publication, une version 1.1 enregistre aussi sa prévision la veille au soir, notée de la même façon. Elle n’est pas affichée sur la page du Canada, et les versions IA ne la voient pas.</p>
+      <h3 lang="en">What it adds</h3>
+      <h3 lang="fr">Ce qu’elle ajoute</h3>
+      <ul lang="en">
+        <li>Unemployment: new US jobless claims, published every Thursday.</li>
+        <li>Inflation: US inflation for the same month, published a few days before Canada’s, and US gasoline prices.</li>
+        <li>GDP: Statistics Canada’s advance estimate, published a month before the official figure (80 of them since 2020).</li>
+        <li>Bank of Canada: the 3-month Treasury bill rate against the policy rate, what markets expect over the next three months.</li>
+      </ul>
+      <ul lang="fr">
+        <li>Emploi : les nouvelles demandes d’assurance chômage américaines, publiées chaque jeudi.</li>
+        <li>Inflation : l’inflation américaine du même mois, publiée quelques jours avant celle du Canada, et le prix de l’essence aux États-Unis.</li>
+        <li>PIB : l’estimation avancée de Statistique Canada, publiée un mois avant le chiffre officiel (80 depuis 2020).</li>
+        <li>Banque du Canada : le taux des bons du Trésor à 3 mois par rapport au taux directeur, ce que le marché attend pour les trois prochains mois.</li>
+      </ul>
+      <h3 lang="en">How it was tested</h3>
+      <h3 lang="fr">Comment elle a été testée</h3>
+      <p lang="en">The new signals and the test were written down before the first calculation, and nothing was changed after seeing a result. Every release since 2012 (2014 for the Bank of Canada) was replayed, the model learning each time only from what was published before. Average Brier score, version 1.0 then 1.1 (lower is better):</p>
+      <p lang="fr">Les nouveaux signaux et le test ont été écrits avant le premier calcul, et rien n’a été changé après avoir vu un résultat. Chaque publication depuis 2012 (2014 pour la Banque du Canada) a été rejouée, le modèle n’apprenant chaque fois que de ce qui était publié avant. Score de Brier moyen, version 1.0 puis 1.1 (plus bas = mieux) :</p>
+      <ul lang="en">
+        <li>Bank of Canada: 0.24 then 0.16 over 2014-2022, and 0.48 then 0.34 over 2023-2026.</li>
+        <li>Inflation: 0.49 then 0.40 over 2012-2022, and 0.46 then 0.41 over 2023-2026.</li>
+        <li>GDP: 0.39 then 0.38 over 2012-2022, and 0.52 then 0.50 over 2023-2026.</li>
+        <li>Unemployment: 0.59 then 0.58 over 2012-2022, and 0.71 then 0.70 over 2023-2026.</li>
+      </ul>
+      <ul lang="fr">
+        <li>Banque du Canada : 0,24 puis 0,16 sur 2014-2022, et 0,48 puis 0,34 sur 2023-2026.</li>
+        <li>Inflation : 0,49 puis 0,40 sur 2012-2022, et 0,46 puis 0,41 sur 2023-2026.</li>
+        <li>PIB : 0,39 puis 0,38 sur 2012-2022, et 0,52 puis 0,50 sur 2023-2026.</li>
+        <li>Chômage : 0,59 puis 0,58 sur 2012-2022, et 0,71 puis 0,70 sur 2023-2026.</li>
+      </ul>
+      <p lang="en">The gains are large for the Bank of Canada and inflation, small for GDP (the advance estimate only exists since 2020) and almost nil for unemployment. Over 2023-2026, both versions do slightly worse on unemployment than the simple benchmark (0.685): the monthly survey is noisy, and this stays our weakest question. As before, the past is replayed with today’s revised figures, not the first published ones.</p>
+      <p lang="fr">Les gains sont nets pour la Banque du Canada et l’inflation, faibles pour le PIB (l’estimation avancée n’existe que depuis 2020) et presque nuls pour le chômage. Sur 2023-2026, les deux versions font même un peu moins bien que le repère simple pour le chômage (0,685) : l’enquête mensuelle est bruitée, et cette question reste notre point faible. Comme avant, le passé est rejoué avec les chiffres révisés d’aujourd’hui, pas les premiers publiés.</p>
+      <h3 lang="en">At the six-month review</h3>
+      <h3 lang="fr">Au bilan à six mois</h3>
+      <p lang="en">In June 2027, version 1.1 replaces version 1.0, question by question, only if it does better over 2012-2022, over 2023-2026 and on its live forecasts. Its live results will be published either way.</p>
+      <p lang="fr">En juin 2027, la version 1.1 ne remplace la version 1.0, question par question, que si elle fait mieux sur 2012-2022, sur 2023-2026 et sur ses prévisions en direct. Ses résultats en direct seront publiés dans tous les cas.</p>
+      <p class="maj-liens">
+        <a href="canada-macro-state.html"><span lang="en">Canada Macro State →</span><span lang="fr">État macro du Canada →</span></a>
+        <a href="updates.html#2026-12-17-canada"><span lang="en">The rules of 17 December →</span><span lang="fr">Les règles du 17 décembre →</span></a>
+      </p>
+    </article>
+
     <article class="maj" id="2026-12-23-expert">
       <div class="record-meta"><span lang="en">23 December 2026</span><span lang="fr">23 décembre 2026</span></div>
       <h2 lang="en">Canada Macro State: a fifth version, the expert debate</h2>
