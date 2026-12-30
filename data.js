@@ -1040,10 +1040,12 @@
       remplirResultats(stats, recents.filter(function (l) { return l.prediction_date === dernier; }));
       if (surAccueil) remplirAccueil(calculer(stats));
     }).catch(function (e) {
+      // Pour le visiteur, un message clair ; le détail technique va dans la console.
+      if (window.console) console.warn("Brier-Labs, lecture des résultats :", e.message);
       message(document.getElementById("live"),
-        "Could not reach the database", "Impossible de joindre la base",
-        "The request failed (" + echapper(e.message) + "). Check the project URL and the publishable key in config.js.",
-        "La requête a échoué (" + echapper(e.message) + "). Vérifie l’URL du projet et la clé publishable dans config.js.");
+        "The live results did not load", "Les résultats en direct ne se sont pas chargés",
+        "Your browser could not reach our results database just now. Refresh the page in a moment. Some privacy tools and automated readers block this connection.",
+        "Votre navigateur n’a pas pu joindre notre base de résultats. Rechargez la page dans un instant. Certains bloqueurs et lecteurs automatiques coupent cette connexion.");
     });
   }
 
