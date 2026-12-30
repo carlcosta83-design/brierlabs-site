@@ -1,6 +1,189 @@
 {
   "editions": [
     {
+      "date": "2026-12-30",
+      "horizon": {
+        "du": "2026-12-30",
+        "au": "2026-12-30"
+      },
+      "redige_par": "Claude (Anthropic)",
+      "format": 2,
+      "titre_fr": "Le compte rendu de la Fed, à 14 h, décidera du sort des taux à 10 ans au-dessus de 5 % : l’immobilier et l’énergie partent à la peine",
+      "titre_en": "The Fed minutes at 2 p.m. will set the course for 10-year yields above 5%: real estate and energy start on the back foot",
+      "intro_fr": "La séance tournera autour du compte rendu de la réunion de décembre de la Fed, publié à 14 h. Le taux à 10 ans a fini mardi à 5,06 %, après un pic à 5,10 %. Le Brent recule de 1,4 % à 88,15 dollars malgré des attaques des Houthis contre l’Arabie saoudite, freiné par une forte hausse des stocks américains.",
+      "intro_en": "The session will turn on the minutes of the Fed’s December meeting, out at 2 p.m. The 10-year yield ended Tuesday at 5.06%, after touching 5.10%. Brent is down 1.4% at $88.15 despite Houthi attacks on Saudi Arabia, held back by a large build in US stocks.",
+      "nouvelles": [
+        {
+          "titre_fr": "La Fed publie à 14 h le compte rendu de sa hausse de décembre : un ton ferme pousserait encore les taux vers le haut",
+          "titre_en": "The Fed releases the minutes of its December hike at 2 p.m.: a firm tone would push yields higher still",
+          "resume_fr": "La Réserve fédérale (Fed) publie à 14 h le compte rendu de sa réunion des 8 et 9 décembre. Ce jour-là, elle a relevé son taux directeur d’un quart de point, à 4,00 %-4,25 %, à l’unanimité, et signalé d’autres hausses en 2027. Les investisseurs y chercheront combien de responsables veulent monter encore les taux dès janvier. Mardi, le rendement de l’obligation à 10 ans a fini à 5,06 %, contre 5,04 % la veille, après un passage à 5,10 %, son plus haut en près de quatre semaines. Le S&P 500 a cédé 0,3 %, à 7 393,40 points. Mercredi matin, les contrats à terme sur les indices américains, qui annoncent l’ouverture, montaient légèrement.",
+          "resume_en": "The Federal Reserve (Fed) releases the minutes of its December 8-9 meeting at 2 p.m. At that meeting, it raised its policy rate by a quarter point, to 4.00%-4.25%, unanimously, and signaled more hikes in 2027. Investors will look for how many officials want to raise rates again as soon as January. On Tuesday, the 10-year Treasury yield ended at 5.06%, up from 5.04%, after touching 5.10%, its highest in nearly four weeks. The S&P 500 fell 0.3% to 7,393.40. On Wednesday morning, US index futures, which signal the open, edged higher.",
+          "pourquoi_fr": "Un compte rendu ferme ferait monter les taux, ce qui pèse sur l’immobilier et les services publics, qui empruntent beaucoup, mais aide les marges des banques. Il faut surveiller le taux à 10 ans juste après 14 h.",
+          "pourquoi_en": "Firm minutes would lift yields, which weighs on real estate and utilities, both heavy borrowers, but helps bank margins. Watch the 10-year yield right after 2 p.m.",
+          "contexte_fr": "Après deux baisses de taux en 2024 et 2025, la Fed a changé de cap en 2026 face à l’inflation. Elle a relevé ses taux d’un quart de point en septembre, a fait une pause en octobre, puis a de nouveau monté son taux de 0,25 point le 9 décembre, à 4,00 %-4,25 %. En octobre, l’indice des prix PCE, la mesure d’inflation préférée de la Fed, était en hausse de 3,8 % sur un an.\n\nLe 9 décembre, la médiane des prévisions des responsables annonçait au moins deux nouvelles hausses en 2027, alors qu’en septembre elle prévoyait des taux stables jusqu’à fin 2027. Le président de la Fed, Kevin Warsh, a jugé l’inflation « trop élevée ». Le 8 décembre, les contrats à terme donnaient 67 % de chances d’une hausse supplémentaire à la réunion des 26 et 27 janvier.\n\nCe qui change aujourd’hui : le taux à 10 ans s’est installé au-dessus de 5 %, alors qu’il était passé sous ce seuil le jour de la décision. Dans le même temps, l’emploi faiblit : les employeurs ont supprimé 6 000 postes en novembre. Le compte rendu dira si ce ralentissement inquiète une partie des responsables.",
+          "contexte_en": "After two rate cuts in 2024 and 2025, the Fed changed course in 2026 to fight inflation. It raised rates by a quarter point in September, paused in October, then raised its rate by 0.25 point again on December 9, to 4.00%-4.25%. In October, the PCE price index, the Fed’s preferred inflation gauge, was up 3.8% from a year earlier.\n\nOn December 9, officials’ median projection pointed to at least two more hikes in 2027, while in September it had shown rates on hold through the end of 2027. Fed Chair Kevin Warsh called inflation “too high.” On December 8, futures put the chance of another hike at the January 26-27 meeting at 67%.\n\nWhat is different today: the 10-year yield has settled above 5%, after slipping below that level on the day of the decision. At the same time, hiring is weakening: employers cut 6,000 jobs in November. The minutes will show whether that slowdown worries some officials.",
+          "image": {
+            "url": "https://images.unsplash.com/photo-1633059050703-0f1b50828402?fm=jpg&q=70&w=1600&auto=format&fit=crop",
+            "page": "https://unsplash.com/photos/a-large-building-with-columns-and-a-flag-on-the-corner-Skfy8ljB7X4",
+            "auteur": "Joshua Woroniecki",
+            "licence": "Licence Unsplash",
+            "alt_fr": "La façade à colonnes de la Banque fédérale de réserve de Chicago, avec un drapeau à l’angle.",
+            "alt_en": "The columned facade of the Federal Reserve Bank of Chicago, with a flag on the corner."
+          },
+          "graphique": {
+            "serie": "DGS10",
+            "jours": 365,
+            "titre_fr": "Rendement de l’obligation américaine à 10 ans sur un an, en %",
+            "titre_en": "US 10-year Treasury yield over one year, in %",
+            "note_fr": "Mardi, le taux à 10 ans a fini à 5,06 %, selon l’AP.",
+            "note_en": "On Tuesday, the 10-year yield ended at 5.06%, according to AP."
+          },
+          "sources": [
+            {
+              "nom": "Réserve fédérale, calendrier de décembre",
+              "url": "https://www.federalreserve.gov/newsevents/2026-december.htm"
+            },
+            {
+              "nom": "AP (Pittsburgh Post-Gazette)",
+              "url": "https://www.post-gazette.com/business/economy/stock-markets-today-december-29-2026-V27NEM334B3E5T2WCBUPFT24R4/"
+            },
+            {
+              "nom": "Yahoo Finance, 9 décembre 2026",
+              "url": "https://finance.yahoo.com/economy/policy/articles/december-fed-meeting-live-updates-215311811.html"
+            },
+            {
+              "nom": "Reuters (Red Lake Nation News), 9 décembre 2026",
+              "url": "https://www.redlakenationnews.com/story/2026/12/10/news/fed-raises-rates-sees-more-hikes-coming-warsh-says-inflation-is-too-high/144629.html"
+            },
+            {
+              "nom": "AP (KSAT)",
+              "url": "https://www.ksat.com/business/2026/12/30/asian-shares-are-mixed-after-a-pullback-in-major-tech-stocks-drags-wall-st-lower/"
+            }
+          ],
+          "impacts": [
+            {
+              "etf": "XLRE",
+              "direction": "baisse",
+              "raison_fr": "Les sociétés immobilières empruntent beaucoup et souffrent quand le taux à 10 ans dépasse 5 %. Un compte rendu plus prudent que prévu sur les hausses de janvier ferait baisser les taux et renverserait la prévision.",
+              "raison_en": "Real estate companies borrow heavily and suffer when the 10-year yield is above 5%. Minutes more cautious than expected about a January hike would pull yields down and reverse the call."
+            },
+            {
+              "etf": "XLF",
+              "direction": "hausse",
+              "raison_fr": "Des taux plus hauts augmentent l’écart entre ce que les banques paient sur les dépôts et ce qu’elles gagnent sur les prêts. Des inquiétudes sur l’emploi dans le compte rendu feraient craindre plus de défauts de crédit et pourraient renverser la prévision.",
+              "raison_en": "Higher rates widen the gap between what banks pay on deposits and what they earn on loans. Job worries in the minutes would raise fears of more loan defaults and could reverse the call."
+            },
+            {
+              "etf": "XLU",
+              "direction": "baisse",
+              "raison_fr": "Les services publics, achetés pour leurs dividendes, perdent de l’attrait face à des obligations à plus de 5 %. Une fuite vers les valeurs sûres en cas de nouvelle tension au Moyen-Orient pourrait les soutenir.",
+              "raison_en": "Utilities, bought for their dividends, lose appeal against bonds yielding more than 5%. A flight to safety on new Middle East tension could support them."
+            }
+          ]
+        },
+        {
+          "titre_fr": "Le Brent recule de 1,4 % malgré les attaques des Houthis en Arabie saoudite, freiné par la hausse des stocks américains",
+          "titre_en": "Brent falls 1.4% despite Houthi attacks in Saudi Arabia, held back by rising US stocks",
+          "resume_fr": "Mercredi à 7 h 20 GMT, le Brent perdait 1,22 dollar (1,4 %), à 88,15 dollars le baril, et le pétrole américain WTI 97 cents (1,2 %), à 77,96 dollars. Selon des sources du secteur citant l’American Petroleum Institute, les stocks de brut américains ont augmenté de 8,5 millions de barils la semaine terminée le 25 décembre. Mardi soir, les Houthis du Yémen ont dit avoir attaqué des installations énergétiques dans le sud de l’Arabie saoudite et une station de pompage d’Aramco près de Yanbu, son grand port d’exportation sur la mer Rouge. Riyad n’a pas confirmé. Les Houthis ont aussi appelé à évacuer sept ports saoudiens.",
+          "resume_en": "At 07:20 GMT on Wednesday, Brent was down $1.22 (1.4%) at $88.15 a barrel, and US crude WTI down 97 cents (1.2%) at $77.96. Industry sources citing American Petroleum Institute data said US crude stocks rose 8.5 million barrels in the week to December 25. On Tuesday night, Yemen’s Houthis said they attacked energy sites in southern Saudi Arabia and an Aramco pumping station near Yanbu, its main Red Sea export port. Riyadh did not confirm. The Houthis also called for the evacuation of seven Saudi ports.",
+          "pourquoi_fr": "Le marché fait passer l’abondance de brut aux États-Unis avant la menace sur l’offre saoudienne, ce qui pèse sur les producteurs. Le chiffre officiel des stocks, publié à 10 h 30, confirmera ou non la hausse annoncée.",
+          "pourquoi_en": "The market is putting ample US crude ahead of the threat to Saudi supply, which weighs on producers. The official stock data at 10:30 a.m. will confirm the reported build or not.",
+          "sources": [
+            {
+              "nom": "Reuters (Yahoo Finance)",
+              "url": "https://finance.yahoo.com/markets/commodities/articles/oil-falls-more-1-us-044059177.html"
+            },
+            {
+              "nom": "Reuters (Yahoo News)",
+              "url": "https://www.yahoo.com/news/world/articles/yemens-houthis-attacked-energy-facilities-233925557.html"
+            },
+            {
+              "nom": "EIA, calendrier du rapport hebdomadaire",
+              "url": "https://www.eia.gov/petroleum/supply/weekly/schedule.php"
+            }
+          ],
+          "impacts": [
+            {
+              "etf": "XLE",
+              "direction": "baisse",
+              "raison_fr": "Un baril en baisse réduit les revenus d’Exxon, de Chevron et des autres producteurs de ce fonds. Une attaque confirmée contre les exportations saoudiennes ou des stocks officiels en baisse à 10 h 30 renverserait la prévision.",
+              "raison_en": "A cheaper barrel cuts revenue for Exxon, Chevron and the other producers in this fund. A confirmed hit on Saudi exports or official stocks falling at 10:30 a.m. would reverse the call."
+            }
+          ]
+        },
+        {
+          "titre_fr": "Les fabricants de puces restent sous pression avant la loi de vendredi et le retrait de CXMT de la liste noire du Pentagone",
+          "titre_en": "Chipmakers stay under pressure ahead of Friday’s law and CXMT’s removal from the Pentagon blacklist",
+          "resume_fr": "Mardi, Micron a perdu 4,5 %, AMD et Intel 1,5 % et 1,6 %, et Nvidia 1,2 %. Le Nasdaq a cédé 0,6 %, à 24 936,33 points. La loi qui restreint davantage l’accès de la Chine aux puces avancées et aux machines qui les fabriquent entre en vigueur vendredi. Lundi, le Pentagone a retiré CXMT, premier fabricant chinois de mémoire DRAM, de sa liste des entreprises militaires chinoises, en citant une décision de justice. Mercredi en Asie, SK Hynix reculait de 2,9 % et Samsung Electronics de 2,8 %.",
+          "resume_en": "On Tuesday, Micron lost 4.5%, AMD and Intel 1.5% and 1.6%, and Nvidia 1.2%. The Nasdaq fell 0.6% to 24,936.33. The law further restricting China’s access to advanced chips and chipmaking machines takes effect on Friday. On Monday, the Pentagon removed CXMT, China’s largest DRAM memory maker, from its list of Chinese military companies, citing a court ruling. On Wednesday in Asia, SK Hynix fell 2.9% and Samsung Electronics 2.8%.",
+          "pourquoi_fr": "Un concurrent chinois moins entravé menace les prix de la mémoire, au détriment de Micron. Les grandes valeurs technologiques chutent depuis deux séances : un rebond technique reste possible.",
+          "pourquoi_en": "A less restricted Chinese rival threatens memory prices, at Micron’s expense. Big tech stocks have fallen for two sessions: a technical rebound remains possible.",
+          "sources": [
+            {
+              "nom": "AP (Pittsburgh Post-Gazette)",
+              "url": "https://www.post-gazette.com/business/economy/stock-markets-today-december-29-2026-V27NEM334B3E5T2WCBUPFT24R4/"
+            },
+            {
+              "nom": "AP (KSAT)",
+              "url": "https://www.ksat.com/business/2026/12/30/asian-shares-are-mixed-after-a-pullback-in-major-tech-stocks-drags-wall-st-lower/"
+            },
+            {
+              "nom": "Reuters (Yahoo News)",
+              "url": "https://www.yahoo.com/news/politics/articles/us-removes-cxmt-pentagons-list-152355213.html"
+            }
+          ],
+          "impacts": [
+            {
+              "etf": "XLK",
+              "direction": "baisse",
+              "raison_fr": "Les fabricants de mémoire reculent encore en Asie mercredi, et la loi de vendredi pèse sur les ventes en Chine. Un rachat de fin d’année sur les grandes valeurs, après deux jours de baisse, renverserait la prévision.",
+              "raison_en": "Memory makers are falling again in Asia on Wednesday, and Friday’s law weighs on sales to China. Year-end buying of the big names, after two down days, would reverse the call."
+            },
+            {
+              "etf": "XLC",
+              "direction": "baisse",
+              "raison_fr": "Alphabet a perdu 1,6 % et Netflix 2,4 % mardi, dans le même repli des valeurs chères. Des taux en baisse après 14 h aideraient ces valeurs de croissance.",
+              "raison_en": "Alphabet lost 1.6% and Netflix 2.4% on Tuesday, in the same pullback in pricey stocks. Lower yields after 2 p.m. would help these growth stocks."
+            }
+          ]
+        },
+        {
+          "titre_fr": "Les valeurs du voyage reculent encore après la frappe américaine sur Cuba",
+          "titre_en": "Travel stocks slip again after the US strike on Cuba",
+          "resume_fr": "Mardi, les compagnies aériennes, les croisiéristes et des sites de voyage ont de nouveau baissé, au lendemain de la frappe américaine sur un chantier naval de La Havane. Norwegian Cruise Line a perdu 1,6 % et American Airlines 0,7 %. Donald Trump affirme que le programme de missiles et de drones visé menaçait directement les États-Unis, sans fournir de preuve. Cuba a rompu ses relations diplomatiques avec Washington lundi.",
+          "resume_en": "On Tuesday, airlines, cruise operators and some travel sites fell again, a day after the US strike on a naval shipyard in Havana. Norwegian Cruise Line lost 1.6% and American Airlines 0.7%. Donald Trump says the targeted missile and drone program posed a direct threat to the United States, without providing evidence. Cuba broke off diplomatic ties with Washington on Monday.",
+          "pourquoi_fr": "Les croisières dans les Caraïbes restent exposées tant que la crise dure. Toute nouvelle frappe ou riposte cubaine pèserait encore sur ces valeurs pendant la séance.",
+          "pourquoi_en": "Caribbean cruises stay exposed while the crisis lasts. Any new strike or Cuban response would weigh further on these stocks during the session.",
+          "sources": [
+            {
+              "nom": "AP (Pittsburgh Post-Gazette)",
+              "url": "https://www.post-gazette.com/business/economy/stock-markets-today-december-29-2026-V27NEM334B3E5T2WCBUPFT24R4/"
+            },
+            {
+              "nom": "AP (KSAT)",
+              "url": "https://www.ksat.com/business/2026/12/30/asian-shares-are-mixed-after-a-pullback-in-major-tech-stocks-drags-wall-st-lower/"
+            }
+          ],
+          "impacts": [
+            {
+              "etf": "XLY",
+              "direction": "baisse",
+              "raison_fr": "Les croisiéristes de ce fonds restent sous pression avec la crise cubaine, et des taux plus hauts pèsent sur les achats des ménages. Un rebond d’Amazon ou de Tesla pourrait masquer cet effet.",
+              "raison_en": "Cruise lines in this fund stay under pressure with the Cuba crisis, and higher rates weigh on household spending. A rebound in Amazon or Tesla could mask that effect."
+            }
+          ]
+        }
+      ],
+      "a_surveiller_fr": [
+        "10 h 30 : stocks hebdomadaires de pétrole de l’EIA, pour la semaine terminée le 25 décembre.",
+        "14 h : compte rendu de la réunion de la Fed des 8 et 9 décembre."
+      ],
+      "a_surveiller_en": [
+        "10:30 a.m.: EIA weekly petroleum stocks, for the week ending December 25.",
+        "2 p.m.: minutes of the Fed’s December 8-9 meeting."
+      ]
+    },
+    {
       "date": "2026-12-29",
       "horizon": {
         "du": "2026-12-29",
