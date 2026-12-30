@@ -9,7 +9,7 @@ const { lireEditions } = require("./edition");
 const SITE = "https://brier-labs.com";
 const PAGES = [
   ["/", "1.0"], ["/canada-macro-state.html", "0.9"], ["/results.html", "0.9"], ["/newsletter.html", "0.8"],
-  ["/macro-map.html", "0.7"], ["/research.html", "0.7"], ["/method.html", "0.6"], ["/updates.html", "0.6"],
+  ["/macro-map.html", "0.7"], ["/crash-risk.html", "0.8"], ["/research.html", "0.7"], ["/method.html", "0.6"], ["/updates.html", "0.6"],
   ["/about.html", "0.5"], ["/privacy.html", "0.2"]
 ];
 

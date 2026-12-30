@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Mesure d'audience : Cloudflare Web Analytics, sans témoins ni pistage -->
+  <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "521688329879493ba2ddab41b5371e63"}'></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Crash risk: nine warning signs, updated every day — Brier-Labs</title>
+<meta name="description" content="Is the US stock market at risk of a crash? The Buffett indicator, Tobin’s Q, the yield curve, the Sahm rule, credit spreads, the VIX and financial stress, each against its own history, from public data updated every weekday.">
+<link rel="canonical" href="https://brier-labs.com/crash-risk.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Brier-Labs">
+<meta property="og:title" content="Crash risk: nine warning signs, updated every day">
+<meta property="og:description" content="Is the US stock market at risk of a crash? The Buffett indicator, Tobin’s Q, the yield curve, the Sahm rule, credit spreads, the VIX and financial stress, each against its own history, from public data updated every weekday.">
+<meta property="og:url" content="https://brier-labs.com/crash-risk.html">
+<meta property="og:image" content="https://brier-labs.com/og-brier-labs.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=IBM+Plex+Sans:wght@400;450;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+
+<nav class="nav">
+  <div class="wrap nav-in">
+    <a class="nav-logo" href="index.html"><img src="logo-wordmark.png" alt="Brier-Labs"></a>
+    <div class="nav-menu">
+      <a href="index.html"><span lang="en">Home</span><span lang="fr">Accueil</span></a>
+      <div class="nav-groupe">
+        <button class="nav-deroule" type="button" aria-expanded="false" aria-controls="sous-resultats"><span lang="en">Results</span><span lang="fr">Résultats</span><span class="nav-fleche" aria-hidden="true">▾</span></button>
+        <div class="nav-sous" id="sous-resultats" hidden>
+          <a href="results.html"><span lang="en">Daily results</span><span lang="fr">Résultats quotidiens</span></a>
+          <a href="method.html"><span lang="en">Method</span><span lang="fr">Méthode</span></a>
+        </div>
+      </div>
+      <div class="nav-groupe">
+        <button class="nav-deroule on" type="button" aria-expanded="false" aria-controls="sous-recherche"><span lang="en">Research</span><span lang="fr">Recherche</span><span class="nav-fleche" aria-hidden="true">▾</span></button>
+        <div class="nav-sous" id="sous-recherche" hidden>
+          <a href="research.html"><span lang="en">Research notes</span><span lang="fr">Notes de recherche</span></a>
+          <a href="macro-map.html"><span lang="en">Macro map</span><span lang="fr">Carte macro</span></a>
+          <a href="crash-risk.html" class="on" aria-current="page"><span lang="en">Crash risk</span><span lang="fr">Risque de krach</span></a>
+          <a href="canada-macro-state.html"><span lang="en">Canada Macro State</span><span lang="fr">État macro du Canada</span></a>
+        </div>
+      </div>
+      <a href="newsletter.html"><span lang="en">Newsletter</span><span lang="fr">Newsletter</span></a>
+      <a href="updates.html"><span lang="en">Updates</span><span lang="fr">Mises à jour</span></a>
+      <a href="about.html"><span lang="en">About</span><span lang="fr">À propos</span></a>
+      <button class="lang" type="button">FR</button>
+    </div>
+  </div>
+</nav>
+<header class="page-head">
+  <div class="wrap">
+    <p class="eyebrow"><span lang="en">Research</span><span lang="fr">Recherche</span></p>
+    <h1 lang="en">Crash risk: nine warning signs</h1>
+    <h1 lang="fr">Risque de krach : neuf signaux d’alerte</h1>
+    <p class="lede" lang="en">No indicator can tell when a crash will happen. These nine answer three different questions about the US market: are stocks expensive, is a recession coming, and are markets under stress right now. Each is shown against its own history, from public data updated every weekday.</p>
+    <p class="lede" lang="fr">Aucun indicateur ne peut dire quand un krach arrivera. Ces neuf-là répondent à trois questions différentes sur le marché américain : les actions sont-elles chères, une récession approche-t-elle, et les marchés sont-ils sous tension en ce moment. Chacun est comparé à sa propre histoire, à partir de données publiques mises à jour chaque jour de semaine.</p>
+  </div>
+</header>
+
+<section class="section-tight kr-resume-zone">
+  <div class="wrap">
+    <h2 lang="en">Today</h2>
+    <h2 lang="fr">Aujourd’hui</h2>
+    <div id="kr-resume" aria-live="polite"><p class="kr-attente"><span lang="en">Loading the latest data…</span><span lang="fr">Chargement des dernières données…</span></p></div>
+    <p class="kr-lire" lang="en"><strong>How to read this page.</strong> Valuations say how much there is to lose and what returns to expect over a decade, not when prices turn. Recession signals have warned before most recessions, but each has also given false alarms. Stress gauges move with the market: they confirm trouble more than they predict it. Grey bands on the charts are US recessions. This is research, not investment advice.</p>
+    <p class="kr-lire" lang="fr"><strong>Comment lire cette page.</strong> Les mesures de valorisation disent combien il y a à perdre et quel rendement attendre sur une décennie, pas quand les prix se retournent. Les signaux de récession ont prévenu avant la plupart des récessions, mais chacun a aussi donné de fausses alertes. Les jauges de stress bougent avec le marché : elles confirment les difficultés plus qu’elles ne les annoncent. Les bandes grises des graphiques sont les récessions américaines. Ceci est de la recherche, pas un conseil en investissement.</p>
+  </div>
+</section>
+
+<section class="section kr-famille">
+  <div class="wrap"><div class="narrow-large">
+    <h2 lang="en">Are stocks expensive?</h2>
+    <h2 lang="fr">Les actions sont-elles chères ?</h2>
+    <p class="sec-intro" lang="en">Two ways of comparing the price of the whole US market with something real: the size of the economy, and what it would cost to rebuild the companies.</p>
+    <p class="sec-intro" lang="fr">Deux façons de comparer le prix de tout le marché américain à quelque chose de concret : la taille de l’économie, et ce que coûterait la reconstruction des sociétés.</p>
+      <article class="kr-ind" id="buffett">
+        <h3><span lang="en">Buffett indicator</span><span lang="fr">Indicateur de Buffett</span></h3>
+        <p class="kr-tete" id="buffett-v"><span class="kr-attente"><span lang="en">Loading…</span><span lang="fr">Chargement…</span></span></p>
+        <figure class="kr-graph"><div class="kr-graph-zone"></div></figure>
+        <p lang="en"><strong>What it measures.</strong> The market value of US companies divided by the size of the US economy (GDP). In 2001, Warren Buffett called this ratio “probably the best single measure of where valuations stand at any given moment”. We use the Federal Reserve’s measure of the market value of US non-financial companies, which also counts some unlisted companies, so its level differs from other versions: what matters is the comparison with its own history.</p>
+        <p lang="fr"><strong>Ce qu’il mesure.</strong> La valeur boursière des sociétés américaines divisée par la taille de l’économie américaine (le PIB). En 2001, Warren Buffett a qualifié ce ratio de « probablement la meilleure mesure unique de l’état des valorisations à un moment donné ». Nous utilisons la mesure de la Réserve fédérale de la valeur boursière des sociétés non financières américaines, qui compte aussi des sociétés non cotées : son niveau diffère d’autres versions, et c’est la comparaison avec sa propre histoire qui compte.</p>
+        <p lang="en"><strong>What it has and hasn’t told us.</strong> It peaked at about 160% in early 2000, before US stocks lost about half their value, and fell to about 70% at the low of early 2009. But it has stayed above its 2000 peak in almost every quarter since 2020 while stocks kept rising: a high reading can last for years. Buffett himself said the ratio has limitations; one often cited is that US companies earn a growing share of their profits abroad, which US GDP does not count.</p>
+        <p lang="fr"><strong>Ce qu’il a dit, et pas dit.</strong> Il a culminé vers 160 % au début de 2000, avant que les actions américaines perdent environ la moitié de leur valeur, puis est tombé vers 70 % au creux du début de 2009. Mais il est resté au-dessus de son sommet de 2000 presque chaque trimestre depuis 2020, pendant que les actions continuaient de monter : une lecture élevée peut durer des années. Buffett lui-même reconnaissait des limites au ratio ; l’une des plus citées est que les sociétés américaines font une part croissante de leurs profits à l’étranger, que le PIB américain ne compte pas.</p>
+        <p class="kr-sources"><span lang="en">Sources:</span><span lang="fr">Sources :</span> <a href="https://money.cnn.com/magazines/fortune/fortune_archive/2001/12/10/314691/" target="_blank" rel="noopener">Buffett and Loomis, Fortune, 10 Dec. 2001</a>, <a href="https://fred.stlouisfed.org/series/NCBEILQ027S" target="_blank" rel="noopener">FRED NCBEILQ027S</a>, <a href="https://fred.stlouisfed.org/series/GDP" target="_blank" rel="noopener">FRED GDP</a>, <a href="https://fred.stlouisfed.org/series/SP500" target="_blank" rel="noopener">FRED SP500</a></p>
+      </article>
+      <article class="kr-ind" id="q">
+        <h3><span lang="en">Tobin’s Q</span><span lang="fr">Q de Tobin</span></h3>
+        <p class="kr-tete" id="q-v"><span class="kr-attente"><span lang="en">Loading…</span><span lang="fr">Chargement…</span></span></p>
+        <figure class="kr-graph"><div class="kr-graph-zone"></div></figure>
+        <p lang="en"><strong>What it measures.</strong> The market value of US non-financial companies divided by what it would cost to replace their assets (their net worth at replacement cost), both from the Federal Reserve’s financial accounts. Above 1, the market pays more for companies than it would cost to rebuild them.</p>
+        <p lang="fr"><strong>Ce qu’il mesure.</strong> La valeur boursière des sociétés non financières américaines divisée par ce que coûterait le remplacement de leurs actifs (leur valeur nette au coût de remplacement), les deux tirées des comptes financiers de la Réserve fédérale. Au-dessus de 1, le marché paie les sociétés plus cher que ce que coûterait les reconstruire.</p>
+        <p lang="en"><strong>What it has and hasn’t told us.</strong> It tells the same story as the Buffett indicator from another angle, and it has the same weakness on timing. Assets that are hard to measure, such as software, patents and brands, are only partly counted in net worth, which may push the ratio up over time.</p>
+        <p lang="fr"><strong>Ce qu’il a dit, et pas dit.</strong> Il raconte la même histoire que l’indicateur de Buffett, sous un autre angle, avec la même faiblesse pour le moment des retournements. Les actifs difficiles à mesurer, comme les logiciels, les brevets et les marques, ne sont qu’en partie comptés dans la valeur nette, ce qui peut faire monter le ratio avec le temps.</p>
+        <p class="kr-sources"><span lang="en">Sources:</span><span lang="fr">Sources :</span> <a href="https://fred.stlouisfed.org/series/NCBEILQ027S" target="_blank" rel="noopener">FRED NCBEILQ027S</a>, <a href="https://fred.stlouisfed.org/series/TNWMVBSNNCB" target="_blank" rel="noopener">FRED TNWMVBSNNCB</a></p>
+      </article>
+  </div></div>
+</section>
+
+<section class="section band kr-famille">
+  <div class="wrap"><div class="narrow-large">
+    <h2 lang="en">Is a recession coming?</h2>
+    <h2 lang="fr">Une récession approche-t-elle ?</h2>
+    <p class="sec-intro" lang="en">The deepest market falls have usually come with recessions. These three signals have warned before most of them, and each has also given false alarms.</p>
+    <p class="sec-intro" lang="fr">Les plus fortes baisses du marché sont généralement venues avec des récessions. Ces trois signaux ont prévenu avant la plupart d’entre elles, et chacun a aussi donné de fausses alertes.</p>
+      <article class="kr-ind" id="courbe">
+        <h3><span lang="en">Yield curve</span><span lang="fr">Courbe des taux</span></h3>
+        <p class="kr-tete" id="courbe-v"><span class="kr-attente"><span lang="en">Loading…</span><span lang="fr">Chargement…</span></span></p>
+        <figure class="kr-graph"><div class="kr-graph-zone"></div></figure>
+        <p lang="en"><strong>What it measures.</strong> Normally, lending to the US government for 10 years pays more than lending for 3 months. When the 10-year rate falls below the 3-month rate, the curve is “inverted”: markets expect interest rates, and often growth, to fall.</p>
+        <p lang="fr"><strong>Ce qu’il mesure.</strong> Normalement, prêter à l’État américain pour 10 ans rapporte plus que prêter pour 3 mois. Quand le taux à 10 ans passe sous le taux à 3 mois, la courbe est « inversée » : les marchés s’attendent à une baisse des taux, et souvent de la croissance.</p>
+        <p lang="en"><strong>What it has and hasn’t told us.</strong> According to the St. Louis Fed, an inverted 10-year minus 3-month curve has preceded each US recession since the 1950s; the San Francisco Fed counts all ten recessions since 1955. The lead time varies, often around a year. It also gives false alarms, and the line above says whether the latest inversion has been followed by a recession.</p>
+        <p lang="fr"><strong>Ce qu’il a dit, et pas dit.</strong> Selon la Fed de St. Louis, une courbe 10 ans moins 3 mois inversée a précédé chaque récession américaine depuis les années 1950 ; la Fed de San Francisco compte les dix récessions depuis 1955. Le délai varie, souvent autour d’un an. Elle donne aussi de fausses alertes, et la ligne ci-dessus dit si la dernière inversion a été suivie d’une récession.</p>
+        <p class="kr-sources"><span lang="en">Sources:</span><span lang="fr">Sources :</span> <a href="https://www.stlouisfed.org/on-the-economy/2023/sep/what-probability-recession-message-yield-spreads" target="_blank" rel="noopener">St. Louis Fed, 2023</a>, <a href="https://www.frbsf.org/research-and-insights/publications/economic-letter/2022/05/current-recession-risk-according-to-yield-curve" target="_blank" rel="noopener">San Francisco Fed, 2022</a>, <a href="https://fred.stlouisfed.org/series/T10Y3M" target="_blank" rel="noopener">FRED T10Y3M</a></p>
+      </article>
+      <article class="kr-ind" id="nyfed">
+        <h3><span lang="en">Recession probability from the New York Fed</span><span lang="fr">Probabilité de récession selon la Fed de New York</span></h3>
+        <p class="kr-tete" id="nyfed-v"><span class="kr-attente"><span lang="en">Loading…</span><span lang="fr">Chargement…</span></span></p>
+        <figure class="kr-graph"><div class="kr-graph-zone"></div></figure>
+        <p lang="en"><strong>What it measures.</strong> The New York Fed turns the slope of the yield curve into a probability that the US is in recession twelve months later. The dashed part of the line covers the months still ahead, up to the month the latest reading is about.</p>
+        <p lang="fr"><strong>Ce qu’il mesure.</strong> La Fed de New York traduit la pente de la courbe des taux en probabilité que les États-Unis soient en récession douze mois plus tard. La partie en tirets couvre les mois encore à venir, jusqu’au mois visé par la dernière lecture.</p>
+        <p lang="en"><strong>What it has and hasn’t told us.</strong> It is a direct reading of the yield curve, so it shares its record, false alarms included. We show it because it is a published probability, the kind of forecast this site scores, rather than a signal to interpret.</p>
+        <p lang="fr"><strong>Ce qu’il a dit, et pas dit.</strong> C’est une lecture directe de la courbe des taux : elle partage donc son bilan, fausses alertes comprises. Nous la montrons parce que c’est une probabilité publiée, le genre de prévision que ce site note, plutôt qu’un signal à interpréter.</p>
+        <p class="kr-sources"><span lang="en">Sources:</span><span lang="fr">Sources :</span> <a href="https://www.newyorkfed.org/research/capital_markets/ycfaq" target="_blank" rel="noopener">New York Fed, The Yield Curve as a Leading Indicator</a></p>
+      </article>
+      <article class="kr-ind" id="sahm">
+        <h3><span lang="en">Sahm rule</span><span lang="fr">Règle de Sahm</span></h3>
+        <p class="kr-tete" id="sahm-v"><span class="kr-attente"><span lang="en">Loading…</span><span lang="fr">Chargement…</span></span></p>
+        <figure class="kr-graph"><div class="kr-graph-zone"></div></figure>
+        <p lang="en"><strong>What it measures.</strong> Created by economist Claudia Sahm, it signals the start of a recession when the three-month average of the US unemployment rate rises 0.50 point or more above its lowest three-month average of the previous twelve months.</p>
+        <p lang="fr"><strong>Ce qu’il mesure.</strong> Créée par l’économiste Claudia Sahm, elle signale le début d’une récession quand la moyenne sur trois mois du taux de chômage américain dépasse de 0,50 point ou plus sa plus basse moyenne sur trois mois des douze mois précédents.</p>
+        <p lang="en"><strong>What it has and hasn’t told us.</strong> In all nine recessions since 1960, it triggered by the fourth month, according to the US Congressional Research Service: it confirms a recession more than it predicts one. It triggered without a recession in November 1976, and again in July 2024, at 0.53.</p>
+        <p lang="fr"><strong>Ce qu’il a dit, et pas dit.</strong> Lors des neuf récessions depuis 1960, elle s’est déclenchée au plus tard le quatrième mois, selon le Congressional Research Service américain : elle confirme une récession plus qu’elle ne l’annonce. Elle s’est déclenchée sans récession en novembre 1976, puis en juillet 2024, à 0,53.</p>
+        <p class="kr-sources"><span lang="en">Sources:</span><span lang="fr">Sources :</span> <a href="https://www.everycrsreport.com/reports/IN12410.html" target="_blank" rel="noopener">Congressional Research Service, 2024</a>, <a href="https://fred.stlouisfed.org/series/SAHMREALTIME" target="_blank" rel="noopener">FRED SAHMREALTIME</a>, <a href="https://fred.stlouisfed.org/series/USREC" target="_blank" rel="noopener">FRED USREC</a></p>
+      </article>
+  </div></div>
+</section>
+
+<section class="section kr-famille">
+  <div class="wrap"><div class="narrow-large">
+    <h2 lang="en">Are markets under stress right now?</h2>
+    <h2 lang="fr">Les marchés sont-ils sous tension en ce moment ?</h2>
+    <p class="sec-intro" lang="en">These move with the market, day by day. They rarely warn in advance, but a sharp rise is often the first sign that a fall is turning into a crisis.</p>
+    <p class="sec-intro" lang="fr">Ceux-ci bougent avec le marché, jour après jour. Ils préviennent rarement à l’avance, mais une forte hausse est souvent le premier signe qu’une baisse tourne à la crise.</p>
+      <article class="kr-ind" id="credit">
+        <h3><span lang="en">Corporate bond spread</span><span lang="fr">Écart des obligations de sociétés</span></h3>
+        <p class="kr-tete" id="credit-v"><span class="kr-attente"><span lang="en">Loading…</span><span lang="fr">Chargement…</span></span></p>
+        <figure class="kr-graph"><div class="kr-graph-zone"></div></figure>
+        <p lang="en"><strong>What it measures.</strong> The extra yield that companies rated Baa, the lowest grade still called “investment grade”, pay over the US government to borrow for about ten years. It widens when lenders fear defaults.</p>
+        <p lang="fr"><strong>Ce qu’il mesure.</strong> Le rendement supplémentaire que paient les sociétés notées Baa, la plus basse note encore dite « de qualité », par rapport à l’État américain pour emprunter sur une dizaine d’années. Il s’élargit quand les prêteurs craignent des défauts.</p>
+        <p lang="en"><strong>What it has and hasn’t told us.</strong> It widened sharply in the 2008 crisis and in March 2020. A narrow spread means lenders are relaxed, which is also when they take the most risk.</p>
+        <p lang="fr"><strong>Ce qu’il a dit, et pas dit.</strong> Il s’est fortement élargi pendant la crise de 2008 et en mars 2020. Un écart étroit veut dire des prêteurs détendus, ce qui est aussi le moment où ils prennent le plus de risques.</p>
+        <p class="kr-sources"><span lang="en">Sources:</span><span lang="fr">Sources :</span> <a href="https://fred.stlouisfed.org/series/BAA10Y" target="_blank" rel="noopener">FRED BAA10Y</a></p>
+      </article>
+      <article class="kr-ind" id="vix">
+        <h3><span lang="en">VIX, the “fear index”</span><span lang="fr">VIX, l’« indice de la peur »</span></h3>
+        <p class="kr-tete" id="vix-v"><span class="kr-attente"><span lang="en">Loading…</span><span lang="fr">Chargement…</span></span></p>
+        <figure class="kr-graph"><div class="kr-graph-zone"></div></figure>
+        <p lang="en"><strong>What it measures.</strong> The swing in the S&P 500 that investors expect over the next 30 days, read from option prices.</p>
+        <p lang="fr"><strong>Ce qu’il mesure.</strong> L’ampleur des variations du S&P 500 que les investisseurs attendent sur les 30 prochains jours, tirée du prix des options.</p>
+        <p lang="en"><strong>What it has and hasn’t told us.</strong> It jumps during sell-offs rather than before them. A low reading means calm, not safety: it was low just before several sudden falls.</p>
+        <p lang="fr"><strong>Ce qu’il a dit, et pas dit.</strong> Il bondit pendant les ventes paniques plutôt qu’avant. Une lecture basse veut dire le calme, pas la sécurité : il était bas juste avant plusieurs chutes soudaines.</p>
+        <p class="kr-sources"><span lang="en">Sources:</span><span lang="fr">Sources :</span> <a href="https://fred.stlouisfed.org/series/VIXCLS" target="_blank" rel="noopener">FRED VIXCLS</a></p>
+      </article>
+      <article class="kr-ind" id="stress">
+        <h3><span lang="en">Financial stress index</span><span lang="fr">Indice de stress financier</span></h3>
+        <p class="kr-tete" id="stress-v"><span class="kr-attente"><span lang="en">Loading…</span><span lang="fr">Chargement…</span></span></p>
+        <figure class="kr-graph"><div class="kr-graph-zone"></div></figure>
+        <p lang="en"><strong>What it measures.</strong> Built by the St. Louis Fed from 18 weekly market series: interest rates, yield spreads and other indicators. Its average since late 1993 is set at zero, which stands for normal conditions; above zero means above-average stress.</p>
+        <p lang="fr"><strong>Ce qu’il mesure.</strong> Construit par la Fed de St. Louis à partir de 18 séries de marché hebdomadaires : taux d’intérêt, écarts de rendement et autres indicateurs. Sa moyenne depuis la fin de 1993 est fixée à zéro, ce qui représente des conditions normales ; au-dessus de zéro, le stress est supérieur à la normale.</p>
+        <p lang="en"><strong>What it has and hasn’t told us.</strong> It sums up many gauges in one number, which makes it steadier than any one of them, but like them it rises with trouble rather than ahead of it.</p>
+        <p lang="fr"><strong>Ce qu’il a dit, et pas dit.</strong> Il résume beaucoup de jauges en un seul chiffre, ce qui le rend plus stable que chacune d’elles, mais comme elles il monte avec les difficultés plutôt qu’avant.</p>
+        <p class="kr-sources"><span lang="en">Sources:</span><span lang="fr">Sources :</span> <a href="https://fred.stlouisfed.org/series/STLFSI4" target="_blank" rel="noopener">FRED STLFSI4</a></p>
+      </article>
+  </div></div>
+</section>
+
+<section class="section band kr-famille">
+  <div class="wrap"><div class="narrow-large">
+    <h2 lang="en">How far has the market fallen?</h2>
+    <h2 lang="fr">De combien le marché a-t-il baissé ?</h2>
+      <article class="kr-ind" id="recul">
+        <h3><span lang="en">S&amp;P 500 below its record</span><span lang="fr">S&amp;P 500 sous son record</span></h3>
+        <p class="kr-tete" id="recul-v"><span class="kr-attente"><span lang="en">Loading…</span><span lang="fr">Chargement…</span></span></p>
+        <figure class="kr-graph"><div class="kr-graph-zone"></div></figure>
+        <p lang="en"><strong>What it measures.</strong> How far the S&P 500 is below its highest close so far. By convention, a fall of 10% is a “correction” and a fall of 20% a “bear market”.</p>
+        <p lang="fr"><strong>Ce qu’il mesure.</strong> L’écart entre le S&P 500 et sa plus haute clôture jusqu’ici. Par convention, une baisse de 10 % est une « correction » et une baisse de 20 %, un « marché baissier ».</p>
+        <p lang="en"><strong>What it has and hasn’t told us.</strong> This one does not predict: it measures the damage already done. FRED only provides the last ten years of the S&P 500, so the record is the highest close within that window.</p>
+        <p lang="fr"><strong>Ce qu’il a dit, et pas dit.</strong> Celui-ci ne prévoit rien : il mesure les dégâts déjà faits. FRED ne fournit que les dix dernières années du S&P 500 : le record est donc la plus haute clôture sur cette période.</p>
+        <p class="kr-sources"><span lang="en">Sources:</span><span lang="fr">Sources :</span> <a href="https://fred.stlouisfed.org/series/SP500" target="_blank" rel="noopener">FRED SP500</a></p>
+      </article>
+  </div></div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-top">
+      <img src="logo-wordmark-white.png" alt="Brier-Labs">
+      <div class="foot-links">
+        <a href="index.html"><span lang="en">Home</span><span lang="fr">Accueil</span></a>
+        <a href="results.html"><span lang="en">Results</span><span lang="fr">Résultats</span></a>
+        <a href="method.html"><span lang="en">Method</span><span lang="fr">Méthode</span></a>
+        <a href="research.html"><span lang="en">Research</span><span lang="fr">Recherche</span></a>
+        <a href="macro-map.html"><span lang="en">Macro map</span><span lang="fr">Carte macro</span></a>
+        <a href="crash-risk.html"><span lang="en">Crash risk</span><span lang="fr">Risque de krach</span></a>
+        <a href="canada-macro-state.html"><span lang="en">Canada Macro State</span><span lang="fr">État macro du Canada</span></a>
+        <a href="newsletter.html"><span lang="en">Newsletter</span><span lang="fr">Newsletter</span></a>
+        <a href="updates.html"><span lang="en">Updates</span><span lang="fr">Mises à jour</span></a>
+        <a href="about.html"><span lang="en">About</span><span lang="fr">À propos</span></a>
+      </div>
+    </div>
+    <p class="disclaimer" lang="en">Brier-Labs produces automated analysis of publicly available information. It is a research and analysis project, not investment advice, and nothing here is a recommendation to buy or sell any security. Past accuracy does not predict future accuracy. © 2026 Brier-Labs, Montréal.</p>
+    <p class="disclaimer" lang="fr">Brier-Labs produit une analyse automatisée d’informations publiquement disponibles. Il s’agit d’un projet de recherche et d’analyse, non d’un conseil en investissement, et rien ici ne constitue une recommandation d’achat ou de vente. La justesse passée ne préjuge pas de la justesse future. © 2026 Brier-Labs, Montréal.</p>
+  </div>
+</footer>
+
+<script src="config.js"></script>
+<script src="site.js"></script>
+<script src="risque.js"></script>
+</body>
+</html>
