@@ -1,6 +1,161 @@
 {
   "editions": [
     {
+      "date": "2026-12-31",
+      "horizon": {
+        "du": "2026-12-31",
+        "au": "2026-12-31"
+      },
+      "redige_par": "Claude (Anthropic)",
+      "format": 2,
+      "titre_fr": "Le pétrole bondit de plus de 4 % sur la menace de frappes contre l’Iran : l’énergie en tête, les secteurs sensibles aux taux à la peine",
+      "titre_en": "Oil jumps more than 4% on the threat of new US strikes on Iran: energy leads, rate-sensitive sectors lag",
+      "intro_fr": "La dernière séance de 2026 s’ouvre sur un baril de Brent en hausse de 4,3 %, à 87,96 dollars, après un article du New York Times selon lequel Donald Trump envisage de reprendre des frappes majeures contre l’Iran. Le S&P 500 a reculé trois jours de suite, jusqu’à 7 331,44 points, et le taux à 10 ans reste à 5,07 % après un compte rendu de la Fed qui annonce d’autres hausses de taux.",
+      "intro_en": "The last session of 2026 opens with Brent crude up 4.3% at $87.96, after a New York Times report that Donald Trump is weighing a return to major strikes on Iran. The S&P 500 has fallen three days in a row, to 7,331.44, and the 10-year yield stands at 5.07% after Fed minutes that point to more rate hikes.",
+      "nouvelles": [
+        {
+          "titre_fr": "Le Brent gagne 4,3 % : Washington envisage de frapper l’Iran et les Houthis visent l’Arabie saoudite, au profit des producteurs",
+          "titre_en": "Brent gains 4.3% as Washington weighs new strikes on Iran and the Houthis target Saudi Arabia, a boost for producers",
+          "resume_fr": "Jeudi à 7 h 33 GMT, le Brent gagnait 3,64 dollars (4,3 %), à 87,96 dollars le baril, et le pétrole américain WTI 3,50 dollars (4,6 %), à 79,86 dollars. Les deux avaient perdu environ 3 % mercredi. Le New York Times rapporte, en citant des responsables américains et israéliens, que Donald Trump envisage sérieusement de reprendre des frappes majeures contre l’Iran, sans décision finale. Les Houthis du Yémen disent intensifier leurs attaques contre des installations énergétiques saoudiennes, dont une station de pompage d’Aramco à l’est de Yanbu, sur la mer Rouge. Jeudi, Riyad a lancé une alerte après une menace contre la tour Al Majdoul, puis l’a levée dix minutes plus tard. Le pétrole se dirige vers sa plus forte hausse annuelle depuis 2021.",
+          "resume_en": "At 07:33 GMT on Thursday, Brent was up $3.64 (4.3%) at $87.96 a barrel, and US crude WTI up $3.50 (4.6%) at $79.86. Both had lost about 3% on Wednesday. The New York Times reports, citing US and Israeli officials, that Donald Trump is seriously weighing a return to major strikes on Iran, with no final decision. Yemen’s Houthis say they are stepping up attacks on Saudi energy sites, including an Aramco pumping station east of Yanbu, on the Red Sea. On Thursday, Riyadh issued an alert after a threat against Al Majdoul Tower, then lifted it 10 minutes later. Oil is heading for its biggest annual gain since 2021.",
+          "pourquoi_fr": "Un baril plus cher gonfle les revenus des producteurs, mais renchérit le carburant des compagnies aériennes et pèse sur le budget des ménages. Il pousse aussi l’inflation, donc les taux. Il faut surveiller toute annonce de la Maison-Blanche sur l’Iran pendant la séance.",
+          "pourquoi_en": "A pricier barrel lifts producers’ revenue, but raises fuel costs for airlines and squeezes household budgets. It also feeds inflation, and so yields. Watch for any White House statement on Iran during the session.",
+          "contexte_fr": "Les États-Unis et Israël ont lancé la guerre contre l’Iran le 28 février 2026, par une campagne aérienne qui a tué une grande partie des dirigeants iraniens. Avant l’attaque, le Brent valait environ 72 dollars. Un cessez-le-feu fragile est entré en vigueur au printemps. Donald Trump a envisagé plusieurs fois cette année de reprendre les frappes, puis y a renoncé.\n\nLe conflit s’est déplacé en mer. En décembre, des drones et des missiles iraniens ont touché jusqu’à cinq navires commerciaux par jour dans le détroit d’Ormuz, passage clé du pétrole du Golfe. Les États-Unis maintiennent un blocus naval de l’Iran : le 10 décembre, l’amiral Brad Cooper a dit qu’il avait privé Téhéran de plus de 35 milliards de dollars de revenus pétroliers. Les Houthis, alliés de l’Iran, attaquent l’Arabie saoudite, proche alliée des États-Unis.\n\nCe qui change aujourd’hui : de hauts responsables se sont réunis mercredi à Mar-a-Lago, et l’armée israélienne est en état d’alerte élevée depuis une semaine. Plus tôt en décembre, le vice-président JD Vance et le secrétaire au Trésor Scott Bessent avaient pressé l’Iran de reprendre les discussions, sans réponse sur le fond.",
+          "contexte_en": "The United States and Israel launched the war on Iran on February 28, 2026, with an air campaign that killed much of Iran’s top leadership. Before the attack, Brent traded at about $72. A loose ceasefire took hold in the spring. Donald Trump considered resuming strikes several times this year, then pulled back.\n\nThe conflict moved to the sea. In December, Iranian drones and missiles hit up to five commercial ships a day in the Strait of Hormuz, a key route for Gulf oil. The United States keeps a naval blockade on Iran: on December 10, Adm. Brad Cooper said it had kept Tehran from more than $35 billion in oil revenue. The Houthis, allies of Iran, are attacking Saudi Arabia, a close US ally.\n\nWhat is different today: top officials met at Mar-a-Lago on Wednesday, and Israel’s military has been on high alert for a week. Earlier in December, Vice President JD Vance and Treasury Secretary Scott Bessent urged Iran to resume talks, with no substantive reply.",
+          "image": {
+            "url": "https://images.unsplash.com/photo-1518527989017-5baca7a58d3c?fm=jpg&q=70&w=1600&auto=format&fit=crop",
+            "page": "https://unsplash.com/fr/photos/photographie-aerienne-dun-navire-citerne--subrrYxv8A",
+            "auteur": "Shaah Shahidh",
+            "licence": "Licence Unsplash",
+            "alt_fr": "Vue aérienne d’un navire-citerne sur une mer bleue.",
+            "alt_en": "Aerial view of a tanker ship on a blue sea."
+          },
+          "graphique": {
+            "serie": "DCOILBRENTEU",
+            "jours": 365,
+            "titre_fr": "Prix du baril de Brent sur un an, en dollars",
+            "titre_en": "Brent crude price over one year, in dollars",
+            "note_fr": "Jeudi à 7 h 33 GMT, le Brent valait 87,96 dollars, selon Reuters.",
+            "note_en": "At 07:33 GMT on Thursday, Brent was at $87.96, according to Reuters."
+          },
+          "sources": [
+            {
+              "nom": "Reuters (Yahoo News)",
+              "url": "https://malaysia.news.yahoo.com/oil-prices-rise-more-2-015302131.html"
+            },
+            {
+              "nom": "Reuters (Yahoo Finance)",
+              "url": "https://ca.finance.yahoo.com/news/oil-prices-rise-more-2-015302293.html"
+            },
+            {
+              "nom": "New York Times (Business Standard)",
+              "url": "https://www.business-standard.com/world-news/trump-weighs-fresh-major-strikes-on-iran-amid-stalled-diplomatic-efforts-126123100112_1.html"
+            },
+            {
+              "nom": "AP (Click2Houston)",
+              "url": "https://www.click2houston.com/business/2026/12/31/tokyo-and-some-other-asian-markets-are-closed-for-a-holiday-while-those-that-are-open-trade-mixed/"
+            }
+          ],
+          "impacts": [
+            {
+              "etf": "XLE",
+              "direction": "hausse",
+              "raison_fr": "Un baril en hausse de plus de 4 % augmente les revenus d’Exxon, de Chevron et des autres producteurs de ce fonds. Un démenti de la Maison-Blanche ou une reprise des discussions avec l’Iran ferait retomber le pétrole et renverserait la prévision.",
+              "raison_en": "A barrel up more than 4% lifts revenue for Exxon, Chevron and the other producers in this fund. A White House denial or a return to talks with Iran would send oil back down and reverse the call."
+            },
+            {
+              "etf": "XLI",
+              "direction": "baisse",
+              "raison_fr": "Les compagnies aériennes de ce fonds paient plus cher leur carburant quand le baril monte. Si le pétrole efface sa hausse avant l’ouverture, la prévision tomberait.",
+              "raison_en": "Airlines in this fund pay more for fuel when oil rises. If oil gives back its gain before the open, the call would fail."
+            },
+            {
+              "etf": "XLY",
+              "direction": "baisse",
+              "raison_fr": "Une essence plus chère réduit ce que les ménages dépensent ailleurs, et les croisiéristes souffrent des tensions. Un rebond d’Amazon ou de Tesla, poids lourds du fonds, pourrait masquer cet effet.",
+              "raison_en": "Pricier gasoline cuts what households spend elsewhere, and cruise lines suffer from the tension. A rebound in Amazon or Tesla, the fund’s heavyweights, could mask that effect."
+            }
+          ]
+        },
+        {
+          "titre_fr": "Le compte rendu de la Fed annonce d’autres hausses de taux : le taux à 10 ans reste à 5,07 %, au détriment de l’immobilier",
+          "titre_en": "Fed minutes point to more rate hikes: the 10-year yield holds at 5.07%, at real estate’s expense",
+          "resume_fr": "Le compte rendu de la réunion de décembre de la Fed, publié mercredi, montre que les responsables jugent l’inflation élevée et envisagent d’autres hausses. Les contrats à terme donnent 85 % de chances d’une hausse d’un quart de point en janvier, contre 63 % il y a un mois, selon CME Group. Mercredi, le S&P 500 a perdu 0,8 %, à 7 331,44 points, sa troisième baisse de suite, et environ 86 % de ses valeurs ont reculé. Le Dow Jones a cédé 1 %, à 49 962,51 points. Le S&P 500 gagne encore environ 7,1 % sur l’année, mais se dirige vers un quatrième mois de baisse.",
+          "resume_en": "The minutes of the Fed’s December meeting, released Wednesday, show officials see inflation as elevated and are considering more hikes. Futures put the chance of a quarter-point hike in January at 85%, up from 63% a month ago, according to CME Group. On Wednesday, the S&P 500 lost 0.8% to 7,331.44, its third straight decline, and about 86% of its stocks fell. The Dow fell 1% to 49,962.51. The S&P 500 is still up about 7.1% for the year, but is heading for a fourth monthly loss.",
+          "pourquoi_fr": "Des taux durablement au-dessus de 5 % pèsent sur l’immobilier et les services publics, qui empruntent beaucoup, et aident les marges des banques. La hausse du pétrole, qui nourrit l’inflation, peut pousser les taux encore plus haut pendant la séance.",
+          "pourquoi_en": "Yields lasting above 5% weigh on real estate and utilities, both heavy borrowers, and help bank margins. The jump in oil, which feeds inflation, could push yields higher still during the session.",
+          "sources": [
+            {
+              "nom": "AP (Prescott eNews)",
+              "url": "https://prescottenews.com/2026/12/30/wall-streets-losses-mount-in-final-stretch-of-2026-as-u-s-stocks-fall-for-third-straight-day-associated-press/"
+            },
+            {
+              "nom": "AP (Click2Houston)",
+              "url": "https://www.click2houston.com/business/2026/12/31/tokyo-and-some-other-asian-markets-are-closed-for-a-holiday-while-those-that-are-open-trade-mixed/"
+            }
+          ],
+          "impacts": [
+            {
+              "etf": "XLRE",
+              "direction": "baisse",
+              "raison_fr": "Les sociétés immobilières empruntent beaucoup et perdent de l’attrait quand le taux à 10 ans dépasse 5 %. Une baisse des taux, par exemple sur une fuite vers les obligations en cas de frappes, renverserait la prévision.",
+              "raison_en": "Real estate companies borrow heavily and lose appeal when the 10-year yield is above 5%. A drop in yields, for example on a rush into bonds if strikes happen, would reverse the call."
+            },
+            {
+              "etf": "XLU",
+              "direction": "baisse",
+              "raison_fr": "Les services publics, achetés pour leurs dividendes, souffrent face à des obligations à plus de 5 %. Un repli vers les valeurs sûres en cas d’escalade avec l’Iran pourrait les soutenir.",
+              "raison_en": "Utilities, bought for their dividends, suffer against bonds yielding more than 5%. A move into safe stocks if tension with Iran escalates could support them."
+            },
+            {
+              "etf": "XLF",
+              "direction": "hausse",
+              "raison_fr": "Des taux plus hauts élargissent l’écart entre ce que les banques paient sur les dépôts et ce qu’elles gagnent sur les prêts. La faiblesse de l’emploi, avec 6 000 postes supprimés en novembre, ferait craindre des défauts de crédit et pourrait renverser la prévision.",
+              "raison_en": "Higher rates widen the gap between what banks pay on deposits and what they earn on loans. Weak hiring, with 6,000 jobs cut in November, would raise fears of loan defaults and could reverse the call."
+            }
+          ]
+        },
+        {
+          "titre_fr": "Les fabricants de puces reculent avant la loi de vendredi sur la Chine, tandis que la cybersécurité profite d’une vague de piratages",
+          "titre_en": "Chipmakers slip ahead of Friday’s China law, while cybersecurity gains from a wave of hacks",
+          "resume_fr": "Mercredi, Nvidia a perdu 2,5 %, Micron 2 % et Broadcom 1,1 %, avant l’entrée en vigueur vendredi d’une loi qui restreint davantage l’accès de la Chine aux puces avancées et aux machines qui les fabriquent. Nvidia a perdu environ 27 % cette année. Dans le même temps, Okta a gagné 4,8 %, CrowdStrike 3,4 % et Palo Alto Networks 3 %. Lundi, le Wyoming a été le quatrième État à déclarer l’état d’urgence ce mois-ci après des cyberattaques, et un pirate a volé mardi du code de deux modèles d’IA Gemini 4 de Google. Alphabet a cédé 1,2 % et Meta 2,3 %.",
+          "resume_en": "On Wednesday, Nvidia lost 2.5%, Micron 2% and Broadcom 1.1%, ahead of a law taking effect Friday that further restricts China’s access to advanced chips and chipmaking machines. Nvidia is down about 27% this year. At the same time, Okta gained 4.8%, CrowdStrike 3.4% and Palo Alto Networks 3%. On Monday, Wyoming became the fourth state this month to declare an emergency over cyberattacks, and on Tuesday a hacker stole code from two of Google’s Gemini 4 AI models. Alphabet fell 1.2% and Meta 2.3%.",
+          "pourquoi_fr": "Les fabricants de puces pèsent bien plus lourd que les valeurs de cybersécurité dans le fonds technologique, donc la loi de vendredi domine. Des taux qui montent avec le pétrole pèsent aussi sur les valeurs de croissance chères.",
+          "pourquoi_en": "Chipmakers weigh far more than cybersecurity names in the tech fund, so Friday’s law dominates. Yields rising with oil also weigh on pricey growth stocks.",
+          "sources": [
+            {
+              "nom": "AP (Prescott eNews)",
+              "url": "https://prescottenews.com/2026/12/30/wall-streets-losses-mount-in-final-stretch-of-2026-as-u-s-stocks-fall-for-third-straight-day-associated-press/"
+            },
+            {
+              "nom": "AP (Click2Houston)",
+              "url": "https://www.click2houston.com/business/2026/12/31/tokyo-and-some-other-asian-markets-are-closed-for-a-holiday-while-those-that-are-open-trade-mixed/"
+            },
+            {
+              "nom": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/markets/article/ai-threats-send-crowdstrike-okta-and-other-cybersecurity-stocks-higher-191155957.html"
+            }
+          ],
+          "impacts": [
+            {
+              "etf": "XLK",
+              "direction": "baisse",
+              "raison_fr": "Nvidia, Broadcom et Micron pèsent lourd dans ce fonds, et la loi de vendredi menace leurs ventes en Chine. Un rachat de fin d’année après trois jours de baisse, ou un nouvel élan de la cybersécurité, renverserait la prévision.",
+              "raison_en": "Nvidia, Broadcom and Micron weigh heavily in this fund, and Friday’s law threatens their sales to China. Year-end buying after three down days, or fresh momentum in cybersecurity, would reverse the call."
+            },
+            {
+              "etf": "XLC",
+              "direction": "baisse",
+              "raison_fr": "Le vol de code chez Google et la baisse de Meta pèsent sur les grandes valeurs de ce fonds, sensibles à des taux au-dessus de 5 %. Une détente des taux aiderait ces valeurs de croissance.",
+              "raison_en": "The code theft at Google and Meta’s drop weigh on this fund’s big names, which are sensitive to yields above 5%. Easing yields would help these growth stocks."
+            }
+          ]
+        }
+      ],
+      "a_surveiller_fr": [],
+      "a_surveiller_en": []
+    },
+    {
       "date": "2026-12-30",
       "horizon": {
         "du": "2026-12-30",
