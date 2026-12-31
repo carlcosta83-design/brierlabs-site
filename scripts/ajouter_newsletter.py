@@ -48,15 +48,26 @@ def pourquoi_pas_une_seance(j):
     return None
 
 CLES_EDITION = {"date", "horizon", "titre_fr", "titre_en", "intro_fr", "intro_en",
-                "nouvelles", "a_surveiller_fr", "a_surveiller_en", "redige_par", "pilote", "format"}
+                "nouvelles", "a_surveiller_fr", "a_surveiller_en", "redige_par", "pilote", "format",
+                "evenements"}
 CLES_NOUVELLE = {"titre_fr", "titre_en", "resume_fr", "resume_en", "sources", "impacts",
                  "pourquoi_fr", "pourquoi_en", "contexte_fr", "contexte_en", "image", "graphique"}
 CLES_IMPACT = {"etf", "direction", "raison_fr", "raison_en"}
 CLES_IMAGE = {"url", "page", "auteur", "licence", "alt_fr", "alt_en"}
 CLES_GRAPHIQUE = {"serie", "jours", "titre_fr", "titre_en", "note_fr", "note_en"}
+CLES_EVENEMENT = {"type", "date", "titre_fr", "titre_en", "lieu_fr", "lieu_en", "lat", "lon",
+                  "resume_fr", "resume_en", "sources", "nouvelle"}
+
+# La carte des dernières 24 heures (site seulement, pas le courriel) : des faits
+# physiques, pas des décisions. Attaques contre des installations d'énergie,
+# navires attaqués ou routes maritimes fermées, frappes militaires, autres
+# infrastructures (câbles, ports, réseaux). Jamais de règlements ni de sanctions.
+TYPES_EVENEMENT = {"energie", "maritime", "frappe", "infrastructure"}
+EVENEMENTS_MAX = 10
 
 LONGUEURS = {"titre": 140, "intro": 600, "resume": 900, "raison": 400, "surveiller": 220,
-             "pourquoi": 450, "contexte": 2600, "alt": 200, "graphique": 90, "note": 220}
+             "pourquoi": 450, "contexte": 2600, "alt": 200, "graphique": 90, "note": 220,
+             "ev_titre": 110, "ev_lieu": 60, "ev_resume": 320}
 
 # Format 2 (déc. 2026) : chaque nouvelle a son « pourquoi ça compte », la première
 # (l'histoire du jour) a aussi son contexte ; images et graphiques facultatifs.
@@ -226,7 +237,63 @@ def valider_edition(e, ou="edition"):
             if m.get("direction") not in DIRECTIONS:
                 err.ajouter(f"{ml}.direction", "attendu : hausse, baisse ou incertain")
             texte(err, ml, m, "raison", LONGUEURS["raison"])
+
+    if "evenements" in e:
+        valider_evenements(err, f"{ou}.evenements", e["evenements"], d, len(nv))
     return err
+
+
+def valider_sources(err, lieu, src, maxi):
+    if not isinstance(src, list) or not (1 <= len(src) <= maxi):
+        err.ajouter(lieu, f"entre 1 et {maxi} sources attendues")
+        return
+    for j, s in enumerate(src):
+        sl = f"{lieu}[{j}]"
+        if not isinstance(s, dict) or set(s) != {"nom", "url"}:
+            err.ajouter(sl, "attendu : {\"nom\": ..., \"url\": ...}")
+            continue
+        if not isinstance(s["nom"], str) or not s["nom"].strip():
+            err.ajouter(sl, "nom vide")
+        if not isinstance(s["url"], str) or not re.fullmatch(r"https://[^\s\"<>]+", s["url"]):
+            err.ajouter(sl, "url absente ou pas en https://")
+
+
+def valider_evenements(err, ou, evs, jour, n_nouvelles):
+    """La carte géopolitique : au plus 10 événements, chacun daté de la veille ou du jour
+    (jusqu'à trois jours en arrière le lundi), placé sur un lieu nommé, avec ses sources."""
+    if not isinstance(evs, list) or len(evs) > EVENEMENTS_MAX:
+        err.ajouter(ou, f"une liste de {EVENEMENTS_MAX} événements au plus")
+        return
+    for i, ev in enumerate(evs):
+        lieu = f"{ou}[{i}]"
+        if not isinstance(ev, dict):
+            err.ajouter(lieu, "doit être un objet")
+            continue
+        for k in set(ev) - CLES_EVENEMENT:
+            err.ajouter(lieu, f"clé inconnue « {k} »")
+        if ev.get("type") not in TYPES_EVENEMENT:
+            err.ajouter(f"{lieu}.type", f"attendu : {', '.join(sorted(TYPES_EVENEMENT))} (jamais de règlements ni de sanctions)")
+        de = date_iso(ev.get("date"))
+        if not de:
+            err.ajouter(f"{lieu}.date", "attendu au format AAAA-MM-JJ (jour de l'événement)")
+        elif jour:
+            recul = (jour - de).days
+            if recul < 0:
+                err.ajouter(f"{lieu}.date", f"{de} est après l'édition du {jour}")
+            elif recul > (3 if jour.weekday() == 0 else 1):
+                err.ajouter(f"{lieu}.date", f"{de} : trop ancien pour la carte des dernières 24 heures")
+        texte(err, lieu, ev, "titre", LONGUEURS["ev_titre"])
+        texte(err, lieu, ev, "lieu", LONGUEURS["ev_lieu"])
+        texte(err, lieu, ev, "resume", LONGUEURS["ev_resume"])
+        lat, lon = ev.get("lat"), ev.get("lon")
+        if not isinstance(lat, (int, float)) or isinstance(lat, bool) or not -90 <= lat <= 90:
+            err.ajouter(f"{lieu}.lat", "latitude entre -90 et 90 attendue")
+        if not isinstance(lon, (int, float)) or isinstance(lon, bool) or not -180 <= lon <= 180:
+            err.ajouter(f"{lieu}.lon", "longitude entre -180 et 180 attendue")
+        valider_sources(err, f"{lieu}.sources", ev.get("sources"), 3)
+        if "nouvelle" in ev and (not isinstance(ev["nouvelle"], int) or isinstance(ev["nouvelle"], bool)
+                                 or not 1 <= ev["nouvelle"] <= n_nouvelles):
+            err.ajouter(f"{lieu}.nouvelle", f"numéro d'une nouvelle de l'édition attendu (1 à {n_nouvelles})")
 
 
 def valider_image(err, ou, im):

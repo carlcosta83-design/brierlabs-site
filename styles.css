@@ -146,6 +146,33 @@ html[lang="fr"] [lang="en"]{display:none !important}
 .ed-toutes{text-align:center}
 @media (max-width:560px){.ed-voisines{grid-template-columns:1fr 1fr}.ed-toutes{grid-column:1/-1;grid-row:2;text-align:left}}
 
+/* Newsletter : la carte des dernières 24 heures (site seulement). */
+.nl-geo{margin:34px 0 8px;padding-top:24px;border-top:1px solid var(--rule)}
+.nl-geo h3{font-size:1.2rem;margin:0 0 6px}
+.nl-geo-intro{font-size:14.5px;color:var(--muted);max-width:70ch;margin:0 0 14px}
+.nl-geo-carte{position:relative;width:100%;aspect-ratio:2/1;background:#eef2f7;border-radius:6px;overflow:hidden}
+.nl-geo-carte svg{display:block;width:100%;height:100%}
+.nl-geo-mer{fill:#eef2f7}
+.nl-geo-pays path{fill:#fff;stroke:#c9d1dd}
+.nl-geo-m-c{stroke:#fff;stroke-width:1.5;vector-effect:non-scaling-stroke}
+.nl-geo-carte text{fill:#fff;font-family:var(--sans);font-weight:700;pointer-events:none}
+.nl-geo-energie{--geo:#b54708}
+.nl-geo-maritime{--geo:#1d4ed8}
+.nl-geo-frappe{--geo:#b42318}
+.nl-geo-infrastructure{--geo:#475467}
+.nl-geo-carte .nl-geo-m-c{fill:var(--geo)}
+.nl-geo-legende{display:flex;flex-wrap:wrap;gap:6px 16px;margin:10px 0 4px;font-size:13px;color:var(--muted)}
+.nl-geo-cle{display:inline-flex;align-items:center;gap:6px}
+.nl-geo-pt{width:10px;height:10px;border-radius:50%;background:var(--geo)}
+.nl-geo-liste{list-style:none;margin:16px 0 0;padding:0}
+.nl-geo-liste li{display:flex;gap:12px;padding:12px 0;border-top:1px solid var(--rule)}
+.nl-geo-n{flex:none;width:24px;height:24px;border-radius:50%;background:var(--geo);color:#fff;font-size:13px;font-weight:700;display:flex;align-items:center;justify-content:center;margin-top:2px}
+.nl-geo-liste p{margin:0 0 4px;font-size:15px;line-height:1.55;max-width:70ch}
+.nl-geo-t{font-weight:600}
+.nl-geo-m{font-size:13.5px !important;color:var(--muted)}
+.nl-geo-s{font-size:13px !important;color:var(--muted)}
+.nl-geo-s a{color:var(--muted)}
+
 /* Page « Risque de krach » (crash-risk.html, risque.js). */
 .narrow-large{max-width:880px}
 .band .kr-g-repere-t{stroke:var(--bg-alt)}

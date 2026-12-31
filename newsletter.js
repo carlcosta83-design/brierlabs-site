@@ -191,6 +191,50 @@
   /* Chaque édition a sa propre page : /newsletter/AAAA-MM-JJ (servie par api/edition.js). */
   function pageDe(e) { return "/newsletter/" + encodeURIComponent(e.date); }
 
+  /* ---------- la carte des dernières 24 heures (site seulement) ---------- */
+  var TYPES_GEO = {
+    energie: { en: "Energy facility", fr: "Installation d’énergie" },
+    maritime: { en: "Shipping", fr: "Transport maritime" },
+    frappe: { en: "Military strike", fr: "Frappe militaire" },
+    infrastructure: { en: "Other infrastructure", fr: "Autre infrastructure" }
+  };
+  function evenementsValides(e) {
+    return (e.evenements || []).filter(function (ev) {
+      return ev && TYPES_GEO[ev.type] && isFinite(ev.lat) && isFinite(ev.lon) && Math.abs(ev.lat) <= 90 && Math.abs(ev.lon) <= 180;
+    });
+  }
+  function carteGeo(e) {
+    var evs = evenementsValides(e);
+    if (!evs.length) return "";
+    var lundi = new Date(e.date + "T12:00:00Z").getUTCDay() === 1;
+    var points = evs.map(function (ev, i) { return { n: i + 1, t: ev.type, lat: +ev.lat, lon: +ev.lon }; });
+    var liste = evs.map(function (ev, i) {
+      var src = (ev.sources || []).map(function (s) {
+        var nom = echapper(s.nom || s.url);
+        return lienSur(s.url) ? '<a href="' + echapper(s.url) + '" target="_blank" rel="noopener nofollow">' + nom + "</a>" : nom;
+      }).join(", ");
+      var lien = ev.nouvelle ? ' <a href="#nouvelle-' + echapper(e.date) + "-" + (+ev.nouvelle) + '">' +
+        bilingue("Read story " + (+ev.nouvelle), "Lire la nouvelle " + (+ev.nouvelle)) + "</a>" : "";
+      return '<li class="nl-geo-' + ev.type + '"><span class="nl-geo-n" aria-hidden="true">' + (i + 1) + "</span><div>" +
+        '<p class="nl-geo-t">' + texte(ev, "titre") + "</p>" +
+        '<p class="nl-geo-m">' + bilingue(TYPES_GEO[ev.type].en, TYPES_GEO[ev.type].fr) + ", " + texte(ev, "lieu") +
+          (ev.date ? ", " + bilingue(dateLisible(ev.date, "en"), dateLisible(ev.date, "fr")) : "") + "</p>" +
+        "<p>" + texte(ev, "resume") + lien + "</p>" +
+        (src ? '<p class="nl-geo-s">' + bilingue("Sources: ", "Sources : ") + src + "</p>" : "") + "</div></li>";
+    }).join("");
+    var legende = Object.keys(TYPES_GEO).filter(function (t) { return evs.some(function (ev) { return ev.type === t; }); })
+      .map(function (t) { return '<span class="nl-geo-cle nl-geo-' + t + '"><span class="nl-geo-pt" aria-hidden="true"></span>' + bilingue(TYPES_GEO[t].en, TYPES_GEO[t].fr) + "</span>"; }).join("");
+    return '<section class="nl-geo">' +
+      "<h3>" + (lundi ? bilingue("Since Friday, on the map", "Depuis vendredi, sur la carte")
+                      : bilingue("The last 24 hours, on the map", "Les dernières 24 heures, sur la carte")) + "</h3>" +
+      '<p class="nl-geo-intro">' + bilingue(
+        "Physical events that can move energy and shipping: attacks on installations, strikes, shipping lanes disrupted. Regulations and sanctions are left out.",
+        "Des faits concrets qui peuvent faire bouger l’énergie et le transport maritime : attaques contre des installations, frappes, routes maritimes perturbées. Les règlements et les sanctions sont laissés de côté.") + "</p>" +
+      '<div class="nl-geo-carte" data-points="' + echapper(JSON.stringify(points)) + '"></div>' +
+      '<p class="nl-geo-legende">' + legende + "</p>" +
+      '<ol class="nl-geo-liste">' + liste + "</ol></section>";
+  }
+
   function edition(e, lienPage, sansTete) {
     var entete = bilingue(
       dateLisible(e.date, "en") + horizonTexte(e.horizon, "en"),
@@ -200,7 +244,10 @@
       '<div class="record-meta">' + entete + (e.pilote ? bilingue(" · pilot issue", " · édition pilote") : "") + "</div>" +
       (sansTete ? "" : '<h2 class="lettre-titre">' + texte(e, "titre") + "</h2>" +
         (e.intro_en || e.intro_fr ? '<p class="sec-intro' + (v2 ? " nl-essentiel" : "") + '">' + texte(e, "intro") + "</p>" : "")) +
-      (e.nouvelles || []).map(function (n, i) { return nouvelle(n, i, v2 && i === 0); }).join("") +
+      carteGeo(e) +
+      (e.nouvelles || []).map(function (n, i) {
+        return nouvelle(n, i, v2 && i === 0).replace('<div class="nouvelle', '<div id="nouvelle-' + echapper(e.date) + "-" + (i + 1) + '" class="nouvelle');
+      }).join("") +
       aSurveiller(e) +
       '<p class="lettre-sig">' + bilingue("Written by ", "Rédigée par ") + echapper(e.redige_par || "Claude (Anthropic)") +
         (lienPage ? '. <a href="' + pageDe(e) + '">' + bilingue("Link to this issue", "Lien vers cette édition") + "</a>" : "") + "</p>" +
@@ -277,7 +324,63 @@
     });
   }
 
+  /* Projection de carte-monde.json (scripts/carte_monde.mjs : geoEqualEarth().fitWidth(1000)). */
+  var PROJ = { k: 188.29630980270795, tx: 500.00929308913993, ty: 245.7753643438548, w: 1000, h: 449 };
+  function projeter(lon, lat) {
+    var A1 = 1.340264, A2 = -0.081106, A3 = 0.000893, A4 = 0.003796, M = Math.sqrt(3) / 2;
+    var lam = lon * Math.PI / 180, l = Math.asin(M * Math.sin(lat * Math.PI / 180)), l2 = l * l, l6 = l2 * l2 * l2;
+    var x = lam * Math.cos(l) / (M * (A1 + 3 * A2 * l2 + l6 * (7 * A3 + 9 * A4 * l2)));
+    var y = l * (A1 + A2 * l2 + l6 * (A3 + A4 * l2));
+    return [x * PROJ.k + PROJ.tx, -y * PROJ.k + PROJ.ty];
+  }
+  var fondDeCarte = null;
+  function chargerFond() {
+    if (!fondDeCarte) fondDeCarte = fetch("/carte-monde.json").then(function (r) { if (!r.ok) throw new Error("carte " + r.status); return r.json(); });
+    return fondDeCarte;
+  }
+  function dessinerCartes(racine) {
+    Array.prototype.forEach.call(racine.querySelectorAll(".nl-geo-carte"), function (zone) {
+      var d = zone.closest("details");
+      if (d && !d.open) { d.addEventListener("toggle", function () { if (d.open) dessinerCarte(zone); }, { once: true }); return; }
+      dessinerCarte(zone);
+    });
+  }
+  function dessinerCarte(zone) {
+    var points;
+    try { points = JSON.parse(zone.getAttribute("data-points")); } catch (e) { return; }
+    chargerFond().then(function (fond) {
+      var xy = points.map(function (p) { var q = projeter(p.lon, p.lat); return { n: p.n, t: p.t, x: q[0], y: q[1] }; });
+      // Cadre : les événements, avec de la marge, jamais moins d'un quart du monde, au format 2 sur 1.
+      var xs = xy.map(function (p) { return p.x; }), ys = xy.map(function (p) { return p.y; });
+      var x0 = Math.min.apply(null, xs), x1 = Math.max.apply(null, xs), y0 = Math.min.apply(null, ys), y1 = Math.max.apply(null, ys);
+      var w = Math.max(250, (x1 - x0) * 1.5 + 60), h = w / 2;
+      if ((y1 - y0) * 1.4 + 40 > h) { h = (y1 - y0) * 1.4 + 40; w = h * 2; }
+      w = Math.min(w, PROJ.w); h = Math.min(h, PROJ.h);
+      var cx = Math.min(Math.max((x0 + x1) / 2, w / 2), PROJ.w - w / 2), cy = Math.min(Math.max((y0 + y1) / 2, h / 2), PROJ.h - h / 2);
+      var vb = [cx - w / 2, cy - h / 2, w, h];
+      var largeur = zone.clientWidth || 680, echelle = largeur / w, r = 11 / echelle;
+      // Deux événements au même endroit : on écarte le second pour qu'on puisse lire les numéros.
+      xy.forEach(function (p, i) {
+        for (var j = 0; j < i; j++) {
+          var q = xy[j], dx = p.x - q.x, dy = p.y - q.y;
+          if (Math.sqrt(dx * dx + dy * dy) < 2.2 * r) { var a = (i * 2.4) % (2 * Math.PI); p.x = q.x + 2.3 * r * Math.cos(a); p.y = q.y + 2.3 * r * Math.sin(a); }
+        }
+      });
+      var pays = Object.keys(fond.pays).map(function (k) { return '<path d="' + fond.pays[k] + '"/>'; }).join("");
+      var marques = xy.map(function (p) {
+        return '<g class="nl-geo-' + p.t + '"><circle cx="' + p.x.toFixed(1) + '" cy="' + p.y.toFixed(1) + '" r="' + r.toFixed(2) + '" class="nl-geo-m-c"/>' +
+          '<text x="' + p.x.toFixed(1) + '" y="' + (p.y + r * 0.38).toFixed(1) + '" font-size="' + (r * 1.05).toFixed(2) + '" text-anchor="middle">' + p.n + "</text></g>";
+      }).join("");
+      var l = document.documentElement.lang === "fr" ? "fr" : "en";
+      zone.innerHTML = '<svg viewBox="' + vb.map(function (v) { return v.toFixed(1); }).join(" ") + '" role="img" aria-label="' +
+        (l === "fr" ? "Carte des événements, numérotés comme la liste ci-dessous" : "Map of the events, numbered as in the list below") + '">' +
+        '<rect class="nl-geo-mer" x="0" y="0" width="' + PROJ.w + '" height="' + PROJ.h + '"/>' +
+        '<g class="nl-geo-pays" stroke-width="' + (0.8 / echelle).toFixed(2) + '">' + pays + "</g>" + marques + "</svg>";
+    }).catch(function () { zone.hidden = true; });
+  }
+
   function dessinerTout(racine) {
+    dessinerCartes(racine);
     Array.prototype.forEach.call(racine.querySelectorAll(".nl-graph"), function (fig) {
       var serie = fig.getAttribute("data-serie"), jours = +fig.getAttribute("data-jours") || 90;
       if (!fig.closest("details") || fig.closest("details").open) dessiner(fig, serie, jours);
