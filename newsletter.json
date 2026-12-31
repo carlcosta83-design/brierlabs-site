@@ -153,7 +153,118 @@
         }
       ],
       "a_surveiller_fr": [],
-      "a_surveiller_en": []
+      "a_surveiller_en": [],
+      "en_bref": [
+        {
+          "texte_fr": "Trump a signé une loi qui interdit l’importation, la fabrication et la vente de voitures liées à la Chine aux États-Unis pendant au moins 15 ans. Pékin « s’y oppose fermement ».",
+          "texte_en": "Trump signed a law that bans the import, manufacture and sale of China-linked cars in the US for at least 15 years. Beijing “firmly opposes” it.",
+          "sources": [
+            {
+              "nom": "AP (Yahoo Finance)",
+              "url": "https://ca.finance.yahoo.com/news/trump-signs-bill-banning-chinese-131506567.html"
+            }
+          ]
+        },
+        {
+          "texte_fr": "L’indice officiel de l’industrie chinoise est passé de 49,4 à 49,5 en décembre : un troisième mois sous 50, la limite entre croissance et recul.",
+          "texte_en": "China’s official factory index rose to 49.5 in December from 49.4, its third month below 50, the line between growth and contraction.",
+          "sources": [
+            {
+              "nom": "investingLive",
+              "url": "https://investinglive.com/news/china-s-factories-shrink-for-a-third-month-but-high-tech-makers-are-still-growing/"
+            }
+          ]
+        },
+        {
+          "texte_fr": "Les actionnaires de CCC Intelligent Solutions ont approuvé sa vente à 7,75 $ l’action, en espèces, à un groupe mené par le fonds GTCR. La clôture est prévue vers le 4 janvier.",
+          "texte_en": "CCC Intelligent Solutions shareholders approved its $7.75-a-share cash sale to a group led by private equity firm GTCR. The deal should close around January 4.",
+          "sources": [
+            {
+              "nom": "CCC (SEC)",
+              "url": "https://www.sec.gov/Archives/edgar/data/0001818201/000119312526515334/d202391dex991.htm"
+            }
+          ]
+        },
+        {
+          "texte_fr": "OppFi et la société bancaire BNCCORP ont annulé le rachat prévu de BNCCORP par OppFi ; OppFi a versé environ 1,46 million $ pour solder ses obligations.",
+          "texte_en": "OppFi and bank holding company BNCCORP called off OppFi’s planned purchase of BNCCORP; OppFi paid about $1.46 million to settle its obligations.",
+          "sources": [
+            {
+              "nom": "BNCCORP (PR Newswire)",
+              "url": "https://www.prnewswire.com/news-releases/bnccorp-and-oppfi-mutually-terminate-acquisition-agreement-302976697.html"
+            }
+          ]
+        }
+      ],
+      "evenements": [
+        {
+          "type": "energie",
+          "date": "2026-12-30",
+          "lat": 17.29,
+          "lon": 42.38,
+          "nouvelle": 1,
+          "titre_fr": "Un pétrolier touché par deux drones pendant son déchargement à la raffinerie de Jazan",
+          "titre_en": "A tanker hit by two drones while unloading at the Jazan refinery",
+          "lieu_fr": "Raffinerie de Jazan, Baysh, Arabie saoudite (mer Rouge)",
+          "lieu_en": "Jazan refinery, Baysh, Saudi Arabia (Red Sea)",
+          "resume_fr": "Le pétrolier libérien URSUS ARCTOS a été frappé par deux drones pendant qu’il déchargeait du brut, ce qui a provoqué un incendie à bord. L’équipage est sain et sauf et aucun dégât à l’environnement n’a été relevé, selon l’agence britannique UKMTO.",
+          "resume_en": "The Liberian-flagged tanker URSUS ARCTOS was struck by two drones while discharging crude, starting a fire on board. The crew are safe and no environmental damage was found, according to the British agency UKMTO.",
+          "sources": [
+            {
+              "nom": "AFP (Business Recorder)",
+              "url": "https://www.brecorder.com/news/40456115/tanker-at-saudi-refinery-hit-by-drones"
+            },
+            {
+              "nom": "Gulf News",
+              "url": "https://gulfnews.com/world/gulf/saudi/tanker-at-saudi-refinery-hit-by-drones-maritime-agencies-1.500800153"
+            }
+          ],
+          "precision": "site"
+        },
+        {
+          "type": "maritime",
+          "date": "2026-12-30",
+          "lat": 25.12,
+          "lon": 56.36,
+          "nouvelle": 1,
+          "titre_fr": "Un transporteur de véhicules en feu après un tir près de Fujaïrah",
+          "titre_en": "A vehicle carrier on fire after a projectile strike near Fujairah",
+          "lieu_fr": "Fujaïrah, Émirats arabes unis (golfe d’Oman)",
+          "lieu_en": "Fujairah, United Arab Emirates (Gulf of Oman)",
+          "resume_fr": "Un navire transporteur de véhicules a pris feu mercredi matin au large des Émirats après avoir été touché par un « projectile inconnu », près du port de Fujaïrah, à la sortie du détroit d’Ormuz.",
+          "resume_en": "A vehicle carrier caught fire on Wednesday morning off the UAE after being hit by an “unknown projectile” near the port of Fujairah, at the exit of the Strait of Hormuz.",
+          "sources": [
+            {
+              "nom": "The Hill",
+              "url": "https://thehill.com/policy/international/6308184-projectile-hit-vehicle-carrier/"
+            }
+          ],
+          "precision": "zone"
+        },
+        {
+          "type": "energie",
+          "date": "2026-12-30",
+          "lat": 50.45,
+          "lon": 30.52,
+          "titre_fr": "La Russie frappe le réseau électrique ukrainien juste avant la trêve du Nouvel An",
+          "titre_en": "Russia strikes Ukraine’s power grid just before the New Year truce",
+          "lieu_fr": "Ukraine (Kyiv, Kharkiv, Odessa)",
+          "lieu_en": "Ukraine (Kyiv, Kharkiv, Odesa)",
+          "resume_fr": "Selon l’armée de l’air ukrainienne, 55 missiles et 350 drones ont visé des centrales, des postes électriques et des lignes. Plus de 420 000 foyers étaient privés d’électricité mercredi matin et des centrales nucléaires ont dû réduire leur production.",
+          "resume_en": "According to Ukraine’s air force, 55 missiles and 350 drones targeted power plants, substations and lines. More than 420,000 households were without power on Wednesday morning, and nuclear plants had to cut output.",
+          "sources": [
+            {
+              "nom": "The Defense Post",
+              "url": "https://thedefensepost.com/2026/12/30/ukraine-says-russia-fired-55-missiles-350-drones-at-grid-before-new-year-truce/"
+            },
+            {
+              "nom": "CNN (KRDO)",
+              "url": "https://krdo.com/news/2026/12/30/tens-of-thousands-left-without-power-as-russia-strikes-ukraine-ahead-of-new-year-ceasefire/"
+            }
+          ],
+          "precision": "zone"
+        }
+      ]
     },
     {
       "date": "2026-12-30",

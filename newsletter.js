@@ -165,6 +165,20 @@
       contexte + pourquoi + graphique(n.graphique) + impacts + sourcesDe(n) + "</div>";
   }
 
+  /* « En bref » : d'autres nouvelles en une ou deux phrases, après les principales. */
+  function enBref(e) {
+    var brefs = (e.en_bref || []).filter(function (b) { return b && (b.texte_en || b.texte_fr); });
+    if (!brefs.length) return "";
+    var items = brefs.map(function (b) {
+      var src = (b.sources || []).map(function (x) {
+        var nom = echapper(x.nom || x.url);
+        return lienSur(x.url) ? '<a href="' + echapper(x.url) + '" target="_blank" rel="noopener nofollow">' + nom + "</a>" : nom;
+      }).join(", ");
+      return "<li>" + texte(b, "texte") + (src ? ' <span class="nl-bref-src">(' + src + ")</span>" : "") + "</li>";
+    }).join("");
+    return '<div class="nl-bref"><h3>' + bilingue("In brief", "En bref") + "</h3><ul>" + items + "</ul></div>";
+  }
+
   function aSurveiller(e) {
     var en = e.a_surveiller_en || [], fr = e.a_surveiller_fr || [];
     var n = Math.max(en.length, fr.length);
@@ -192,6 +206,7 @@
   function pageDe(e) { return "/newsletter/" + encodeURIComponent(e.date); }
 
   /* ---------- la carte des dernières 24 heures (site seulement) ---------- */
+  var PRECEDENTE = {};  // date d'une édition -> date de l'édition d'avant (rempli par afficher)
   var TYPES_GEO = {
     energie: { en: "Energy facility", fr: "Installation d’énergie" },
     maritime: { en: "Shipping", fr: "Transport maritime" },
@@ -206,7 +221,13 @@
   function carteGeo(e) {
     var evs = evenementsValides(e);
     if (!evs.length) return "";
-    var lundi = new Date(e.date + "T12:00:00Z").getUTCDay() === 1;
+    // Depuis l'édition précédente : « les dernières 24 heures », ou « depuis vendredi » après un week-end ou un jour férié.
+    var prec = PRECEDENTE[e.date];
+    var ecart = prec ? Math.round((Date.parse(e.date) - Date.parse(prec)) / 864e5) : (new Date(e.date + "T12:00:00Z").getUTCDay() === 1 ? 3 : 1);
+    if (!prec && ecart > 1) prec = new Date(Date.parse(e.date) - ecart * 864e5).toISOString().slice(0, 10);
+    var JOURS = { en: ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+                  fr: ["dimanche", "lundi", "mardi", "mercredi", "jeudi", "vendredi", "samedi"] };
+    var jp = prec ? new Date(prec + "T12:00:00Z").getUTCDay() : 5;
     var points = evs.map(function (ev, i) {
       return { n: i + 1, t: ev.type, lat: +ev.lat, lon: +ev.lon, site: ev.precision === "site", id: "geo-" + e.date + "-" + (i + 1) };
     });
@@ -230,7 +251,7 @@
     var legende = Object.keys(TYPES_GEO).filter(function (t) { return evs.some(function (ev) { return ev.type === t; }); })
       .map(function (t) { return '<span class="nl-geo-cle nl-geo-' + t + '"><span class="nl-geo-pt" aria-hidden="true"></span>' + bilingue(TYPES_GEO[t].en, TYPES_GEO[t].fr) + "</span>"; }).join("");
     return '<section class="nl-geo">' +
-      "<h3>" + (lundi ? bilingue("Since Friday, on the map", "Depuis vendredi, sur la carte")
+      "<h3>" + (ecart > 1 ? bilingue("Since " + JOURS.en[jp] + ", on the map", "Depuis " + JOURS.fr[jp] + ", sur la carte")
                       : bilingue("The last 24 hours, on the map", "Les dernières 24 heures, sur la carte")) + "</h3>" +
       '<p class="nl-geo-intro">' + bilingue(
         "Physical events that can move energy and shipping: attacks on installations, strikes, shipping lanes disrupted. Regulations and sanctions are left out.",
@@ -258,6 +279,7 @@
       (e.nouvelles || []).map(function (n, i) {
         return nouvelle(n, i, v2 && i === 0).replace('<div class="nouvelle', '<div id="nouvelle-' + echapper(e.date) + "-" + (i + 1) + '" class="nouvelle');
       }).join("") +
+      enBref(e) +
       aSurveiller(e) +
       '<p class="lettre-sig">' + bilingue("Written by ", "Rédigée par ") + echapper(e.redige_par || "Claude (Anthropic)") +
         (lienPage ? '. <a href="' + pageDe(e) + '">' + bilingue("Link to this issue", "Lien vers cette édition") + "</a>" : "") + "</p>" +
@@ -282,6 +304,7 @@
       return;
     }
     liste.sort(function (a, b) { return String(b.date).localeCompare(String(a.date)); });
+    liste.forEach(function (e, i) { if (liste[i + 1]) PRECEDENTE[e.date] = liste[i + 1].date; });
     // Le lien d'un courriel ouvre l'édition de ce jour-là (newsletter.html?edition=AAAA-MM-JJ).
     var voulue = /[?&]edition=(\d{4}-\d{2}-\d{2})/.exec(location.search);
     if (voulue) {

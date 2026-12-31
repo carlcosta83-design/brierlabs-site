@@ -346,14 +346,31 @@ def courriel_newsletter(edition: dict, langue: str) -> dict:
         + para(e(n[f"titre_{langue}"]), 16, ENCRE, "0 0 4px", True)
         + para(e(couper(n.get(f"pourquoi_{langue}") or n.get(f"resume_{langue}", ""), 260)), 14, GRIS, "0")
         + "</td></tr>" for n in edition.get("nouvelles", [])[:6])
+    # « En bref » : une ligne par brève, sa source en lien discret.
+    brefs = [b for b in edition.get("en_bref", []) if b.get(f"texte_{langue}")][:8]
+    bref_html = ""
+    if brefs:
+        lignes = "".join(
+            f'<tr><td style="padding:0 8px 8px 0;vertical-align:top;font-family:{SANS};font-size:14px;line-height:1.5;color:{NAVY}">•</td>'
+            f'<td style="padding:0 0 8px;font-family:{SANS};font-size:14px;line-height:1.5;color:{ENCRE}">{e(b[f"texte_{langue}"])}'
+            + "".join(f' <a href="{e(s["url"])}" style="color:{GRIS};font-size:12px">{e(s["nom"])}</a>' for s in b.get("sources", [])[:2])
+            + "</td></tr>" for b in brefs)
+        bref_html = (para({"en": "In brief", "fr": "En bref"}[langue], 16, ENCRE, "18px 0 8px", True)
+                     + f'<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">{lignes}</table>')
     lien = {"en": "Read the full edition: the story, charts and sector calls",
             "fr": "Lire l’édition complète : l’histoire, les graphiques et les prévisions"}[langue]
     adresse = f"{SITE}/newsletter/{edition.get('date', '')}"  # la page de l’édition (api/edition.js)
     avert = {"en": "Written by an AI from the news it cites. Hypotheses for research, not investment advice.",
              "fr": "Rédigée par une IA à partir des nouvelles qu’elle cite. Hypothèses de recherche, pas des conseils d’investissement."}[langue]
-    blocs = [para(e(intro)), f'<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">{histoires}</table>',
-             bouton(lien, adresse)]
-    texte = [titre, "", intro, ""] + [f"- {n[f'titre_{langue}']}" for n in edition.get("nouvelles", [])[:6]] + ["", adresse, "", avert]
+    blocs = [para(e(intro)), f'<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">{histoires}</table>']
+    if bref_html:
+        blocs.append(bref_html)
+    blocs.append(bouton(lien, adresse))
+    texte = [titre, "", intro, ""] + [f"- {n[f'titre_{langue}']}" for n in edition.get("nouvelles", [])[:6]]
+    if brefs:
+        texte += ["", {"en": "In brief", "fr": "En bref"}[langue]] + [
+            f"- {b[f'texte_{langue}']} ({', '.join(s['nom'] for s in b.get('sources', [])[:2])})" for b in brefs]
+    texte += ["", adresse, "", avert]
     return {"sujet": sujet, "html": page(langue, "newsletter", titre, intro[:140], blocs, avert),
             "texte": texte_brut(texte, langue, "newsletter"), "apercu": intro[:140]}
 

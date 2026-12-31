@@ -13,7 +13,7 @@ séance déjà ouverte, un week-end ou un jour férié, n'atteint jamais le site
 import json
 import re
 import sys
-from datetime import date
+from datetime import date, timedelta
 from pathlib import Path
 
 RACINE = Path(__file__).resolve().parent.parent
@@ -47,9 +47,20 @@ def pourquoi_pas_une_seance(j):
         return "la Bourse de New York est fermée ce jour-là"
     return None
 
+def seance_precedente(j):
+    """La dernière séance avant j (saute les week-ends et les jours fériés) : la carte et « En bref »
+    couvrent tout ce qui s'est passé depuis l'édition de ce jour-là."""
+    p = j - timedelta(days=1)
+    for _ in range(10):
+        if p.weekday() < 5 and p.isoformat() not in JOURS_FERIES_NYSE:
+            return p
+        p -= timedelta(days=1)
+    return j - timedelta(days=1)
+
+
 CLES_EDITION = {"date", "horizon", "titre_fr", "titre_en", "intro_fr", "intro_en",
                 "nouvelles", "a_surveiller_fr", "a_surveiller_en", "redige_par", "pilote", "format",
-                "evenements"}
+                "evenements", "en_bref"}
 CLES_NOUVELLE = {"titre_fr", "titre_en", "resume_fr", "resume_en", "sources", "impacts",
                  "pourquoi_fr", "pourquoi_en", "contexte_fr", "contexte_en", "image", "graphique"}
 CLES_IMPACT = {"etf", "direction", "raison_fr", "raison_en"}
@@ -67,11 +78,15 @@ PRECISIONS_EVENEMENT = {"site", "zone"}
 # navires attaqués ou routes maritimes fermées, frappes militaires, autres
 # infrastructures (câbles, ports, réseaux). Jamais de règlements ni de sanctions.
 TYPES_EVENEMENT = {"energie", "maritime", "frappe", "infrastructure"}
+# « En bref » : après les nouvelles principales, d'autres nouvelles en une ou deux phrases,
+# sans prévision, chacune avec sa source (site et courriel).
+CLES_BREF = {"texte_fr", "texte_en", "sources"}
+BREFS_MAX = 8
 EVENEMENTS_MAX = 10
 
 LONGUEURS = {"titre": 140, "intro": 600, "resume": 900, "raison": 400, "surveiller": 220,
              "pourquoi": 450, "contexte": 2600, "alt": 200, "graphique": 90, "note": 220,
-             "ev_titre": 110, "ev_lieu": 60, "ev_resume": 320}
+             "ev_titre": 110, "ev_lieu": 60, "ev_resume": 320, "bref": 220}
 
 # Format 2 (déc. 2026) : chaque nouvelle a son « pourquoi ça compte », la première
 # (l'histoire du jour) a aussi son contexte ; images et graphiques facultatifs.
@@ -244,7 +259,30 @@ def valider_edition(e, ou="edition"):
 
     if "evenements" in e:
         valider_evenements(err, f"{ou}.evenements", e["evenements"], d, len(nv))
+    if "en_bref" in e:
+        valider_brefs(err, f"{ou}.en_bref", e["en_bref"])
     return err
+
+
+def valider_brefs(err, ou, brefs):
+    """« En bref » : au plus 8 nouvelles d'une ou deux phrases, chacune avec 1 ou 2 sources."""
+    if not isinstance(brefs, list) or len(brefs) > BREFS_MAX:
+        err.ajouter(ou, f"une liste de {BREFS_MAX} brèves au plus")
+        return
+    vus = set()
+    for i, b in enumerate(brefs):
+        lieu = f"{ou}[{i}]"
+        if not isinstance(b, dict):
+            err.ajouter(lieu, "doit être un objet")
+            continue
+        for k in set(b) - CLES_BREF:
+            err.ajouter(lieu, f"clé inconnue « {k} » (une brève n'a ni titre, ni prévision, ni image)")
+        texte(err, lieu, b, "texte", LONGUEURS["bref"])
+        valider_sources(err, f"{lieu}.sources", b.get("sources"), 2)
+        cle = (b.get("texte_en") or "").strip().lower()
+        if cle and cle in vus:
+            err.ajouter(lieu, "brève en double")
+        vus.add(cle)
 
 
 def valider_sources(err, lieu, src, maxi):
@@ -284,8 +322,8 @@ def valider_evenements(err, ou, evs, jour, n_nouvelles):
             recul = (jour - de).days
             if recul < 0:
                 err.ajouter(f"{lieu}.date", f"{de} est après l'édition du {jour}")
-            elif recul > (3 if jour.weekday() == 0 else 1):
-                err.ajouter(f"{lieu}.date", f"{de} : trop ancien pour la carte des dernières 24 heures")
+            elif recul > (jour - seance_precedente(jour)).days:
+                err.ajouter(f"{lieu}.date", f"{de} : avant la séance précédente ({seance_precedente(jour)}), trop ancien pour la carte")
         texte(err, lieu, ev, "titre", LONGUEURS["ev_titre"])
         texte(err, lieu, ev, "lieu", LONGUEURS["ev_lieu"])
         texte(err, lieu, ev, "resume", LONGUEURS["ev_resume"])
