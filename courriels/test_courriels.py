@@ -144,3 +144,17 @@ def test_newsletter_courte_avec_lien_vers_l_edition():
         assert ("Ce qui compte." if langue == "fr" else "What matters.") in m["html"]
         assert ("Ancien format." if langue == "fr" else "Old format.") in m["html"]  # sans « pourquoi », le résumé
         assert ("Long résumé" if langue == "fr" else "Long summary") not in m["html"]
+
+
+def test_newsletter_avec_en_bref():
+    edition = {"date": "2026-12-31", "titre_fr": "T", "titre_en": "T", "intro_fr": "I", "intro_en": "I",
+               "nouvelles": [{"titre_fr": "N1", "titre_en": "N1", "pourquoi_fr": "P", "pourquoi_en": "P"}],
+               "en_bref": [{"texte_fr": "Une brève.", "texte_en": "A brief.",
+                            "sources": [{"nom": "AP (Yahoo Finance)", "url": "https://example.com/a"}]}]}
+    for langue in ("fr", "en"):
+        m = c.courriel_newsletter(edition, langue)
+        mot, txt = ("En bref", "Une brève.") if langue == "fr" else ("In brief", "A brief.")
+        assert mot in m["html"] and txt in m["html"] and "https://example.com/a" in m["html"]
+        assert txt in m["texte"] and "AP (Yahoo Finance)" in m["texte"]
+    sans = dict(edition, en_bref=[])
+    assert "In brief" not in c.courriel_newsletter(sans, "en")["html"]

@@ -165,6 +165,20 @@
       contexte + pourquoi + graphique(n.graphique) + impacts + sourcesDe(n) + "</div>";
   }
 
+  /* « En bref » : d'autres nouvelles en une ou deux phrases, après les principales. */
+  function enBref(e) {
+    var brefs = (e.en_bref || []).filter(function (b) { return b && (b.texte_en || b.texte_fr); });
+    if (!brefs.length) return "";
+    var items = brefs.map(function (b) {
+      var src = (b.sources || []).map(function (x) {
+        var nom = echapper(x.nom || x.url);
+        return lienSur(x.url) ? '<a href="' + echapper(x.url) + '" target="_blank" rel="noopener nofollow">' + nom + "</a>" : nom;
+      }).join(", ");
+      return "<li>" + texte(b, "texte") + (src ? ' <span class="nl-bref-src">(' + src + ")</span>" : "") + "</li>";
+    }).join("");
+    return '<div class="nl-bref"><h3>' + bilingue("In brief", "En bref") + "</h3><ul>" + items + "</ul></div>";
+  }
+
   function aSurveiller(e) {
     var en = e.a_surveiller_en || [], fr = e.a_surveiller_fr || [];
     var n = Math.max(en.length, fr.length);
@@ -258,6 +272,7 @@
       (e.nouvelles || []).map(function (n, i) {
         return nouvelle(n, i, v2 && i === 0).replace('<div class="nouvelle', '<div id="nouvelle-' + echapper(e.date) + "-" + (i + 1) + '" class="nouvelle');
       }).join("") +
+      enBref(e) +
       aSurveiller(e) +
       '<p class="lettre-sig">' + bilingue("Written by ", "Rédigée par ") + echapper(e.redige_par || "Claude (Anthropic)") +
         (lienPage ? '. <a href="' + pageDe(e) + '">' + bilingue("Link to this issue", "Lien vers cette édition") + "</a>" : "") + "</p>" +

@@ -153,7 +153,49 @@
         }
       ],
       "a_surveiller_fr": [],
-      "a_surveiller_en": []
+      "a_surveiller_en": [],
+      "en_bref": [
+        {
+          "texte_fr": "Trump a signé une loi qui interdit l’importation, la fabrication et la vente de voitures liées à la Chine aux États-Unis pendant au moins 15 ans. Pékin « s’y oppose fermement ».",
+          "texte_en": "Trump signed a law that bans the import, manufacture and sale of China-linked cars in the US for at least 15 years. Beijing “firmly opposes” it.",
+          "sources": [
+            {
+              "nom": "AP (Yahoo Finance)",
+              "url": "https://ca.finance.yahoo.com/news/trump-signs-bill-banning-chinese-131506567.html"
+            }
+          ]
+        },
+        {
+          "texte_fr": "L’indice officiel de l’industrie chinoise est passé de 49,4 à 49,5 en décembre : un troisième mois sous 50, la limite entre croissance et recul.",
+          "texte_en": "China’s official factory index rose to 49.5 in December from 49.4, its third month below 50, the line between growth and contraction.",
+          "sources": [
+            {
+              "nom": "investingLive",
+              "url": "https://investinglive.com/news/china-s-factories-shrink-for-a-third-month-but-high-tech-makers-are-still-growing/"
+            }
+          ]
+        },
+        {
+          "texte_fr": "Les actionnaires de CCC Intelligent Solutions ont approuvé sa vente à 7,75 $ l’action, en espèces, à un groupe mené par le fonds GTCR. La clôture est prévue vers le 4 janvier.",
+          "texte_en": "CCC Intelligent Solutions shareholders approved its $7.75-a-share cash sale to a group led by private equity firm GTCR. The deal should close around January 4.",
+          "sources": [
+            {
+              "nom": "CCC (SEC)",
+              "url": "https://www.sec.gov/Archives/edgar/data/0001818201/000119312526515334/d202391dex991.htm"
+            }
+          ]
+        },
+        {
+          "texte_fr": "OppFi et la société bancaire BNCCORP ont annulé le rachat prévu de BNCCORP par OppFi ; OppFi a versé environ 1,46 million $ pour solder ses obligations.",
+          "texte_en": "OppFi and bank holding company BNCCORP called off OppFi’s planned purchase of BNCCORP; OppFi paid about $1.46 million to settle its obligations.",
+          "sources": [
+            {
+              "nom": "BNCCORP (PR Newswire)",
+              "url": "https://www.prnewswire.com/news-releases/bnccorp-and-oppfi-mutually-terminate-acquisition-agreement-302976697.html"
+            }
+          ]
+        }
+      ]
     },
     {
       "date": "2026-12-30",
