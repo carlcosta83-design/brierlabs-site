@@ -152,6 +152,31 @@ html[lang="fr"] [lang="en"]{display:none !important}
 .nl-geo-intro{font-size:14.5px;color:var(--muted);max-width:70ch;margin:0 0 14px}
 .nl-geo-carte{position:relative;width:100%;aspect-ratio:2/1;background:#eef2f7;border-radius:6px;overflow:hidden}
 .nl-geo-carte svg{display:block;width:100%;height:100%}
+.nl-geo-carte.nl-geo-vivante{aspect-ratio:16/10;max-height:560px;background:#e9eef4}
+@media (max-width:640px){.nl-geo-carte.nl-geo-vivante{aspect-ratio:auto;height:400px}}
+.nl-geo-bulle{overflow:auto}
+.nl-geo-bulle .nl-geo-pos{font-size:12.5px !important;color:var(--muted);font-style:italic}
+.nl-geo-credit{margin:4px 0 0;font-size:12px;color:var(--muted)}
+.nl-geo-credit a{color:inherit}
+.nl-geo-vivante .maplibregl-canvas{outline:none}
+.nl-geo-marque{display:flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:50%;border:2px solid #fff;background:var(--geo);
+  box-shadow:0 2px 6px rgba(16,24,40,.28);cursor:pointer;padding:0;position:relative}
+.nl-geo-marque svg{width:18px;height:18px;fill:#fff}
+.nl-geo-marque span{position:absolute;top:-7px;right:-7px;min-width:18px;height:18px;border-radius:9px;background:#fff;color:var(--ink);
+  font:700 11px/18px var(--sans);text-align:center;box-shadow:0 1px 3px rgba(16,24,40,.3)}
+.nl-geo-marque:hover{box-shadow:0 0 0 3px rgba(255,255,255,.85),0 3px 10px rgba(16,24,40,.38)}
+.nl-geo-marque:focus-visible{outline:2px solid var(--navy);outline-offset:2px}
+.nl-geo-marque.nl-geo-actif{animation:nl-geo-brille 1.2s ease-out 2}
+@keyframes nl-geo-brille{0%{box-shadow:0 0 0 0 rgba(16,42,84,.55)}100%{box-shadow:0 0 0 22px rgba(16,42,84,0)}}
+@media (prefers-reduced-motion:reduce){.nl-geo-marque.nl-geo-actif{animation:none;outline:3px solid var(--navy);outline-offset:3px}}
+.nl-geo-tout{position:absolute;left:10px;top:10px;z-index:2;background:#fff;border:1px solid var(--rule);border-radius:4px;padding:6px 10px;
+  font:500 13px var(--sans);color:var(--navy);cursor:pointer;box-shadow:0 1px 3px rgba(16,24,40,.12)}
+.nl-geo-tout:hover{border-color:var(--navy)}
+.nl-geo-bulle p{margin:0 0 6px;font-size:13.5px;line-height:1.45;color:var(--ink)}
+.nl-geo-bulle .nl-geo-t{font-weight:600;font-size:14.5px;padding-right:14px}
+.nl-geo-bulle .nl-geo-m,.nl-geo-bulle .nl-geo-s{font-size:12.5px !important;color:var(--muted)}
+.maplibregl-popup-content{border-radius:6px;padding:12px 14px 8px;box-shadow:0 6px 20px rgba(16,24,40,.18)}
+.nl-geo-voir{margin-top:2px;background:none;border:0;padding:0;font:600 13.5px var(--sans);color:var(--navy);cursor:pointer;text-decoration:underline;text-underline-offset:3px}
 .nl-geo-mer{fill:#eef2f7}
 .nl-geo-pays path{fill:#fff;stroke:#c9d1dd}
 .nl-geo-m-c{stroke:#fff;stroke-width:1.5;vector-effect:non-scaling-stroke}

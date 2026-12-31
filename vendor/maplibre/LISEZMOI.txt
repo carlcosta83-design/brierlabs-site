@@ -1,0 +1,1 @@
+MapLibre GL JS 6.23.1 (BSD-3-Clause), copie de dist/ du paquet npm maplibre-gl, servie par le site pour respecter la politique de sécurité (pas de CDN).

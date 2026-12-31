@@ -56,7 +56,11 @@ CLES_IMPACT = {"etf", "direction", "raison_fr", "raison_en"}
 CLES_IMAGE = {"url", "page", "auteur", "licence", "alt_fr", "alt_en"}
 CLES_GRAPHIQUE = {"serie", "jours", "titre_fr", "titre_en", "note_fr", "note_en"}
 CLES_EVENEMENT = {"type", "date", "titre_fr", "titre_en", "lieu_fr", "lieu_en", "lat", "lon",
-                  "resume_fr", "resume_en", "sources", "nouvelle"}
+                  "precision", "resume_fr", "resume_en", "sources", "nouvelle"}
+# « site » : la position est celle de l'installation elle-même (coordonnées publiées
+# par une source ouverte : OpenStreetMap, Wikipédia, l'exploitant). « zone » : une ville,
+# une région ou une zone maritime. La carte zoome plus près sur un site.
+PRECISIONS_EVENEMENT = {"site", "zone"}
 
 # La carte des dernières 24 heures (site seulement, pas le courriel) : des faits
 # physiques, pas des décisions. Attaques contre des installations d'énergie,
@@ -285,6 +289,8 @@ def valider_evenements(err, ou, evs, jour, n_nouvelles):
         texte(err, lieu, ev, "titre", LONGUEURS["ev_titre"])
         texte(err, lieu, ev, "lieu", LONGUEURS["ev_lieu"])
         texte(err, lieu, ev, "resume", LONGUEURS["ev_resume"])
+        if ev.get("precision") not in PRECISIONS_EVENEMENT:
+            err.ajouter(f"{lieu}.precision", "attendu : site (l'installation elle-même) ou zone (ville, région, zone maritime)")
         lat, lon = ev.get("lat"), ev.get("lon")
         if not isinstance(lat, (int, float)) or isinstance(lat, bool) or not -90 <= lat <= 90:
             err.ajouter(f"{lieu}.lat", "latitude entre -90 et 90 attendue")

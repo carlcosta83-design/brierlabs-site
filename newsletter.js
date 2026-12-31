@@ -207,7 +207,9 @@
     var evs = evenementsValides(e);
     if (!evs.length) return "";
     var lundi = new Date(e.date + "T12:00:00Z").getUTCDay() === 1;
-    var points = evs.map(function (ev, i) { return { n: i + 1, t: ev.type, lat: +ev.lat, lon: +ev.lon }; });
+    var points = evs.map(function (ev, i) {
+      return { n: i + 1, t: ev.type, lat: +ev.lat, lon: +ev.lon, site: ev.precision === "site", id: "geo-" + e.date + "-" + (i + 1) };
+    });
     var liste = evs.map(function (ev, i) {
       var src = (ev.sources || []).map(function (s) {
         var nom = echapper(s.nom || s.url);
@@ -215,12 +217,15 @@
       }).join(", ");
       var lien = ev.nouvelle ? ' <a href="#nouvelle-' + echapper(e.date) + "-" + (+ev.nouvelle) + '">' +
         bilingue("Read story " + (+ev.nouvelle), "Lire la nouvelle " + (+ev.nouvelle)) + "</a>" : "";
-      return '<li class="nl-geo-' + ev.type + '"><span class="nl-geo-n" aria-hidden="true">' + (i + 1) + "</span><div>" +
+      return '<li class="nl-geo-' + ev.type + '" id="geo-' + echapper(e.date) + "-" + (i + 1) + '">' +
+        '<span class="nl-geo-n" aria-hidden="true">' + (i + 1) + "</span><div>" +
         '<p class="nl-geo-t">' + texte(ev, "titre") + "</p>" +
         '<p class="nl-geo-m">' + bilingue(TYPES_GEO[ev.type].en, TYPES_GEO[ev.type].fr) + ", " + texte(ev, "lieu") +
           (ev.date ? ", " + bilingue(dateLisible(ev.date, "en"), dateLisible(ev.date, "fr")) : "") + "</p>" +
         "<p>" + texte(ev, "resume") + lien + "</p>" +
-        (src ? '<p class="nl-geo-s">' + bilingue("Sources: ", "Sources : ") + src + "</p>" : "") + "</div></li>";
+        (src ? '<p class="nl-geo-s">' + bilingue("Sources: ", "Sources : ") + src + "</p>" : "") +
+        '<button type="button" class="nl-geo-voir" data-n="' + (i + 1) + '" hidden>' + bilingue("Show on the map", "Voir sur la carte") + "</button>" +
+        "</div></li>";
     }).join("");
     var legende = Object.keys(TYPES_GEO).filter(function (t) { return evs.some(function (ev) { return ev.type === t; }); })
       .map(function (t) { return '<span class="nl-geo-cle nl-geo-' + t + '"><span class="nl-geo-pt" aria-hidden="true"></span>' + bilingue(TYPES_GEO[t].en, TYPES_GEO[t].fr) + "</span>"; }).join("");
@@ -232,6 +237,11 @@
         "Des faits concrets qui peuvent faire bouger l’énergie et le transport maritime : attaques contre des installations, frappes, routes maritimes perturbées. Les règlements et les sanctions sont laissés de côté.") + "</p>" +
       '<div class="nl-geo-carte" data-points="' + echapper(JSON.stringify(points)) + '"></div>' +
       '<p class="nl-geo-legende">' + legende + "</p>" +
+      '<p class="nl-geo-credit" hidden>' + bilingue("Map: ", "Carte : ") +
+        '<a href="https://openfreemap.org" target="_blank" rel="noopener">OpenFreeMap</a>, ' +
+        '<a href="https://www.openmaptiles.org/" target="_blank" rel="noopener">© OpenMapTiles</a>, ' +
+        bilingue("data ", "données ") + '<a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">© OpenStreetMap</a>' +
+        bilingue(" contributors", " (contributeurs)") + "</p>" +
       '<ol class="nl-geo-liste">' + liste + "</ol></section>";
   }
 
@@ -348,6 +358,201 @@
   function dessinerCarte(zone) {
     var points;
     try { points = JSON.parse(zone.getAttribute("data-points")); } catch (e) { return; }
+    if (zone.dataset.fait) return;
+    zone.dataset.fait = "1";
+    if (webgl() && "IntersectionObserver" in window) {
+      var obs = new IntersectionObserver(function (vus) {
+        if (!vus.some(function (v) { return v.isIntersecting; })) return;
+        obs.disconnect();
+        carteInteractive(zone, points).catch(function (err) {
+          if (window.console) console.warn("Brier-Labs, carte interactive :", err && err.message);
+          zone.classList.remove("nl-geo-vivante");
+          dessinerCarteFixe(zone, points);
+        });
+      }, { rootMargin: "400px 0px" });
+      obs.observe(zone);
+    } else if (webgl()) {
+      carteInteractive(zone, points).catch(function (err) {
+        if (window.console) console.warn("Brier-Labs, carte interactive :", err && err.message);
+        zone.classList.remove("nl-geo-vivante");
+        dessinerCarteFixe(zone, points);
+      });
+    } else dessinerCarteFixe(zone, points);
+  }
+
+  function webgl() {
+    try { var c = document.createElement("canvas"); return !!(c.getContext("webgl2") || c.getContext("webgl")); } catch (e) { return false; }
+  }
+
+  /* Pictogrammes des quatre types (24 x 24), blancs sur la pastille de couleur. */
+  var PICTOS = {
+    energie: '<path d="M12 2.5c-.4 3.2-4.5 5.6-4.5 10a4.5 4.5 0 0 0 9 0c0-2.3-1.2-3.7-2.3-5.1-.3 1.6-1.1 2.6-2.2 3.1.6-2.7.4-5.4 0-8z"/>',
+    maritime: '<path d="M11 3h2v3h3.5l1 5H21l-2.6 6.2c-.5.2-1 .3-1.5.3-1.2 0-2.2-.6-2.9-1.4-.7.8-1.8 1.4-3 1.4s-2.2-.6-2.9-1.4c-.7.8-1.7 1.4-2.9 1.4-.5 0-1-.1-1.5-.3L3 11h3.5l1-5H11V3zm-1.8 5-.6 3h6.8l-.6-3H9.2zM3 19.5c1 .6 2.1.9 3.1.9s2.1-.3 2.9-.8c.9.5 1.9.8 3 .8s2.1-.3 3-.8c.8.5 1.8.8 2.9.8s2.1-.3 3.1-.9V21c-1 .5-2 .8-3.1.8s-2.1-.3-2.9-.8c-.9.5-1.9.8-3 .8s-2.1-.3-3-.8c-.8.5-1.8.8-2.9.8S4 21.5 3 21v-1.5z"/>',
+    frappe: '<path d="M12 2l1.8 5.2L19 5l-2.2 5.2L22 12l-5.2 1.8L19 19l-5.2-2.2L12 22l-1.8-5.2L5 19l2.2-5.2L2 12l5.2-1.8L5 5l5.2 2.2L12 2zm0 6.5a3.5 3.5 0 1 0 0 7 3.5 3.5 0 0 0 0-7z"/>',
+    infrastructure: '<path d="M11 2h2v3.1l5.4 15.9h-2.1l-1-3H8.7l-1 3H5.6L11 5.1V2zm1 6.4L10.4 13h3.2L12 8.4zm-2.6 7.6h5.2l-.7-2H10.1l-.7 2z"/>'
+  };
+
+  var bibliotheque = null;
+  function chargerBibliotheque() {
+    if (!bibliotheque) {
+      // La feuille de style d'abord, puis le module (servi par le site : pas de CDN, politique de sécurité stricte).
+      if (!document.querySelector('link[href="/vendor/maplibre/maplibre-gl.css"]')) {
+        var l = document.createElement("link"); l.rel = "stylesheet"; l.href = "/vendor/maplibre/maplibre-gl.css"; document.head.appendChild(l);
+      }
+      bibliotheque = import("/vendor/maplibre/maplibre-gl.mjs").then(function (m) {
+        var ml = m.default || m;
+        ml.setWorkerUrl(new URL("/vendor/maplibre/maplibre-gl-worker.mjs", location.href).href);
+        return ml;
+      });
+    }
+    return bibliotheque;
+  }
+
+  /* Les noms de lieux dans la langue du site, sinon en alphabet latin. */
+  function nomsDansLaLangue(carte) {
+    var l = document.documentElement.lang === "fr" ? "fr" : "en";
+    (carte.getStyle().layers || []).forEach(function (c) {
+      if (c.type !== "symbol" || !/^(label_|water_name|airport)/.test(c.id)) return;
+      carte.setLayoutProperty(c.id, "text-field", ["coalesce", ["get", "name:" + l], ["get", "name:latin"], ["get", "name"]]);
+    });
+  }
+
+  /* Le fond clair cache les zones industrielles : on les montre (raffineries, terminaux, ports), pour voir l'installation touchée. */
+  function zonesIndustrielles(carte) {
+    var avant = carte.getLayer("waterway") ? "waterway" : undefined;
+    carte.addLayer({
+      id: "bl-industrie", type: "fill", source: "openmaptiles", "source-layer": "landuse", minzoom: 8,
+      filter: ["match", ["get", "class"], ["industrial", "commercial", "railway", "quarry"], true, false],
+      paint: { "fill-color": "#e9e1d4", "fill-outline-color": "#d6c9b4", "fill-opacity": ["interpolate", ["linear"], ["zoom"], 8, 0.4, 11, 1] }
+    }, avant);
+    if (carte.getLayer("building")) {
+      carte.setPaintProperty("building", "fill-color", "#dcd6cc");
+    }
+  }
+
+  function carteInteractive(zone, points) {
+    return chargerBibliotheque().then(function (ml) {
+      return new Promise(function (ok, echec) {
+        var l = document.documentElement.lang === "fr" ? "fr" : "en";
+        zone.classList.add("nl-geo-vivante");
+        zone.innerHTML = "";
+        var limites = new ml.LngLatBounds();
+        points.forEach(function (p) { limites.extend([p.lon, p.lat]); });
+        var carte = new ml.Map({
+          container: zone,
+          style: "https://tiles.openfreemap.org/styles/positron",
+          bounds: limites, fitBoundsOptions: { padding: { top: 70, bottom: 40, left: 50, right: 70 }, maxZoom: 6 },
+          cooperativeGestures: true, attributionControl: { compact: true }, dragRotate: false, pitchWithRotate: false,
+          locale: l === "fr" ? {
+            "CooperativeGesturesHandler.WindowsHelpText": "Ctrl + molette pour zoomer sur la carte",
+            "CooperativeGesturesHandler.MacHelpText": "⌘ + molette pour zoomer sur la carte",
+            "CooperativeGesturesHandler.MobileHelpText": "Deux doigts pour déplacer la carte",
+            "NavigationControl.ZoomIn": "Agrandir", "NavigationControl.ZoomOut": "Réduire",
+            "FullscreenControl.Enter": "Plein écran", "FullscreenControl.Exit": "Quitter le plein écran"
+          } : undefined
+        });
+        var fini = false;
+        function abandon(err) {
+          if (fini) return; fini = true; clearTimeout(delai);
+          try { carte.remove(); } catch (e) { /* déjà retirée */ }
+          zone.innerHTML = "";
+          echec(err);
+        }
+        var delai = setTimeout(function () { abandon(new Error("la carte ne s'est pas chargée")); }, 12000);
+        carte.on("error", function (ev) { if (!carte.loaded()) abandon(ev && ev.error || new Error("tuiles")); });
+        carte.addControl(new ml.NavigationControl({ showCompass: false }), "top-right");
+        carte.addControl(new ml.FullscreenControl(), "top-right");
+
+        // « Tous les événements » : revenir au cadre de départ
+        var tout = document.createElement("button");
+        tout.type = "button"; tout.className = "nl-geo-tout";
+        tout.innerHTML = bilingue("All events", "Tous les événements");
+        tout.addEventListener("click", function () { carte.fitBounds(limites, { padding: { top: 70, bottom: 40, left: 50, right: 70 }, maxZoom: 6 }); });
+        zone.appendChild(tout);
+
+        var bulles = {}, ouverte = null;
+        function fermer() { if (ouverte) { ouverte.remove(); ouverte = null; } }
+        // Un clic sur une icône : la carte glisse pour placer l'icône en bas, la fiche s'ouvre au-dessus.
+        function ouvrir(n, auClavier) {
+          var x = bulles[n]; if (!x) return;
+          fermer();
+          var h = zone.clientHeight;
+          var contenu = x.contenu.cloneNode(true);
+          contenu.style.maxHeight = Math.max(140, Math.round(h * 0.58)) + "px";
+          var bulle = new ml.Popup({ anchor: "bottom", offset: 24, maxWidth: zone.clientWidth < 480 ? "260px" : "330px",
+                                     closeButton: true, focusAfterOpen: !!auClavier })
+            .setLngLat([x.p.lon, x.p.lat]).setDOMContent(contenu);
+          carte.once("moveend", function () { bulle.addTo(carte); ouverte = bulle; });
+          carte.easeTo({ center: [x.p.lon, x.p.lat], offset: [0, Math.round(h * 0.3)], duration: 450 });
+        }
+        // Depuis la liste : le texte est déjà sous les yeux, la carte vole jusqu'au lieu sans fiche et fait briller l'icône.
+        function allerA(n) {
+          var x = bulles[n]; if (!x) return;
+          fermer();
+          carte.once("moveend", function () {
+            x.el.classList.remove("nl-geo-actif"); void x.el.offsetWidth; x.el.classList.add("nl-geo-actif");
+            setTimeout(function () { x.el.classList.remove("nl-geo-actif"); }, 2600);
+          });
+          carte.flyTo({ center: [x.p.lon, x.p.lat], zoom: x.p.site ? 11 : Math.max(carte.getZoom(), 6.5), speed: 1.3, curve: 1.5,
+                        essential: false });
+        }
+        points.forEach(function (p) {
+          var el = document.createElement("button");
+          el.type = "button";
+          el.className = "nl-geo-marque nl-geo-" + p.t;
+          el.setAttribute("aria-label", (l === "fr" ? "Événement " : "Event ") + p.n);
+          el.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true">' + (PICTOS[p.t] || "") + '</svg><span>' + p.n + "</span>";
+          var item = document.getElementById(p.id);
+          var contenu = document.createElement("div");
+          contenu.className = "nl-geo-bulle";
+          if (item) {
+            var copie = item.querySelector("div").cloneNode(true);
+            var b = copie.querySelector(".nl-geo-voir"); if (b) b.remove();
+            var pos = document.createElement("p");
+            pos.className = "nl-geo-pos";
+            pos.innerHTML = p.site ? bilingue("Position: the facility itself", "Position : l’installation elle-même")
+                                   : bilingue("Position: approximate (town or area)", "Position : approximative (ville ou zone)");
+            copie.insertBefore(pos, copie.querySelector(".nl-geo-s"));
+            contenu.appendChild(copie);
+          }
+          bulles[p.n] = { contenu: contenu, p: p, el: el };
+          el.addEventListener("click", function (ev) { ev.stopPropagation(); ouvrir(p.n, ev.detail === 0); });
+          new ml.Marker({ element: el, anchor: "center" }).setLngLat([p.lon, p.lat]).addTo(carte);
+        });
+        tout.addEventListener("click", fermer);
+
+        // Depuis la liste : voler jusqu'à l'événement, au plus près si l'installation est localisée
+        Array.prototype.forEach.call(zone.closest(".nl-geo").querySelectorAll(".nl-geo-voir"), function (bt) {
+          bt.addEventListener("click", function () {
+            var n = +bt.getAttribute("data-n");
+            var r = zone.getBoundingClientRect();
+            var visible = r.top >= 0 && r.bottom <= window.innerHeight;
+            if (!visible) zone.scrollIntoView({ behavior: "smooth", block: "center" });
+            setTimeout(function () { allerA(n); }, visible ? 0 : 450);
+          });
+        });
+
+        carte.on("load", function () {
+          if (fini) return; fini = true;
+          clearTimeout(delai);
+          Array.prototype.forEach.call(zone.closest(".nl-geo").querySelectorAll(".nl-geo-voir"), function (bt) { bt.hidden = false; });
+          try { nomsDansLaLangue(carte); } catch (e) { /* les noms d'origine restent */ }
+          try { zonesIndustrielles(carte); } catch (e) { /* le fond reste tel quel */ }
+          new MutationObserver(function () { try { nomsDansLaLangue(carte); } catch (e) {} })
+            .observe(document.documentElement, { attributes: true, attributeFilter: ["lang"] });
+          // Le crédit est affiché sous la carte : la mention dans la carte reste repliée derrière le (i).
+          var att = zone.querySelector(".maplibregl-ctrl-attrib");
+          if (att) att.classList.remove("maplibregl-compact-show");
+          var credit = zone.closest(".nl-geo").querySelector(".nl-geo-credit");
+          if (credit) credit.hidden = false;
+          ok(carte);
+        });
+      });
+    });
+  }
+
+  /* L'ancienne carte, fixe : si le navigateur n'a pas WebGL ou si les tuiles ne répondent pas. */
+  function dessinerCarteFixe(zone, points) {
     chargerFond().then(function (fond) {
       var xy = points.map(function (p) { var q = projeter(p.lon, p.lat); return { n: p.n, t: p.t, x: q[0], y: q[1] }; });
       // Cadre : les événements, avec de la marge, jamais moins d'un quart du monde, au format 2 sur 1.
