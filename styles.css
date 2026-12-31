@@ -146,6 +146,54 @@ html[lang="fr"] [lang="en"]{display:none !important}
 .ed-toutes{text-align:center}
 @media (max-width:560px){.ed-voisines{grid-template-columns:1fr 1fr}.ed-toutes{grid-column:1/-1;grid-row:2;text-align:left}}
 
+/* Page « Risque de krach » (crash-risk.html, risque.js). */
+.narrow-large{max-width:880px}
+.band .kr-g-repere-t{stroke:var(--bg-alt)}
+.kr-resume-zone h2,.kr-famille h2{font-size:clamp(1.6rem,2.8vw,2.1rem)}
+.kr-phrase{font-family:var(--serif);font-size:clamp(1.35rem,2.4vw,1.7rem);line-height:1.25;max-width:40ch;margin:14px 0 22px;color:var(--ink)}
+.kr-table-wrap{overflow-x:auto;border-top:2px solid var(--navy)}
+.kr-table{width:100%;border-collapse:collapse;font-size:15px;min-width:640px}
+.kr-table th,.kr-table td{text-align:left;padding:11px 12px 11px 0;border-bottom:1px solid var(--rule);vertical-align:baseline}
+.kr-table thead th{font-size:13px;font-weight:600;color:var(--muted);padding-top:10px}
+.kr-table tbody th{font-weight:500}
+.kr-table tbody th a{color:var(--ink);text-decoration:none;border-bottom:1px solid var(--rule)}
+.kr-table tbody th a:hover{border-bottom-color:var(--navy);color:var(--navy)}
+.kr-table .kr-v{font-family:var(--mono);font-size:14.5px;white-space:nowrap}
+.kr-table td:nth-child(3){color:var(--muted);font-size:14px}
+.kr-lecture{display:inline-flex;align-items:baseline;gap:6px;font-size:14px;font-weight:600;white-space:nowrap}
+.kr-calme{color:#1f6b43}
+.kr-attention{color:#8a5a00}
+.kr-alerte{color:#a3261b}
+.kr-maj{margin-top:12px;font-size:13px;color:var(--muted)}
+.kr-lire{margin-top:22px;max-width:72ch;font-size:15px;line-height:1.6;color:var(--muted)}
+.kr-lire strong{color:var(--ink)}
+.kr-attente,.kr-vide{color:var(--muted);font-size:15px}
+.kr-ind{padding:30px 0 8px;border-top:1px solid var(--rule);margin-top:30px}
+.kr-famille .sec-intro + .kr-ind{margin-top:26px}
+.kr-ind h3{font-size:1.2rem;margin:0 0 8px}
+.kr-tete{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 14px;margin:0 0 14px}
+.kr-grand{font-family:var(--serif);font-size:2.3rem;line-height:1;color:var(--navy)}
+.kr-detail{flex-basis:100%;font-size:14px;color:var(--muted);line-height:1.55;max-width:72ch}
+.kr-graph{margin:0 0 16px}
+.kr-graph-zone{position:relative;min-height:230px}
+.kr-graph-zone svg{display:block;max-width:100%;overflow:visible;touch-action:pan-y}
+.kr-g-rec{fill:rgba(22,24,29,.07)}
+.kr-g-grille{stroke:rgba(22,24,29,.09);stroke-width:1}
+.kr-g-axe{font-family:var(--mono);font-size:11.5px;fill:var(--muted)}
+.kr-g-repere{stroke:rgba(22,24,29,.45);stroke-width:1;stroke-dasharray:4 4}
+.kr-g-repere-t{font-size:11.5px;fill:var(--muted);paint-order:stroke;stroke:var(--bg);stroke-width:4px;stroke-linejoin:round}
+.kr-g-ligne{fill:none;stroke:var(--navy);stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+.kr-g-futur{stroke-dasharray:5 4;opacity:.7}
+.kr-g-fin{fill:var(--navy);stroke:#fff;stroke-width:2}
+.kr-g-curseur{stroke:rgba(22,24,29,.35);stroke-width:1}
+.kr-g-point{fill:#fff;stroke:var(--navy);stroke-width:2}
+.kr-g-bulle{position:absolute;top:0;padding:4px 8px;font-size:12.5px;background:var(--ink);color:#fff;border-radius:4px;white-space:nowrap;pointer-events:none}
+.kr-ind > p{max-width:72ch;font-size:15.5px;line-height:1.65;margin:0 0 10px}
+.kr-ind > p strong{color:var(--ink)}
+.kr-sources{font-size:13px !important;color:var(--muted)}
+.kr-sources a{color:var(--muted)}
+@media (forced-colors: active){.kr-g-ligne{stroke:CanvasText}.kr-g-rec{fill:GrayText;opacity:.3}}
+
 /* Bandeau d'annonce, sous le menu de l'accueil et des résultats. */
 .annonce{background:var(--navy)}
 .annonce a{display:block;padding:11px 0;color:#fff;font-size:14.5px;text-decoration:none}
