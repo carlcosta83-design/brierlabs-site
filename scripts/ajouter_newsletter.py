@@ -13,7 +13,7 @@ séance déjà ouverte, un week-end ou un jour férié, n'atteint jamais le site
 import json
 import re
 import sys
-from datetime import date
+from datetime import date, timedelta
 from pathlib import Path
 
 RACINE = Path(__file__).resolve().parent.parent
@@ -46,6 +46,17 @@ def pourquoi_pas_une_seance(j):
     if j.isoformat() in JOURS_FERIES_NYSE:
         return "la Bourse de New York est fermée ce jour-là"
     return None
+
+def seance_precedente(j):
+    """La dernière séance avant j (saute les week-ends et les jours fériés) : la carte et « En bref »
+    couvrent tout ce qui s'est passé depuis l'édition de ce jour-là."""
+    p = j - timedelta(days=1)
+    for _ in range(10):
+        if p.weekday() < 5 and p.isoformat() not in JOURS_FERIES_NYSE:
+            return p
+        p -= timedelta(days=1)
+    return j - timedelta(days=1)
+
 
 CLES_EDITION = {"date", "horizon", "titre_fr", "titre_en", "intro_fr", "intro_en",
                 "nouvelles", "a_surveiller_fr", "a_surveiller_en", "redige_par", "pilote", "format",
@@ -311,8 +322,8 @@ def valider_evenements(err, ou, evs, jour, n_nouvelles):
             recul = (jour - de).days
             if recul < 0:
                 err.ajouter(f"{lieu}.date", f"{de} est après l'édition du {jour}")
-            elif recul > (3 if jour.weekday() == 0 else 1):
-                err.ajouter(f"{lieu}.date", f"{de} : trop ancien pour la carte des dernières 24 heures")
+            elif recul > (jour - seance_precedente(jour)).days:
+                err.ajouter(f"{lieu}.date", f"{de} : avant la séance précédente ({seance_precedente(jour)}), trop ancien pour la carte")
         texte(err, lieu, ev, "titre", LONGUEURS["ev_titre"])
         texte(err, lieu, ev, "lieu", LONGUEURS["ev_lieu"])
         texte(err, lieu, ev, "resume", LONGUEURS["ev_resume"])
